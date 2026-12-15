@@ -1,0 +1,180 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1200" width="1500" height="1200" font-family="'DejaVu Sans', Verdana, 'Segoe UI', Arial, sans-serif" role="img" aria-labelledby="t d" xmlns:c2pa="http://c2pa.org/manifest">
+<title id="t">Cartographie globale du métier de Data Engineer</title>
+<desc id="d">Domaines de compétences autour du métier, nombre de compétences, relations principales et rôles voisins.</desc>
+<defs>
+<marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker>
+<marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10" fill="none" stroke="#777" stroke-width="1.6"/></marker>
+<marker id="arrb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f3a93"/></marker>
+</defs>
+<rect x="0" y="0" width="1500" height="1200" fill="#ffffff"/>
+<text x="30.0" y="42.0" font-size="26" fill="#111" text-anchor="start" font-weight="bold" >Cartographie globale du métier de Data Engineer</text>
+<text x="30.0" y="66.0" font-size="13" fill="#444" text-anchor="start" >11 domaines, 59 compétences — les liens indiquent les relations principales entre domaines</text>
+<line x1="30.0" y1="78.0" x2="1470.0" y2="78.0" stroke="#ccc" stroke-width="1"/>
+<line x1="570.0" y1="620.0" x2="695.4" y2="197.8" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="570.0" y1="620.0" x2="906.3" y2="331.9" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="570.0" y1="620.0" x2="1010.5" y2="557.4" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="570.0" y1="620.0" x2="974.8" y2="802.8" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="570.0" y1="620.0" x2="810.6" y2="990.2" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="570.0" y1="620.0" x2="570.0" y2="1060.0" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="570.0" y1="620.0" x2="329.4" y2="990.2" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="570.0" y1="620.0" x2="165.2" y2="802.8" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="570.0" y1="620.0" x2="129.5" y2="557.4" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="570.0" y1="620.0" x2="233.7" y2="331.9" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="570.0" y1="620.0" x2="444.6" y2="197.8" stroke="#cbd5e1" stroke-width="1"/>
+<path d="M695.4,197.8 Q720.0,389.1 906.3,331.9" stroke="#9aa" stroke-width="1.4" fill="none" stroke-dasharray="5,4" opacity="0.9"/>
+<path d="M695.4,197.8 Q688.9,603.1 810.6,990.2" stroke="#9aa" stroke-width="1.4" fill="none" stroke-dasharray="5,4" opacity="0.9"/>
+<path d="M695.4,197.8 Q479.2,542.2 165.2,802.8" stroke="#9aa" stroke-width="1.4" fill="none" stroke-dasharray="5,4" opacity="0.9"/>
+<path d="M906.3,331.9 Q822.5,506.0 1010.5,557.4" stroke="#9aa" stroke-width="1.4" fill="none" stroke-dasharray="5,4" opacity="0.9"/>
+<path d="M906.3,331.9 Q757.5,646.7 810.6,990.2" stroke="#9aa" stroke-width="1.4" fill="none" stroke-dasharray="5,4" opacity="0.9"/>
+<path d="M974.8,802.8 Q779.7,799.7 810.6,990.2" stroke="#9aa" stroke-width="1.4" fill="none" stroke-dasharray="5,4" opacity="0.9"/>
+<path d="M1010.5,557.4 Q791.3,719.9 810.6,990.2" stroke="#9aa" stroke-width="1.4" fill="none" stroke-dasharray="5,4" opacity="0.9"/>
+<path d="M810.6,990.2 Q538.9,646.7 233.7,331.9" stroke="#9aa" stroke-width="1.4" fill="none" stroke-dasharray="5,4" opacity="0.9"/>
+<path d="M570.0,1060.0 Q701.6,822.4 974.8,802.8" stroke="#9aa" stroke-width="1.4" fill="none" stroke-dasharray="5,4" opacity="0.9"/>
+<path d="M570.0,1060.0 Q648.2,883.3 810.6,990.2" stroke="#9aa" stroke-width="1.4" fill="none" stroke-dasharray="5,4" opacity="0.9"/>
+<path d="M329.4,990.2 Q623.4,799.7 974.8,802.8" stroke="#9aa" stroke-width="1.4" fill="none" stroke-dasharray="5,4" opacity="0.9"/>
+<path d="M329.4,990.2 Q570.0,860.6 810.6,990.2" stroke="#9aa" stroke-width="1.4" fill="none" stroke-dasharray="5,4" opacity="0.9"/>
+<path d="M329.4,990.2 Q382.5,646.7 233.7,331.9" stroke="#9aa" stroke-width="1.4" fill="none" stroke-dasharray="5,4" opacity="0.9"/>
+<path d="M165.2,802.8 Q438.4,822.4 570.0,1060.0" stroke="#9aa" stroke-width="1.4" fill="none" stroke-dasharray="5,4" opacity="0.9"/>
+<path d="M129.5,557.4 Q570.0,579.3 1010.5,557.4" stroke="#9aa" stroke-width="1.4" fill="none" stroke-dasharray="5,4" opacity="0.9"/>
+<path d="M129.5,557.4 Q558.4,659.1 974.8,802.8" stroke="#9aa" stroke-width="1.4" fill="none" stroke-dasharray="5,4" opacity="0.9"/>
+<path d="M129.5,557.4 Q505.0,719.9 810.6,990.2" stroke="#9aa" stroke-width="1.4" fill="none" stroke-dasharray="5,4" opacity="0.9"/>
+<path d="M444.6,197.8 Q420.0,389.1 233.7,331.9" stroke="#9aa" stroke-width="1.4" fill="none" stroke-dasharray="5,4" opacity="0.9"/>
+<circle cx="570.0" cy="620.0" r="125" fill="#1f2937" stroke="#fff" stroke-width="4"/>
+<text x="570.0" y="580.0" font-size="22" fill="#fff" text-anchor="middle" font-weight="bold" >Data Engineer</text>
+<text x="570.0" y="608.0" font-size="11" fill="#f1f5f9" text-anchor="middle" >Concevoir, construire, industrialiser</text>
+<text x="570.0" y="623.0" font-size="11" fill="#f1f5f9" text-anchor="middle" >et exploiter les systèmes qui</text>
+<text x="570.0" y="638.0" font-size="11" fill="#f1f5f9" text-anchor="middle" >collectent, stockent, transforment</text>
+<text x="570.0" y="653.0" font-size="11" fill="#f1f5f9" text-anchor="middle" >et mettent à disposition les</text>
+<text x="570.0" y="668.0" font-size="11" fill="#f1f5f9" text-anchor="middle" >données</text>
+<rect x="585.4" y="141.8" width="220.0" height="112.0" rx="10" fill="#e4e9fd" stroke="#4C6EF5" stroke-width="2.2" />
+<rect x="585.4" y="141.8" width="220.0" height="24.0" rx="10" fill="#4C6EF5" stroke="none" stroke-width="1" />
+<rect x="585.4" y="155.8" width="220.0" height="10.0" rx="0" fill="#4C6EF5" stroke="none" stroke-width="1" />
+<text x="595.4" y="158.8" font-size="12" fill="#fff" text-anchor="start" font-weight="bold" >FND</text>
+<text x="795.4" y="158.8" font-size="11" fill="#fff" text-anchor="end" >8 compétences</text>
+<text x="595.4" y="183.8" font-size="12.5" fill="#111" text-anchor="start" font-weight="bold" >Fondamentaux</text>
+<text x="595.4" y="199.8" font-size="12.5" fill="#111" text-anchor="start" font-weight="bold" >informatiques et génie</text>
+<text x="595.4" y="215.8" font-size="12.5" fill="#111" text-anchor="start" font-weight="bold" >logiciel</text>
+<text x="595.4" y="243.8" font-size="9.5" fill="#333" text-anchor="start" >socle 4 · rec. 0 · spé. 1 · av. 0 · pré. 3</text>
+<rect x="796.3" y="291.9" width="220.0" height="80.0" rx="10" fill="#dcebf8" stroke="#1C7ED6" stroke-width="2.2" />
+<rect x="796.3" y="291.9" width="220.0" height="24.0" rx="10" fill="#1C7ED6" stroke="none" stroke-width="1" />
+<rect x="796.3" y="305.9" width="220.0" height="10.0" rx="0" fill="#1C7ED6" stroke="none" stroke-width="1" />
+<text x="806.3" y="308.9" font-size="12" fill="#fff" text-anchor="start" font-weight="bold" >SQL</text>
+<text x="1006.3" y="308.9" font-size="11" fill="#fff" text-anchor="end" >5 compétences</text>
+<text x="806.3" y="333.9" font-size="12.5" fill="#111" text-anchor="start" font-weight="bold" >Bases de données et SQL</text>
+<text x="806.3" y="361.9" font-size="9.5" fill="#333" text-anchor="start" >socle 2 · rec. 2 · spé. 0 · av. 0 · pré. 1</text>
+<rect x="900.5" y="509.4" width="220.0" height="96.0" rx="10" fill="#daf1ea" stroke="#0CA678" stroke-width="2.2" />
+<rect x="900.5" y="509.4" width="220.0" height="24.0" rx="10" fill="#0CA678" stroke="none" stroke-width="1" />
+<rect x="900.5" y="523.4" width="220.0" height="10.0" rx="0" fill="#0CA678" stroke="none" stroke-width="1" />
+<text x="910.5" y="526.4" font-size="12" fill="#fff" text-anchor="start" font-weight="bold" >MOD</text>
+<text x="1110.5" y="526.4" font-size="11" fill="#fff" text-anchor="end" >6 compétences</text>
+<text x="910.5" y="551.4" font-size="12.5" fill="#111" text-anchor="start" font-weight="bold" >Modélisation et</text>
+<text x="910.5" y="567.4" font-size="12.5" fill="#111" text-anchor="start" font-weight="bold" >architectures de stockage</text>
+<text x="910.5" y="595.4" font-size="9.5" fill="#333" text-anchor="start" >socle 2 · rec. 2 · spé. 1 · av. 1 · pré. 0</text>
+<rect x="864.8" y="762.8" width="220.0" height="80.0" rx="10" fill="#e1f3e4" stroke="#37B24D" stroke-width="2.2" />
+<rect x="864.8" y="762.8" width="220.0" height="24.0" rx="10" fill="#37B24D" stroke="none" stroke-width="1" />
+<rect x="864.8" y="776.8" width="220.0" height="10.0" rx="0" fill="#37B24D" stroke="none" stroke-width="1" />
+<text x="874.8" y="779.8" font-size="12" fill="#fff" text-anchor="start" font-weight="bold" >ING</text>
+<text x="1074.8" y="779.8" font-size="11" fill="#fff" text-anchor="end" >5 compétences</text>
+<text x="874.8" y="804.8" font-size="12.5" fill="#111" text-anchor="start" font-weight="bold" >Ingestion et intégration</text>
+<text x="874.8" y="832.8" font-size="9.5" fill="#333" text-anchor="start" >socle 3 · rec. 1 · spé. 1 · av. 0 · pré. 0</text>
+<rect x="700.6" y="942.2" width="220.0" height="96.0" rx="10" fill="#fdf0d8" stroke="#F59F00" stroke-width="2.2" />
+<rect x="700.6" y="942.2" width="220.0" height="24.0" rx="10" fill="#F59F00" stroke="none" stroke-width="1" />
+<rect x="700.6" y="956.2" width="220.0" height="10.0" rx="0" fill="#F59F00" stroke="none" stroke-width="1" />
+<text x="710.6" y="959.2" font-size="12" fill="#fff" text-anchor="start" font-weight="bold" >TRT</text>
+<text x="910.6" y="959.2" font-size="11" fill="#fff" text-anchor="end" >6 compétences</text>
+<text x="710.6" y="984.2" font-size="12.5" fill="#111" text-anchor="start" font-weight="bold" >Traitement et</text>
+<text x="710.6" y="1000.2" font-size="12.5" fill="#111" text-anchor="start" font-weight="bold" >transformation</text>
+<text x="710.6" y="1028.2" font-size="9.5" fill="#333" text-anchor="start" >socle 2 · rec. 2 · spé. 1 · av. 1 · pré. 0</text>
+<rect x="460.0" y="1012.0" width="220.0" height="96.0" rx="10" fill="#fde8d9" stroke="#F76707" stroke-width="2.2" />
+<rect x="460.0" y="1012.0" width="220.0" height="24.0" rx="10" fill="#F76707" stroke="none" stroke-width="1" />
+<rect x="460.0" y="1026.0" width="220.0" height="10.0" rx="0" fill="#F76707" stroke="none" stroke-width="1" />
+<text x="470.0" y="1029.0" font-size="12" fill="#fff" text-anchor="start" font-weight="bold" >ORC</text>
+<text x="670.0" y="1029.0" font-size="11" fill="#fff" text-anchor="end" >2 compétences</text>
+<text x="470.0" y="1054.0" font-size="12.5" fill="#111" text-anchor="start" font-weight="bold" >Orchestration et</text>
+<text x="470.0" y="1070.0" font-size="12.5" fill="#111" text-anchor="start" font-weight="bold" >automatisation</text>
+<text x="470.0" y="1098.0" font-size="9.5" fill="#333" text-anchor="start" >socle 1 · rec. 1 · spé. 0 · av. 0 · pré. 0</text>
+<rect x="219.4" y="942.2" width="220.0" height="96.0" rx="10" fill="#fae0e0" stroke="#E03131" stroke-width="2.2" />
+<rect x="219.4" y="942.2" width="220.0" height="24.0" rx="10" fill="#E03131" stroke="none" stroke-width="1" />
+<rect x="219.4" y="956.2" width="220.0" height="10.0" rx="0" fill="#E03131" stroke="none" stroke-width="1" />
+<text x="229.4" y="959.2" font-size="12" fill="#fff" text-anchor="start" font-weight="bold" >QGS</text>
+<text x="429.4" y="959.2" font-size="11" fill="#fff" text-anchor="end" >5 compétences</text>
+<text x="229.4" y="984.2" font-size="12.5" fill="#111" text-anchor="start" font-weight="bold" >Qualité, gouvernance et</text>
+<text x="229.4" y="1000.2" font-size="12.5" fill="#111" text-anchor="start" font-weight="bold" >sécurité</text>
+<text x="229.4" y="1028.2" font-size="9.5" fill="#333" text-anchor="start" >socle 2 · rec. 2 · spé. 0 · av. 1 · pré. 0</text>
+<rect x="55.2" y="754.8" width="220.0" height="96.0" rx="10" fill="#f5dee6" stroke="#C2255C" stroke-width="2.2" />
+<rect x="55.2" y="754.8" width="220.0" height="24.0" rx="10" fill="#C2255C" stroke="none" stroke-width="1" />
+<rect x="55.2" y="768.8" width="220.0" height="10.0" rx="0" fill="#C2255C" stroke="none" stroke-width="1" />
+<text x="65.2" y="771.8" font-size="12" fill="#fff" text-anchor="start" font-weight="bold" >OPS</text>
+<text x="265.2" y="771.8" font-size="11" fill="#fff" text-anchor="end" >7 compétences</text>
+<text x="65.2" y="796.8" font-size="12.5" fill="#111" text-anchor="start" font-weight="bold" >Industrialisation et</text>
+<text x="65.2" y="812.8" font-size="12.5" fill="#111" text-anchor="start" font-weight="bold" >exploitation (DataOps)</text>
+<text x="65.2" y="840.8" font-size="9.5" fill="#333" text-anchor="start" >socle 1 · rec. 4 · spé. 0 · av. 2 · pré. 0</text>
+<rect x="19.5" y="517.4" width="220.0" height="80.0" rx="10" fill="#e9e3fb" stroke="#7048E8" stroke-width="2.2" />
+<rect x="19.5" y="517.4" width="220.0" height="24.0" rx="10" fill="#7048E8" stroke="none" stroke-width="1" />
+<rect x="19.5" y="531.4" width="220.0" height="10.0" rx="0" fill="#7048E8" stroke="none" stroke-width="1" />
+<text x="29.5" y="534.4" font-size="12" fill="#fff" text-anchor="start" font-weight="bold" >CLD</text>
+<text x="229.5" y="534.4" font-size="11" fill="#fff" text-anchor="end" >3 compétences</text>
+<text x="29.5" y="559.4" font-size="12.5" fill="#111" text-anchor="start" font-weight="bold" >Plateformes cloud</text>
+<text x="29.5" y="587.4" font-size="9.5" fill="#333" text-anchor="start" >socle 1 · rec. 2 · spé. 0 · av. 0 · pré. 0</text>
+<rect x="123.7" y="283.9" width="220.0" height="96.0" rx="10" fill="#dbeff2" stroke="#1098AD" stroke-width="2.2" />
+<rect x="123.7" y="283.9" width="220.0" height="24.0" rx="10" fill="#1098AD" stroke="none" stroke-width="1" />
+<rect x="123.7" y="297.9" width="220.0" height="10.0" rx="0" fill="#1098AD" stroke="none" stroke-width="1" />
+<text x="133.7" y="300.9" font-size="12" fill="#fff" text-anchor="start" font-weight="bold" >CON</text>
+<text x="333.7" y="300.9" font-size="11" fill="#fff" text-anchor="end" >5 compétences</text>
+<text x="133.7" y="325.9" font-size="12.5" fill="#111" text-anchor="start" font-weight="bold" >Mise à disposition et</text>
+<text x="133.7" y="341.9" font-size="12.5" fill="#111" text-anchor="start" font-weight="bold" >valorisation</text>
+<text x="133.7" y="369.9" font-size="9.5" fill="#333" text-anchor="start" >socle 0 · rec. 1 · spé. 4 · av. 0 · pré. 0</text>
+<rect x="334.6" y="141.8" width="220.0" height="112.0" rx="10" fill="#e3e4e5" stroke="#495057" stroke-width="2.2" />
+<rect x="334.6" y="141.8" width="220.0" height="24.0" rx="10" fill="#495057" stroke="none" stroke-width="1" />
+<rect x="334.6" y="155.8" width="220.0" height="10.0" rx="0" fill="#495057" stroke="none" stroke-width="1" />
+<text x="344.6" y="158.8" font-size="12" fill="#fff" text-anchor="start" font-weight="bold" >PRO</text>
+<text x="544.6" y="158.8" font-size="11" fill="#fff" text-anchor="end" >7 compétences</text>
+<text x="344.6" y="183.8" font-size="12.5" fill="#111" text-anchor="start" font-weight="bold" >Compétences</text>
+<text x="344.6" y="199.8" font-size="12.5" fill="#111" text-anchor="start" font-weight="bold" >professionnelles</text>
+<text x="344.6" y="215.8" font-size="12.5" fill="#111" text-anchor="start" font-weight="bold" >transversales</text>
+<text x="344.6" y="243.8" font-size="9.5" fill="#333" text-anchor="start" >socle 5 · rec. 1 · spé. 0 · av. 1 · pré. 0</text>
+<text x="1140.0" y="120.0" font-size="15" fill="#1a1a1a" text-anchor="start" font-weight="bold" >Relations principales</text>
+<text x="1140.0" y="142.0" font-size="11" fill="#333" text-anchor="start" >FND → SQL : fondement</text>
+<text x="1140.0" y="158.0" font-size="11" fill="#333" text-anchor="start" >FND → TRT : fondement</text>
+<text x="1140.0" y="174.0" font-size="11" fill="#333" text-anchor="start" >FND → OPS : fondement</text>
+<text x="1140.0" y="190.0" font-size="11" fill="#333" text-anchor="start" >SQL → MOD : fondement</text>
+<text x="1140.0" y="206.0" font-size="11" fill="#333" text-anchor="start" >SQL → TRT : fondement</text>
+<text x="1140.0" y="222.0" font-size="11" fill="#333" text-anchor="start" >ING → TRT : alimente</text>
+<text x="1140.0" y="238.0" font-size="11" fill="#333" text-anchor="start" >MOD → TRT : structure</text>
+<text x="1140.0" y="254.0" font-size="11" fill="#333" text-anchor="start" >TRT → CON : alimente</text>
+<text x="1140.0" y="270.0" font-size="11" fill="#333" text-anchor="start" >ORC → ING : pilote</text>
+<text x="1140.0" y="286.0" font-size="11" fill="#333" text-anchor="start" >ORC → TRT : pilote</text>
+<text x="1140.0" y="302.0" font-size="11" fill="#333" text-anchor="start" >QGS → ING : encadre</text>
+<text x="1140.0" y="318.0" font-size="11" fill="#333" text-anchor="start" >QGS → TRT : encadre</text>
+<text x="1140.0" y="334.0" font-size="11" fill="#333" text-anchor="start" >QGS → CON : encadre</text>
+<text x="1140.0" y="350.0" font-size="11" fill="#333" text-anchor="start" >OPS → ORC : industrialise</text>
+<text x="1140.0" y="366.0" font-size="11" fill="#333" text-anchor="start" >CLD → MOD : héberge</text>
+<text x="1140.0" y="382.0" font-size="11" fill="#333" text-anchor="start" >CLD → ING : héberge</text>
+<text x="1140.0" y="398.0" font-size="11" fill="#333" text-anchor="start" >CLD → TRT : héberge</text>
+<text x="1140.0" y="414.0" font-size="11" fill="#333" text-anchor="start" >PRO → CON : oriente</text>
+<text x="1140.0" y="444.0" font-size="15" fill="#1a1a1a" text-anchor="start" font-weight="bold" >Rôles voisins (frontières)</text>
+<text x="1140.0" y="464.0" font-size="11.5" fill="#1a1a1a" text-anchor="start" font-weight="bold" >Data Analyst</text>
+<text x="1140.0" y="479.0" font-size="10" fill="#444" text-anchor="start" >Analyse et restitue les données pour répondre à des questions</text>
+<text x="1140.0" y="492.0" font-size="10" fill="#444" text-anchor="start" >métier ; consomme les modèles construits par le Data Engineer.</text>
+<text x="1140.0" y="511.0" font-size="11.5" fill="#1a1a1a" text-anchor="start" font-weight="bold" >Analytics Engineer</text>
+<text x="1140.0" y="526.0" font-size="10" fill="#444" text-anchor="start" >Spécialisé dans la transformation et la modélisation analytique</text>
+<text x="1140.0" y="539.0" font-size="10" fill="#444" text-anchor="start" >dans l&#x27;entrepôt ; recouvre fortement la spécialisation SP-ANA.</text>
+<text x="1140.0" y="558.0" font-size="11.5" fill="#1a1a1a" text-anchor="start" font-weight="bold" >Data Scientist</text>
+<text x="1140.0" y="573.0" font-size="10" fill="#444" text-anchor="start" >Construit des analyses statistiques et modèles prédictifs ;</text>
+<text x="1140.0" y="586.0" font-size="10" fill="#444" text-anchor="start" >dépend de données préparées et fiables.</text>
+<text x="1140.0" y="605.0" font-size="11.5" fill="#1a1a1a" text-anchor="start" font-weight="bold" >ML Engineer / MLOps</text>
+<text x="1140.0" y="620.0" font-size="10" fill="#444" text-anchor="start" >Industrialise l&#x27;entraînement et le déploiement de modèles ;</text>
+<text x="1140.0" y="633.0" font-size="10" fill="#444" text-anchor="start" >l&#x27;entraînement est explicitement hors périmètre de la</text>
+<text x="1140.0" y="646.0" font-size="10" fill="#444" text-anchor="start" >certification AWS Data Engineer (C1).</text>
+<text x="1140.0" y="665.0" font-size="11.5" fill="#1a1a1a" text-anchor="start" font-weight="bold" >Data Architect</text>
+<text x="1140.0" y="680.0" font-size="10" fill="#444" text-anchor="start" >Définit l&#x27;architecture cible et les standards ; O*NET (R3) range</text>
+<text x="1140.0" y="693.0" font-size="10" fill="#444" text-anchor="start" >même le Data Engineer dans « Database Architects ».</text>
+<text x="1140.0" y="712.0" font-size="11.5" fill="#1a1a1a" text-anchor="start" font-weight="bold" >Administrateur de bases de données (DBA)</text>
+<text x="1140.0" y="727.0" font-size="10" fill="#444" text-anchor="start" >Opère et optimise les SGBD ; le Data Engineer en est utilisateur</text>
+<text x="1140.0" y="740.0" font-size="10" fill="#444" text-anchor="start" >avancé.</text>
+<text x="1140.0" y="759.0" font-size="11.5" fill="#1a1a1a" text-anchor="start" font-weight="bold" >Software / Platform Engineer</text>
+<text x="1140.0" y="774.0" font-size="10" fill="#444" text-anchor="start" >Développe des applications ou l&#x27;infrastructure ; partage les</text>
+<text x="1140.0" y="787.0" font-size="10" fill="#444" text-anchor="start" >pratiques de génie logiciel et DevOps.</text>
+<text x="30.0" y="1150.0" font-size="11" fill="#333" text-anchor="start" >Lecture : chaque carte est un domaine ; les pointillés relient des domaines dépendants (voir panneau). Les comptes par catégorie distinguent socle, recommandées, spécialisées, avancées, prérequis.</text>
+<text x="30.0" y="1172.0" font-size="10.5" fill="#555" text-anchor="start" >Source : Referentiel_Roadmap.json v1.0.0 (2026-12-13) — corpus de 65 offres et 18 sources de référence.</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpiZDI1YmJiNi1jODhlLTRhYzgtOWNlNi0wMmE5Y2I4NThhNjEAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaMHVSJnknUhcSE4yTML8HcEAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo2NDExMjFhOC03NDkzLTQ0OTItYWJiYS01ZDE3NzQ4OTMzMmRscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoWcX+Ebt1oyaymGCY8tvH2gAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggjmGsACHR5T2T3PJyxm/5SC4vf/ZZ8XWdbf3U8nMRfC+kZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaGBCEr3gVUtnAAhJb+IJFhcAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIJ2oY3mJ5lD5uC4KtGzTv20LLHzeXqD3hIMF2kTdDGI+ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GVIjZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmJkMjViYmI2LWM4OGUtNGFjOC05Y2U2LTAyYTljYjg1OGE2MS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjEzYmI2MTMwLTk0Y2QtNGE2My1iMmNhLWY5YTFiYWJkMmU0MXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCOYawAIdHlPZPc8nLGb/lILi9/9lnxdZ1t/dTycxF8L6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggh8rCphiLQXiDg9zsZxvur6z9KIl0aVnmMpv6LZ3l+ySiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggOTCi0l2PzHj7q9bDD5TCDaODH/FbCw6gf8abyukfYhl0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQDLDH+RJjDJ6YResirsSvig9yge49tN6qm8mZse4dG+EsJKVazR1Tl1vs5QuHKXKoTVnJsEvU8CRYeOp9Wz8KKI=</c2pa:manifest></metadata></svg>

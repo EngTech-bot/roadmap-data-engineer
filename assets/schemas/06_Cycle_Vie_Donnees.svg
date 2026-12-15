@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 900" width="1500" height="900" font-family="'DejaVu Sans', Verdana, 'Segoe UI', Arial, sans-serif" role="img" aria-labelledby="t d" xmlns:c2pa="http://c2pa.org/manifest">
+<title id="t">Cycle de vie des données et compétences du Data Engineer</title>
+<desc id="d">Étapes du cycle de vie (génération, ingestion, stockage, transformation, mise à disposition) et courants transverses.</desc>
+<defs>
+<marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker>
+<marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10" fill="none" stroke="#777" stroke-width="1.6"/></marker>
+<marker id="arrb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f3a93"/></marker>
+</defs>
+<rect x="0" y="0" width="1500" height="900" fill="#ffffff"/>
+<text x="30.0" y="42.0" font-size="26" fill="#111" text-anchor="start" font-weight="bold" >Cycle de vie des données</text>
+<text x="30.0" y="66.0" font-size="13" fill="#444" text-anchor="start" >Cadre de lecture inspiré de Fundamentals of Data Engineering (T1) ; compétences du référentiel associées à chaque étape</text>
+<line x1="30.0" y1="78.0" x2="1470.0" y2="78.0" stroke="#ccc" stroke-width="1"/>
+<polygon points="40.0,110.0 302.0,110.0 324.0,140.0 302.0,170.0 40.0,170.0" fill="#64748b" stroke="#fff" stroke-width="2"/>
+<text x="190.0" y="145.0" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold" >1. Génération et sources</text>
+<text x="52.0" y="195.0" font-size="10.5" fill="#333" text-anchor="start" >Les données naissent dans des applications,</text>
+<text x="52.0" y="209.0" font-size="10.5" fill="#333" text-anchor="start" >bases, capteurs, fichiers, API ou services SaaS.</text>
+<text x="52.0" y="223.0" font-size="10.5" fill="#333" text-anchor="start" >Le Data Engineer ne les contrôle pas mais doit</text>
+<text x="52.0" y="237.0" font-size="10.5" fill="#333" text-anchor="start" >comprendre leur fonctionnement.</text>
+<rect x="48.0" y="247.0" width="262.0" height="36.0" rx="4" fill="#e3f4e6" stroke="#37B24D" stroke-width="1" />
+<text x="54.0" y="260.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >ING-01 Extraire des données de sources</text>
+<text x="54.0" y="274.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >hétérogènes</text>
+<rect x="48.0" y="289.0" width="262.0" height="36.0" rx="4" fill="#dfecf9" stroke="#1C7ED6" stroke-width="1" />
+<text x="54.0" y="302.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >SQL-02 Concevoir des bases relationnelles</text>
+<text x="54.0" y="316.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >normalisées</text>
+<rect x="48.0" y="331.0" width="262.0" height="36.0" rx="4" fill="#e5eafd" stroke="#4C6EF5" stroke-width="1" />
+<text x="54.0" y="344.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >FND-04 Comprendre les bases des réseaux et</text>
+<text x="54.0" y="358.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >des systèmes distribués</text>
+<polygon points="324.0,110.0 586.0,110.0 608.0,140.0 586.0,170.0 324.0,170.0 346.0,140.0" fill="#1f3a93" stroke="#fff" stroke-width="2"/>
+<text x="474.0" y="145.0" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold" >2. Ingestion</text>
+<text x="336.0" y="195.0" font-size="10.5" fill="#333" text-anchor="start" >Extraction et chargement, en batch ou en flux,</text>
+<text x="336.0" y="209.0" font-size="10.5" fill="#333" text-anchor="start" >de façon incrémentale, idempotente et</text>
+<text x="336.0" y="223.0" font-size="10.5" fill="#333" text-anchor="start" >traçable.</text>
+<rect x="332.0" y="233.0" width="262.0" height="36.0" rx="4" fill="#e3f4e6" stroke="#37B24D" stroke-width="1" />
+<text x="338.0" y="246.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >ING-01 Extraire des données de sources</text>
+<text x="338.0" y="260.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >hétérogènes</text>
+<rect x="332.0" y="275.0" width="262.0" height="36.0" rx="4" fill="#e3f4e6" stroke="#37B24D" stroke-width="1" />
+<text x="338.0" y="288.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >ING-02 Concevoir des chargements</text>
+<text x="338.0" y="302.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >incrémentaux et idempotents</text>
+<rect x="332.0" y="317.0" width="262.0" height="36.0" rx="4" fill="#e3f4e6" stroke="#37B24D" stroke-width="1" />
+<text x="338.0" y="330.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >ING-03 Mettre en œuvre les patterns ETL et</text>
+<text x="338.0" y="344.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >ELT et les outils d&#x27;intégration</text>
+<rect x="332.0" y="359.0" width="262.0" height="36.0" rx="4" fill="#e3f4e6" stroke="#37B24D" stroke-width="1" />
+<text x="338.0" y="372.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >ING-04 Capturer les changements de données</text>
+<text x="338.0" y="386.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >(CDC)</text>
+<rect x="332.0" y="401.0" width="262.0" height="36.0" rx="4" fill="#e3f4e6" stroke="#37B24D" stroke-width="1" />
+<text x="338.0" y="414.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >ING-05 Traiter des données semi-structurées</text>
+<text x="338.0" y="428.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >et non structurées</text>
+<polygon points="608.0,110.0 870.0,110.0 892.0,140.0 870.0,170.0 608.0,170.0 630.0,140.0" fill="#1f3a93" stroke="#fff" stroke-width="2"/>
+<text x="758.0" y="145.0" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold" >3. Stockage</text>
+<text x="620.0" y="195.0" font-size="10.5" fill="#333" text-anchor="start" >Choix des stockages (bases, entrepôts, lacs,</text>
+<text x="620.0" y="209.0" font-size="10.5" fill="#333" text-anchor="start" >lakehouses, formats) selon volumes, usages,</text>
+<text x="620.0" y="223.0" font-size="10.5" fill="#333" text-anchor="start" >coûts et contraintes.</text>
+<rect x="616.0" y="233.0" width="262.0" height="36.0" rx="4" fill="#dcf2ec" stroke="#0CA678" stroke-width="1" />
+<text x="622.0" y="246.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >MOD-02 Concevoir et alimenter un entrepôt</text>
+<text x="622.0" y="260.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >de données</text>
+<rect x="616.0" y="275.0" width="262.0" height="36.0" rx="4" fill="#dcf2ec" stroke="#0CA678" stroke-width="1" />
+<text x="622.0" y="288.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >MOD-03 Concevoir un data lake ou un</text>
+<text x="622.0" y="302.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >lakehouse</text>
+<rect x="616.0" y="317.0" width="262.0" height="36.0" rx="4" fill="#dcf2ec" stroke="#0CA678" stroke-width="1" />
+<text x="622.0" y="330.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >MOD-04 Exploiter les formats de tables</text>
+<text x="622.0" y="344.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >ouverts et le stockage en colonnes</text>
+<rect x="616.0" y="359.0" width="262.0" height="22.0" rx="4" fill="#dfecf9" stroke="#1C7ED6" stroke-width="1" />
+<text x="622.0" y="372.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >SQL-05 Choisir et utiliser des bases NoSQL</text>
+<rect x="616.0" y="387.0" width="262.0" height="36.0" rx="4" fill="#e5eafd" stroke="#4C6EF5" stroke-width="1" />
+<text x="622.0" y="400.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >FND-08 Maîtriser les formats et la sérialisation</text>
+<text x="622.0" y="414.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >des données</text>
+<polygon points="892.0,110.0 1154.0,110.0 1176.0,140.0 1154.0,170.0 892.0,170.0 914.0,140.0" fill="#1f3a93" stroke="#fff" stroke-width="2"/>
+<text x="1042.0" y="137.0" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold" >4. Transformation et</text>
+<text x="1042.0" y="153.0" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold" >modélisation</text>
+<text x="904.0" y="195.0" font-size="10.5" fill="#333" text-anchor="start" >Nettoyage, enrichissement, agrégation et</text>
+<text x="904.0" y="209.0" font-size="10.5" fill="#333" text-anchor="start" >modélisation pour rendre les données</text>
+<text x="904.0" y="223.0" font-size="10.5" fill="#333" text-anchor="start" >exploitables.</text>
+<rect x="900.0" y="233.0" width="262.0" height="36.0" rx="4" fill="#fdf1db" stroke="#F59F00" stroke-width="1" />
+<text x="906.0" y="246.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >TRT-01 Industrialiser les transformations SQL</text>
+<text x="906.0" y="260.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >(analytics engineering)</text>
+<rect x="900.0" y="275.0" width="262.0" height="36.0" rx="4" fill="#fdf1db" stroke="#F59F00" stroke-width="1" />
+<text x="906.0" y="288.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >TRT-02 Traiter de grands volumes en batch</text>
+<text x="906.0" y="302.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >avec un moteur distribué</text>
+<rect x="900.0" y="317.0" width="262.0" height="36.0" rx="4" fill="#fdf1db" stroke="#F59F00" stroke-width="1" />
+<text x="906.0" y="330.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >TRT-04 Comprendre et mettre en œuvre le</text>
+<text x="906.0" y="344.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >traitement de flux</text>
+<rect x="900.0" y="359.0" width="262.0" height="36.0" rx="4" fill="#fdf1db" stroke="#F59F00" stroke-width="1" />
+<text x="906.0" y="372.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >TRT-06 Manipuler des données en Python</text>
+<text x="906.0" y="386.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >(DataFrames)</text>
+<rect x="900.0" y="401.0" width="262.0" height="36.0" rx="4" fill="#dcf2ec" stroke="#0CA678" stroke-width="1" />
+<text x="906.0" y="414.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >MOD-01 Modéliser des données analytiques</text>
+<text x="906.0" y="428.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >(modélisation dimensionnelle)</text>
+<polygon points="1176.0,110.0 1438.0,110.0 1460.0,140.0 1438.0,170.0 1176.0,170.0 1198.0,140.0" fill="#1f3a93" stroke="#fff" stroke-width="2"/>
+<text x="1326.0" y="145.0" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold" >5. Mise à disposition (serving)</text>
+<text x="1188.0" y="195.0" font-size="10.5" fill="#333" text-anchor="start" >Exposition des données aux analystes,</text>
+<text x="1188.0" y="209.0" font-size="10.5" fill="#333" text-anchor="start" >applications, modèles de ML et systèmes d&#x27;IA.</text>
+<rect x="1184.0" y="219.0" width="262.0" height="36.0" rx="4" fill="#ddf0f3" stroke="#1098AD" stroke-width="1" />
+<text x="1190.0" y="232.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >CON-01 Mettre les données à disposition de la</text>
+<text x="1190.0" y="246.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >BI et de l&#x27;analytique</text>
+<rect x="1184.0" y="261.0" width="262.0" height="36.0" rx="4" fill="#ddf0f3" stroke="#1098AD" stroke-width="1" />
+<text x="1190.0" y="274.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >CON-02 Concevoir des data products et</text>
+<text x="1190.0" y="288.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >contribuer à un data mesh</text>
+<rect x="1184.0" y="303.0" width="262.0" height="36.0" rx="4" fill="#ddf0f3" stroke="#1098AD" stroke-width="1" />
+<text x="1190.0" y="316.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >CON-03 Préparer les données pour le machine</text>
+<text x="1190.0" y="330.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >learning et soutenir le MLOps</text>
+<rect x="1184.0" y="345.0" width="262.0" height="36.0" rx="4" fill="#ddf0f3" stroke="#1098AD" stroke-width="1" />
+<text x="1190.0" y="358.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >CON-04 Préparer les données pour l&#x27;IA</text>
+<text x="1190.0" y="372.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >générative (RAG, données non structurées)</text>
+<rect x="1184.0" y="387.0" width="262.0" height="22.0" rx="4" fill="#ddf0f3" stroke="#1098AD" stroke-width="1" />
+<text x="1190.0" y="400.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >CON-05 Exposer des données par API</text>
+<text x="40.0" y="175.0" font-size="1" fill="#1a1a1a" text-anchor="start" ></text>
+<text x="50.0" y="192.0" font-size="1" fill="#1a1a1a" text-anchor="start" ></text>
+<text x="40.0" y="506.0" font-size="14" fill="#1a1a1a" text-anchor="start" font-weight="bold" >Courants transverses (présents à toutes les étapes)</text>
+<rect x="40.0" y="520.0" width="1420.0" height="26.0" rx="6" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1" />
+<text x="52.0" y="538.0" font-size="12" fill="#1a1a1a" text-anchor="start" font-weight="bold" >Sécurité</text>
+<text x="330.0" y="538.0" font-size="10.5" fill="#333" text-anchor="start" >QGS-04 Sécuriser les données et gérer les accès · QGS-05 Respecter confidentialité, réglementation et éthique des données</text>
+<rect x="40.0" y="554.0" width="1420.0" height="26.0" rx="6" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1" />
+<text x="52.0" y="572.0" font-size="12" fill="#1a1a1a" text-anchor="start" font-weight="bold" >Gestion et gouvernance des données</text>
+<text x="330.0" y="572.0" font-size="10.5" fill="#333" text-anchor="start" >QGS-01 Garantir la qualité des données (dimensions, tests, validation) · QGS-02 Gérer les contrats de données et l&#x27;évolution des schémas · QGS-03 Gérer métadonnées, catalogue et lineage</text>
+<rect x="40.0" y="588.0" width="1420.0" height="40.0" rx="6" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1" />
+<text x="52.0" y="606.0" font-size="12" fill="#1a1a1a" text-anchor="start" font-weight="bold" >DataOps et exploitation</text>
+<text x="330.0" y="606.0" font-size="10.5" fill="#333" text-anchor="start" >OPS-01 Automatiser tests et déploiements (CI/CD pour la donnée) · OPS-04 Surveiller et observer les pipelines en production · OPS-05 Gérer les incidents et analyser les causes racines · OPS-06 Définir niveaux de</text>
+<text x="330.0" y="620.0" font-size="10.5" fill="#333" text-anchor="start" >service, fiabilité et continuité · OPS-07 Maîtriser les coûts des plateformes data (FinOps)</text>
+<rect x="40.0" y="636.0" width="1420.0" height="26.0" rx="6" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1" />
+<text x="52.0" y="654.0" font-size="12" fill="#1a1a1a" text-anchor="start" font-weight="bold" >Architecture</text>
+<text x="330.0" y="654.0" font-size="10.5" fill="#333" text-anchor="start" >MOD-06 Choisir une architecture data et arbitrer les compromis · CLD-01 Comprendre les fondamentaux du cloud</text>
+<rect x="40.0" y="670.0" width="1420.0" height="26.0" rx="6" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1" />
+<text x="52.0" y="688.0" font-size="12" fill="#1a1a1a" text-anchor="start" font-weight="bold" >Orchestration</text>
+<text x="330.0" y="688.0" font-size="10.5" fill="#333" text-anchor="start" >ORC-01 Orchestrer des pipelines (DAG, planification, dépendances) · ORC-02 Gérer reprises, backfills et défaillances</text>
+<rect x="40.0" y="704.0" width="1420.0" height="40.0" rx="6" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1" />
+<text x="52.0" y="722.0" font-size="12" fill="#1a1a1a" text-anchor="start" font-weight="bold" >Génie logiciel</text>
+<text x="330.0" y="722.0" font-size="10.5" fill="#333" text-anchor="start" >FND-01 Programmer en Python pour la donnée · FND-05 Gérer le code avec Git · FND-06 Appliquer les pratiques de qualité logicielle (tests, revue, clean code) · OPS-02 Conteneuriser et exécuter des charges data</text>
+<text x="330.0" y="736.0" font-size="10.5" fill="#333" text-anchor="start" >(Docker, Kubernetes) · OPS-03 Décrire l&#x27;infrastructure par le code (IaC)</text>
+<text x="40.0" y="850.0" font-size="11" fill="#333" text-anchor="start" >L&#x27;étape 1 (génération) est grisée : les systèmes sources sont rarement sous la responsabilité du Data Engineer, qui doit néanmoins les comprendre.</text>
+<text x="30.0" y="872.0" font-size="10.5" fill="#555" text-anchor="start" >Source : Referentiel_Roadmap.json v1.0.0 (2026-12-13) — corpus de 65 offres et 18 sources de référence.</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTphZDI4NjI0NS1mMzcxLTRiOTAtOGJiYy1kZTVhYTdlZjY2NTEAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaH70FnoouU2JUlm9O+djUHkAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDoxMDU2MGY0YS1lY2U0LTQ5OTMtOGFkNi05OWI2ZmZlY2Q5YzNscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoKS5IYE4j75b5txOxnnkXNgAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggIP5ooUxfr5YboOpn4x5DNibo6BvRbQSY0amvXn4Ndw2kZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaAS7RQMqFmYO7BLQM+xEjLkAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIODJNn30kbRTyUfsWO04YETLIfEjjAKAgcX/v9i1tACMZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GUCyZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmFkMjg2MjQ1LWYzNzEtNGI5MC04YmJjLWRlNWFhN2VmNjY1MS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmM1ZmIyYTUwLTA3ODItNGE3Yi1hNGJlLWYzNTJmMGVhYThlOXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCAg/mihTF+vlhug6mfjHkM2JujoG9FtBJjRqa9efg13DaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggqZmQD7eRbuq5rw9bkMZ4TZUOuK0tginLk8hiXcsxLFmiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg57VFF8znSuG3GReltZSE+i134KUREMxz8OLLBn4Nxwx0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQL0ahS0BG1dbOAsFWHFYJuRU2RTsN64IrIvBTBsEUO0EMd9Scpep9xn6L5hEa7mdJYQ3yhbgR9aW3SMtOZGKsHA=</c2pa:manifest></metadata></svg>

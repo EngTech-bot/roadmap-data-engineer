@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 960" width="1500" height="960" font-family="'DejaVu Sans', Verdana, 'Segoe UI', Arial, sans-serif" role="img" aria-labelledby="t d" xmlns:c2pa="http://c2pa.org/manifest">
+<title id="t">Progression des projets intégrateurs</title>
+<desc id="d">Six projets de difficulté croissante, prérequis et compétences mobilisées.</desc>
+<defs>
+<marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker>
+<marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10" fill="none" stroke="#777" stroke-width="1.6"/></marker>
+<marker id="arrb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f3a93"/></marker>
+</defs>
+<rect x="0" y="0" width="1500" height="960" fill="#ffffff"/>
+<text x="30.0" y="42.0" font-size="26" fill="#111" text-anchor="start" font-weight="bold" >Progression des projets intégrateurs</text>
+<text x="30.0" y="66.0" font-size="13" fill="#444" text-anchor="start" >Escalier de difficulté : chaque projet réutilise les acquis des précédents (flèches = prérequis)</text>
+<line x1="30.0" y1="78.0" x2="1470.0" y2="78.0" stroke="#ccc" stroke-width="1"/>
+<path d="M150.0,640.0 C150.0,605.0 240.0,605.0 277.0,605.0" stroke="#7c2d12" stroke-width="1.8" fill="none" marker-end="url(#arr)" opacity="0.85"/>
+<path d="M390.0,535.0 C390.0,500.0 480.0,500.0 517.0,500.0" stroke="#7c2d12" stroke-width="1.8" fill="none" marker-end="url(#arr)" opacity="0.85"/>
+<path d="M390.0,535.0 C390.0,290.0 960.0,290.0 997.0,290.0" stroke="#7c2d12" stroke-width="1.8" fill="none" marker-end="url(#arr)" opacity="0.85"/>
+<path d="M630.0,430.0 C630.0,185.0 1200.0,185.0 1237.0,185.0" stroke="#7c2d12" stroke-width="1.8" fill="none" marker-end="url(#arr)" opacity="0.85"/>
+<path d="M630.0,430.0 C630.0,395.0 720.0,395.0 757.0,395.0" stroke="#7c2d12" stroke-width="1.8" fill="none" marker-end="url(#arr)" opacity="0.85"/>
+<rect x="40.0" y="640.0" width="220.0" height="176.0" rx="10" fill="#fff7e6" stroke="#b45309" stroke-width="1.6" />
+<rect x="40.0" y="640.0" width="220.0" height="28.0" rx="10" fill="#b45309" stroke="none" stroke-width="1" />
+<rect x="40.0" y="658.0" width="220.0" height="10.0" rx="0" fill="#b45309" stroke="none" stroke-width="1" />
+<text x="50.0" y="659.0" font-size="12" fill="#fff" text-anchor="start" font-weight="bold" >P1 · étape E2</text>
+<text x="250.0" y="659.0" font-size="10.5" fill="#fff" text-anchor="end" >difficulté 1/4</text>
+<text x="50.0" y="686.0" font-size="11.5" fill="#1a1a1a" text-anchor="start" font-weight="bold" >Pipeline d&#x27;ingestion batch</text>
+<text x="50.0" y="701.0" font-size="11.5" fill="#1a1a1a" text-anchor="start" font-weight="bold" >fiable</text>
+<text x="50.0" y="720.0" font-size="9.5" fill="#7c2d12" text-anchor="start" font-weight="bold" >10 compétences :</text>
+<text x="50.0" y="734.0" font-size="9.5" fill="#333" text-anchor="start" >FND-01, FND-03, FND-05, SQL-01,</text>
+<text x="50.0" y="746.0" font-size="9.5" fill="#333" text-anchor="start" >SQL-02, ING-01, ING-02, ING-05, TRT-06,</text>
+<text x="50.0" y="758.0" font-size="9.5" fill="#333" text-anchor="start" >FND-08</text>
+<text x="50.0" y="806.0" font-size="9.5" fill="#444" text-anchor="start" font-style="italic" >Prérequis : FND-01, SQL-01</text>
+<rect x="30.0" y="870.0" width="240.0" height="30.0" rx="0" fill="#e2e8f0" stroke="#94a3b8" stroke-width="0.8" />
+<text x="150.0" y="892.0" font-size="10" fill="#334155" text-anchor="middle" >P1 — difficulté 1/4</text>
+<rect x="280.0" y="535.0" width="220.0" height="176.0" rx="10" fill="#fff7e6" stroke="#b45309" stroke-width="1.6" />
+<rect x="280.0" y="535.0" width="220.0" height="28.0" rx="10" fill="#b45309" stroke="none" stroke-width="1" />
+<rect x="280.0" y="553.0" width="220.0" height="10.0" rx="0" fill="#b45309" stroke="none" stroke-width="1" />
+<text x="290.0" y="554.0" font-size="12" fill="#fff" text-anchor="start" font-weight="bold" >P2 · étape E3</text>
+<text x="490.0" y="554.0" font-size="10.5" fill="#fff" text-anchor="end" >difficulté 2/4</text>
+<text x="290.0" y="581.0" font-size="11.5" fill="#1a1a1a" text-anchor="start" font-weight="bold" >Entrepôt analytique et</text>
+<text x="290.0" y="596.0" font-size="11.5" fill="#1a1a1a" text-anchor="start" font-weight="bold" >modélisation dimensionnelle</text>
+<text x="290.0" y="615.0" font-size="9.5" fill="#7c2d12" text-anchor="start" font-weight="bold" >10 compétences :</text>
+<text x="290.0" y="629.0" font-size="9.5" fill="#333" text-anchor="start" >MOD-01, MOD-02, TRT-01, ING-03,</text>
+<text x="290.0" y="641.0" font-size="9.5" fill="#333" text-anchor="start" >QGS-01, CON-01, PRO-01, PRO-02,</text>
+<text x="290.0" y="653.0" font-size="9.5" fill="#333" text-anchor="start" >PRO-03, SQL-04</text>
+<text x="290.0" y="701.0" font-size="9.5" fill="#444" text-anchor="start" font-style="italic" >Prérequis : P1, SQL-01</text>
+<rect x="270.0" y="840.0" width="240.0" height="60.0" rx="0" fill="#e2e8f0" stroke="#94a3b8" stroke-width="0.8" />
+<text x="390.0" y="892.0" font-size="10" fill="#334155" text-anchor="middle" >P2 — difficulté 2/4</text>
+<rect x="520.0" y="430.0" width="220.0" height="164.0" rx="10" fill="#fff7e6" stroke="#b45309" stroke-width="1.6" />
+<rect x="520.0" y="430.0" width="220.0" height="28.0" rx="10" fill="#b45309" stroke="none" stroke-width="1" />
+<rect x="520.0" y="448.0" width="220.0" height="10.0" rx="0" fill="#b45309" stroke="none" stroke-width="1" />
+<text x="530.0" y="449.0" font-size="12" fill="#fff" text-anchor="start" font-weight="bold" >P3 · étape E3</text>
+<text x="730.0" y="449.0" font-size="10.5" fill="#fff" text-anchor="end" >difficulté 3/4</text>
+<text x="530.0" y="476.0" font-size="11.5" fill="#1a1a1a" text-anchor="start" font-weight="bold" >Orchestration et</text>
+<text x="530.0" y="491.0" font-size="11.5" fill="#1a1a1a" text-anchor="start" font-weight="bold" >industrialisation</text>
+<text x="530.0" y="510.0" font-size="9.5" fill="#7c2d12" text-anchor="start" font-weight="bold" >7 compétences :</text>
+<text x="530.0" y="524.0" font-size="9.5" fill="#333" text-anchor="start" >ORC-01, ORC-02, OPS-01, OPS-02,</text>
+<text x="530.0" y="536.0" font-size="9.5" fill="#333" text-anchor="start" >OPS-04, FND-06, PRO-04</text>
+<text x="530.0" y="584.0" font-size="9.5" fill="#444" text-anchor="start" font-style="italic" >Prérequis : P2</text>
+<rect x="510.0" y="810.0" width="240.0" height="90.0" rx="0" fill="#e2e8f0" stroke="#94a3b8" stroke-width="0.8" />
+<text x="630.0" y="892.0" font-size="10" fill="#334155" text-anchor="middle" >P3 — difficulté 3/4</text>
+<rect x="760.0" y="325.0" width="220.0" height="176.0" rx="10" fill="#fff7e6" stroke="#b45309" stroke-width="1.6" />
+<rect x="760.0" y="325.0" width="220.0" height="28.0" rx="10" fill="#b45309" stroke="none" stroke-width="1" />
+<rect x="760.0" y="343.0" width="220.0" height="10.0" rx="0" fill="#b45309" stroke="none" stroke-width="1" />
+<text x="770.0" y="344.0" font-size="12" fill="#fff" text-anchor="start" font-weight="bold" >P6 · étape E4</text>
+<text x="970.0" y="344.0" font-size="10.5" fill="#fff" text-anchor="end" >difficulté 4/4</text>
+<text x="770.0" y="371.0" font-size="11.5" fill="#1a1a1a" text-anchor="start" font-weight="bold" >Plateforme cloud de bout en</text>
+<text x="770.0" y="386.0" font-size="11.5" fill="#1a1a1a" text-anchor="start" font-weight="bold" >bout (projet intégrateur final)</text>
+<text x="770.0" y="405.0" font-size="9.5" fill="#7c2d12" text-anchor="start" font-weight="bold" >12 compétences :</text>
+<text x="770.0" y="419.0" font-size="9.5" fill="#333" text-anchor="start" >CLD-01, CLD-02, CLD-03, OPS-03,</text>
+<text x="770.0" y="431.0" font-size="9.5" fill="#333" text-anchor="start" >QGS-04, QGS-05, OPS-05, OPS-06,</text>
+<text x="770.0" y="443.0" font-size="9.5" fill="#333" text-anchor="start" >OPS-07, MOD-06, PRO-02, PRO-07</text>
+<text x="770.0" y="491.0" font-size="9.5" fill="#444" text-anchor="start" font-style="italic" >Prérequis : P3</text>
+<rect x="750.0" y="780.0" width="240.0" height="120.0" rx="0" fill="#e2e8f0" stroke="#94a3b8" stroke-width="0.8" />
+<text x="870.0" y="892.0" font-size="10" fill="#334155" text-anchor="middle" >P6 — difficulté 4/4</text>
+<rect x="1000.0" y="220.0" width="220.0" height="164.0" rx="10" fill="#fff7e6" stroke="#b45309" stroke-width="1.6" />
+<rect x="1000.0" y="220.0" width="220.0" height="28.0" rx="10" fill="#b45309" stroke="none" stroke-width="1" />
+<rect x="1000.0" y="238.0" width="220.0" height="10.0" rx="0" fill="#b45309" stroke="none" stroke-width="1" />
+<text x="1010.0" y="239.0" font-size="12" fill="#fff" text-anchor="start" font-weight="bold" >P4 · étape E5</text>
+<text x="1210.0" y="239.0" font-size="10.5" fill="#fff" text-anchor="end" >difficulté 3/4</text>
+<text x="1010.0" y="266.0" font-size="11.5" fill="#1a1a1a" text-anchor="start" font-weight="bold" >Lakehouse et traitement</text>
+<text x="1010.0" y="281.0" font-size="11.5" fill="#1a1a1a" text-anchor="start" font-weight="bold" >distribué</text>
+<text x="1010.0" y="300.0" font-size="9.5" fill="#7c2d12" text-anchor="start" font-weight="bold" >7 compétences :</text>
+<text x="1010.0" y="314.0" font-size="9.5" fill="#333" text-anchor="start" >MOD-03, MOD-04, TRT-02, TRT-03,</text>
+<text x="1010.0" y="326.0" font-size="9.5" fill="#333" text-anchor="start" >FND-08, QGS-03, CON-03</text>
+<text x="1010.0" y="374.0" font-size="9.5" fill="#444" text-anchor="start" font-style="italic" >Prérequis : P2, TRT-02</text>
+<rect x="990.0" y="810.0" width="240.0" height="90.0" rx="0" fill="#e2e8f0" stroke="#94a3b8" stroke-width="0.8" />
+<text x="1110.0" y="892.0" font-size="10" fill="#334155" text-anchor="middle" >P4 — difficulté 3/4</text>
+<rect x="1240.0" y="115.0" width="220.0" height="164.0" rx="10" fill="#fff7e6" stroke="#b45309" stroke-width="1.6" />
+<rect x="1240.0" y="115.0" width="220.0" height="28.0" rx="10" fill="#b45309" stroke="none" stroke-width="1" />
+<rect x="1240.0" y="133.0" width="220.0" height="10.0" rx="0" fill="#b45309" stroke="none" stroke-width="1" />
+<text x="1250.0" y="134.0" font-size="12" fill="#fff" text-anchor="start" font-weight="bold" >P5 · étape E5</text>
+<text x="1450.0" y="134.0" font-size="10.5" fill="#fff" text-anchor="end" >difficulté 4/4</text>
+<text x="1250.0" y="161.0" font-size="11.5" fill="#1a1a1a" text-anchor="start" font-weight="bold" >Streaming temps réel avec</text>
+<text x="1250.0" y="176.0" font-size="11.5" fill="#1a1a1a" text-anchor="start" font-weight="bold" >CDC</text>
+<text x="1250.0" y="195.0" font-size="9.5" fill="#7c2d12" text-anchor="start" font-weight="bold" >7 compétences :</text>
+<text x="1250.0" y="209.0" font-size="9.5" fill="#333" text-anchor="start" >ING-04, TRT-04, TRT-05, QGS-02, OPS-04,</text>
+<text x="1250.0" y="221.0" font-size="9.5" fill="#333" text-anchor="start" >SQL-03, FND-04</text>
+<text x="1250.0" y="269.0" font-size="9.5" fill="#444" text-anchor="start" font-style="italic" >Prérequis : P3, TRT-04</text>
+<rect x="1230.0" y="780.0" width="240.0" height="120.0" rx="0" fill="#e2e8f0" stroke="#94a3b8" stroke-width="0.8" />
+<text x="1350.0" y="892.0" font-size="10" fill="#334155" text-anchor="middle" >P5 — difficulté 4/4</text>
+<text x="40.0" y="120.0" font-size="11" fill="#333" text-anchor="start" >P6 (plateforme cloud de bout en bout) est le projet intégrateur final du parcours commun (E4) ; P4 et P5 approfondissent les compétences avancées (E5).</text>
+<text x="30.0" y="938.0" font-size="10.5" fill="#555" text-anchor="start" >Source : Referentiel_Roadmap.json v1.0.0 (2026-12-13) — corpus de 65 offres et 18 sources de référence.</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTplZDZhMGU3YS0yYmY5LTQwNDgtYmY5My0yMTljNjgwNTc0NTIAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaOfxIdhnt9O0pJQLtI8FUFEAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpiZWExZTVmOS0yNzk3LTQxMDEtOTMxMi01MjE0NGVkNjVkMmFscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo3cieH8G6CyCsGAvnYEU3aAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggOpYSLZWrCHK2W1g56peuBh2HfNs54kv0nTbK7jKFm+WkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaEtbDmMEQPwYSHQ553RfFLUAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIHFbmom7TaH9GcAZmIweXFeYv/aO7CFxft11gT+0i2IlZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GS5xZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmVkNmEwZTdhLTJiZjktNDA0OC1iZjkzLTIxOWM2ODA1NzQ1Mi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjNiMTU5OTcwLTAzODMtNDNiNy04MjJlLTczYzA0NTdmOGExN3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCA6lhItlasIcrZbWDnql64GHYd82zniS/SdNsruMoWb5aJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggI4uVRQHHndjJnQ5/mJ0HF43SksTaOa+kFRp6WICUDvaiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggpgQvdGDLFUmkX7b8TCAxSPOxBVvW/mhzxj83NeS07gt0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQPe8prv2VzI2XedwmnuPrG5oGfND7rM3AdMBCdQq4usb/xGFH07UDSPwasnpisKXEx+0po1ofgiFFvwJ5w7xJBw=</c2pa:manifest></metadata></svg>

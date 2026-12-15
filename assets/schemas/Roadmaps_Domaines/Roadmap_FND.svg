@@ -1,0 +1,253 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1356" width="1500" height="1356" font-family="'DejaVu Sans', Verdana, 'Segoe UI', Arial, sans-serif" role="img" aria-labelledby="t d" xmlns:c2pa="http://c2pa.org/manifest">
+<title id="t">Roadmap du domaine FND — Fondamentaux informatiques et génie logiciel</title>
+<desc id="d">Sous-domaines, compétences, notions et sous-notions du domaine Fondamentaux informatiques et génie logiciel.</desc>
+<defs>
+<marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker>
+<marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10" fill="none" stroke="#777" stroke-width="1.6"/></marker>
+<marker id="arrb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f3a93"/></marker>
+</defs>
+<rect x="0" y="0" width="1500" height="1356" fill="#ffffff"/>
+<text x="30.0" y="42.0" font-size="26" fill="#111" text-anchor="start" font-weight="bold" >Roadmap détaillée — FND Fondamentaux informatiques et génie logiciel</text>
+<text x="30.0" y="66.0" font-size="13" fill="#444" text-anchor="start" >Programmation, systèmes, réseaux, gestion de versions et qualité logicielle : le socle commun à tout travail d&#x27;ingénierie.</text>
+<line x1="30.0" y1="78.0" x2="1470.0" y2="78.0" stroke="#ccc" stroke-width="1"/>
+<rect x="30.0" y="88.0" width="1440.0" height="0.0" rx="6" fill="none" stroke="none" stroke-width="1" />
+<text x="30.0" y="102.0" font-size="13" fill="#1a1a1a" text-anchor="start" font-weight="bold" >Légende</text>
+<rect x="30.0" y="114.0" width="34.0" height="18.0" rx="4" fill="#f4f4f4" stroke="#333" stroke-width="1.6" stroke-dasharray="2,3" />
+<text x="47.0" y="127.0" font-size="8.5" fill="#1a1a1a" text-anchor="middle" font-weight="bold" >PRÉ</text>
+<text x="70.0" y="127.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Prérequis</text>
+<rect x="147.3" y="114.0" width="34.0" height="18.0" rx="4" fill="#f4f4f4" stroke="#333" stroke-width="3.0" />
+<text x="164.3" y="127.0" font-size="8.5" fill="#1a1a1a" text-anchor="middle" font-weight="bold" >SOC</text>
+<text x="187.3" y="127.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Socle indispensable</text>
+<rect x="322.2" y="114.0" width="34.0" height="18.0" rx="4" fill="#f4f4f4" stroke="#333" stroke-width="1.3" />
+<text x="339.2" y="127.0" font-size="8.5" fill="#1a1a1a" text-anchor="middle" font-weight="bold" >REC</text>
+<text x="362.2" y="127.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Recommandée</text>
+<rect x="470.5" y="114.0" width="34.0" height="18.0" rx="4" fill="#f4f4f4" stroke="#333" stroke-width="1.6" stroke-dasharray="7,4" />
+<text x="487.5" y="127.0" font-size="8.5" fill="#1a1a1a" text-anchor="middle" font-weight="bold" >SPÉ</text>
+<text x="510.5" y="127.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Spécialisée</text>
+<rect x="598.5" y="114.0" width="34.0" height="18.0" rx="4" fill="#f4f4f4" stroke="#333" stroke-width="1.3" />
+<rect x="601.5" y="117.0" width="28.0" height="12.0" rx="3" fill="none" stroke="#333" stroke-width="0.8" />
+<text x="615.5" y="127.0" font-size="8.5" fill="#1a1a1a" text-anchor="middle" font-weight="bold" >AVA</text>
+<text x="638.5" y="127.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Avancée</text>
+<circle cx="721.2" cy="123.0" r="2.8" fill="#222" stroke="#222" stroke-width="0.8"/>
+<circle cx="729.2" cy="123.0" r="2.8" fill="#222" stroke="#222" stroke-width="0.8"/>
+<circle cx="737.2" cy="123.0" r="2.8" fill="#222" stroke="#222" stroke-width="0.8"/>
+<text x="747.2" y="127.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Preuve forte</text>
+<circle cx="836.7" cy="123.0" r="2.8" fill="#222" stroke="#222" stroke-width="0.8"/>
+<circle cx="844.7" cy="123.0" r="2.8" fill="#222" stroke="#222" stroke-width="0.8"/>
+<circle cx="852.7" cy="123.0" r="2.8" fill="#fff" stroke="#222" stroke-width="0.8"/>
+<text x="862.7" y="127.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Preuve modérée</text>
+<circle cx="974.9" cy="123.0" r="2.8" fill="#222" stroke="#222" stroke-width="0.8"/>
+<circle cx="982.9" cy="123.0" r="2.8" fill="#fff" stroke="#222" stroke-width="0.8"/>
+<circle cx="990.9" cy="123.0" r="2.8" fill="#fff" stroke="#222" stroke-width="0.8"/>
+<text x="1000.9" y="127.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Preuve limitée</text>
+<text x="1107.9" y="128.0" font-size="13" fill="#b8860b" text-anchor="middle" >★</text>
+<text x="1117.9" y="127.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Émergent</text>
+<rect x="30.0" y="160.0" width="230.0" height="50.0" rx="10" fill="#4C6EF5" stroke="#354dab" stroke-width="2" />
+<text x="145.0" y="181.5" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold" >Fondamentaux informatiques</text>
+<text x="145.0" y="196.5" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold" >et génie logiciel</text>
+<text x="720.0" y="235.0" font-size="13" fill="#1a1a1a" text-anchor="start" font-weight="bold" >Notions et sous-notions</text>
+<text x="300.0" y="235.0" font-size="13" fill="#1a1a1a" text-anchor="start" font-weight="bold" >Compétences (ordre de progression conseillé)</text>
+<line x1="145.0" y1="210.0" x2="145.0" y2="1156.0" stroke="#4C6EF5" stroke-width="4"/>
+<rect x="60.0" y="252.0" width="170.0" height="24.0" rx="12" fill="#fff" stroke="#4C6EF5" stroke-width="1.6" />
+<text x="145.0" y="268.0" font-size="10.5" fill="#2d4293" text-anchor="middle" font-weight="bold" >Programmation</text>
+<line x1="230.0" y1="264.0" x2="300.0" y2="282.8" stroke="#94a3b8" stroke-width="1.3"/>
+<g class="comp" data-id="FND-01">
+<rect x="300.0" y="250.0" width="380.0" height="65.6" rx="6" fill="#e9edfd" stroke="#354dab" stroke-width="3.0" />
+<rect x="300.0" y="250.0" width="6.0" height="65.6" rx="2" fill="#4C6EF5" stroke="none" stroke-width="0" />
+<text x="312.0" y="266.0" font-size="10.5" fill="#293c86" text-anchor="start" font-weight="bold" >FND-01</text>
+<rect x="645.2" y="255.0" width="28.8" height="14.0" rx="3" fill="#ffffff" stroke="#333" stroke-width="0.8" />
+<text x="659.6" y="265.5" font-size="9" fill="#222" text-anchor="middle" font-weight="bold" >SOC</text>
+<circle cx="637.2" cy="262.0" r="2.8" fill="#222" stroke="#222" stroke-width="0.8"/>
+<circle cx="629.2" cy="262.0" r="2.8" fill="#222" stroke="#222" stroke-width="0.8"/>
+<circle cx="621.2" cy="262.0" r="2.8" fill="#222" stroke="#222" stroke-width="0.8"/>
+<text x="312.0" y="282.0" font-size="12" fill="#111" text-anchor="start" >Programmer en Python pour la donnée</text>
+<text x="312.0" y="308.6" font-size="9.5" fill="#333" text-anchor="start" >Niveaux J/C/S/L : J2  C3  S3  L3</text>
+</g>
+<line x1="680.0" y1="266.0" x2="710.0" y2="266.0" stroke="#cbd5e1" stroke-width="1"/>
+<circle cx="723.0" cy="260.0" r="2.5" fill="#4C6EF5" stroke="none" stroke-width="1"/>
+<text x="732.0" y="264.0" font-size="10.5" fill="#222" text-anchor="start" >Bases du langage : types, structures de contrôle, fonctions, exceptions</text>
+<circle cx="723.0" cy="278.0" r="2.5" fill="#4C6EF5" stroke="none" stroke-width="1"/>
+<text x="732.0" y="282.0" font-size="10.5" fill="#222" text-anchor="start" >Structures de données : listes, dictionnaires, ensembles, compréhension</text>
+<circle cx="723.0" cy="296.0" r="2.5" fill="#4C6EF5" stroke="none" stroke-width="1"/>
+<text x="732.0" y="300.0" font-size="10.5" fill="#222" text-anchor="start" >Modularité : modules, paquets, environnements virtuels, gestion des dépendances</text>
+<circle cx="723.0" cy="314.0" r="2.5" fill="#4C6EF5" stroke="none" stroke-width="1"/>
+<text x="732.0" y="318.0" font-size="10.5" fill="#222" text-anchor="start" >Entrées/sorties : fichiers, encodages, JSON, CSV, requêtes HTTP</text>
+<circle cx="723.0" cy="332.0" r="2.5" fill="#4C6EF5" stroke="none" stroke-width="1"/>
+<text x="732.0" y="336.0" font-size="10.5" fill="#222" text-anchor="start" >Programmation robuste : gestion d&#x27;erreurs, logging, typage, configuration</text>
+<line x1="30.0" y1="380.0" x2="1470.0" y2="380.0" stroke="#eef2f7" stroke-width="1"/>
+<line x1="145.0" y1="402.0" x2="300.0" y2="428.6" stroke="#94a3b8" stroke-width="1.3"/>
+<g class="comp" data-id="FND-02">
+<rect x="300.0" y="388.0" width="380.0" height="81.2" rx="6" fill="#e9edfd" stroke="#354dab" stroke-width="1.6" stroke-dasharray="2,3" />
+<rect x="300.0" y="388.0" width="6.0" height="81.2" rx="2" fill="#4C6EF5" stroke="none" stroke-width="0" />
+<text x="312.0" y="404.0" font-size="10.5" fill="#293c86" text-anchor="start" font-weight="bold" >FND-02</text>
+<rect x="646.3" y="393.0" width="27.7" height="14.0" rx="3" fill="#ffffff" stroke="#333" stroke-width="0.8" />
+<text x="660.2" y="403.5" font-size="9" fill="#222" text-anchor="middle" font-weight="bold" >PRÉ</text>
+<circle cx="638.3" cy="400.0" r="2.8" fill="#ffffff" stroke="#222" stroke-width="0.8"/>
+<circle cx="630.3" cy="400.0" r="2.8" fill="#ffffff" stroke="#222" stroke-width="0.8"/>
+<circle cx="622.3" cy="400.0" r="2.8" fill="#222" stroke="#222" stroke-width="0.8"/>
+<text x="312.0" y="420.0" font-size="12" fill="#111" text-anchor="start" >Raisonner avec l&#x27;algorithmique et les structures de</text>
+<text x="312.0" y="435.6" font-size="12" fill="#111" text-anchor="start" >données</text>
+<text x="312.0" y="462.2" font-size="9.5" fill="#333" text-anchor="start" >Niveaux J/C/S/L : J1  C2  S2  L2</text>
+</g>
+<line x1="680.0" y1="404.0" x2="710.0" y2="404.0" stroke="#cbd5e1" stroke-width="1"/>
+<circle cx="723.0" cy="398.0" r="2.5" fill="#4C6EF5" stroke="none" stroke-width="1"/>
+<text x="732.0" y="402.0" font-size="10.5" fill="#222" text-anchor="start" >Complexité : notation O, temps, mémoire</text>
+<circle cx="723.0" cy="416.0" r="2.5" fill="#4C6EF5" stroke="none" stroke-width="1"/>
+<text x="732.0" y="420.0" font-size="10.5" fill="#222" text-anchor="start" >Structures : tableaux, tables de hachage, arbres, files, tas</text>
+<circle cx="723.0" cy="434.0" r="2.5" fill="#4C6EF5" stroke="none" stroke-width="1"/>
+<text x="732.0" y="438.0" font-size="10.5" fill="#222" text-anchor="start" >Algorithmes : tri, recherche, hachage, parcours</text>
+<circle cx="723.0" cy="452.0" r="2.5" fill="#4C6EF5" stroke="none" stroke-width="1"/>
+<text x="732.0" y="456.0" font-size="10.5" fill="#222" text-anchor="start" >Traitement par lots et flux : lecture en streaming, générateurs</text>
+<line x1="30.0" y1="500.0" x2="1470.0" y2="500.0" stroke="#eef2f7" stroke-width="1"/>
+<line x1="145.0" y1="522.0" x2="300.0" y2="540.8" stroke="#94a3b8" stroke-width="1.3"/>
+<g class="comp" data-id="FND-07">
+<rect x="300.0" y="508.0" width="380.0" height="65.6" rx="6" fill="#e9edfd" stroke="#354dab" stroke-width="1.6" stroke-dasharray="7,4" />
+<rect x="300.0" y="508.0" width="6.0" height="65.6" rx="2" fill="#4C6EF5" stroke="none" stroke-width="0" />
+<text x="312.0" y="524.0" font-size="10.5" fill="#293c86" text-anchor="start" font-weight="bold" >FND-07</text>
+<rect x="646.8" y="513.0" width="27.2" height="14.0" rx="3" fill="#ffffff" stroke="#333" stroke-width="0.8" />
+<text x="660.4" y="523.5" font-size="9" fill="#222" text-anchor="middle" font-weight="bold" >SPÉ</text>
+<circle cx="638.8" cy="520.0" r="2.8" fill="#ffffff" stroke="#222" stroke-width="0.8"/>
+<circle cx="630.8" cy="520.0" r="2.8" fill="#ffffff" stroke="#222" stroke-width="0.8"/>
+<circle cx="622.8" cy="520.0" r="2.8" fill="#222" stroke="#222" stroke-width="0.8"/>
+<text x="312.0" y="540.0" font-size="12" fill="#111" text-anchor="start" >Programmer dans un langage JVM (Scala ou Java)</text>
+<text x="312.0" y="566.6" font-size="9.5" fill="#333" text-anchor="start" >Niveaux J/C/S/L : J0  C1  S2  L2</text>
+</g>
+<text x="300.0" y="586.6" font-size="10" fill="#444" text-anchor="start" font-style="italic" >↳ requiert aussi : TRT-02</text>
+<line x1="680.0" y1="524.0" x2="710.0" y2="524.0" stroke="#cbd5e1" stroke-width="1"/>
+<circle cx="723.0" cy="518.0" r="2.5" fill="#4C6EF5" stroke="none" stroke-width="1"/>
+<text x="732.0" y="522.0" font-size="10.5" fill="#222" text-anchor="start" >Typage statique et compilation</text>
+<circle cx="723.0" cy="536.0" r="2.5" fill="#4C6EF5" stroke="none" stroke-width="1"/>
+<text x="732.0" y="540.0" font-size="10.5" fill="#222" text-anchor="start" >Programmation fonctionnelle : immutabilité, fonctions d&#x27;ordre supérieur</text>
+<circle cx="723.0" cy="554.0" r="2.5" fill="#4C6EF5" stroke="none" stroke-width="1"/>
+<text x="732.0" y="558.0" font-size="10.5" fill="#222" text-anchor="start" >Build : sbt, Maven, Gradle</text>
+<circle cx="723.0" cy="572.0" r="2.5" fill="#4C6EF5" stroke="none" stroke-width="1"/>
+<text x="732.0" y="576.0" font-size="10.5" fill="#222" text-anchor="start" >API Spark/Flink en Scala ou Java</text>
+<line x1="30.0" y1="620.0" x2="1470.0" y2="620.0" stroke="#eef2f7" stroke-width="1"/>
+<rect x="60.0" y="630.0" width="170.0" height="24.0" rx="12" fill="#fff" stroke="#4C6EF5" stroke-width="1.6" />
+<text x="145.0" y="646.0" font-size="10.5" fill="#2d4293" text-anchor="middle" font-weight="bold" >Systèmes</text>
+<line x1="230.0" y1="642.0" x2="300.0" y2="660.8" stroke="#94a3b8" stroke-width="1.3"/>
+<g class="comp" data-id="FND-03">
+<rect x="300.0" y="628.0" width="380.0" height="65.6" rx="6" fill="#e9edfd" stroke="#354dab" stroke-width="1.6" stroke-dasharray="2,3" />
+<rect x="300.0" y="628.0" width="6.0" height="65.6" rx="2" fill="#4C6EF5" stroke="none" stroke-width="0" />
+<text x="312.0" y="644.0" font-size="10.5" fill="#293c86" text-anchor="start" font-weight="bold" >FND-03</text>
+<rect x="646.3" y="633.0" width="27.7" height="14.0" rx="3" fill="#ffffff" stroke="#333" stroke-width="0.8" />
+<text x="660.2" y="643.5" font-size="9" fill="#222" text-anchor="middle" font-weight="bold" >PRÉ</text>
+<circle cx="638.3" cy="640.0" r="2.8" fill="#ffffff" stroke="#222" stroke-width="0.8"/>
+<circle cx="630.3" cy="640.0" r="2.8" fill="#222" stroke="#222" stroke-width="0.8"/>
+<circle cx="622.3" cy="640.0" r="2.8" fill="#222" stroke="#222" stroke-width="0.8"/>
+<text x="312.0" y="660.0" font-size="12" fill="#111" text-anchor="start" >Utiliser Linux et la ligne de commande</text>
+<text x="312.0" y="686.6" font-size="9.5" fill="#333" text-anchor="start" >Niveaux J/C/S/L : J2  C2  S3  L3</text>
+</g>
+<line x1="680.0" y1="644.0" x2="710.0" y2="644.0" stroke="#cbd5e1" stroke-width="1"/>
+<circle cx="723.0" cy="638.0" r="2.5" fill="#4C6EF5" stroke="none" stroke-width="1"/>
+<text x="732.0" y="642.0" font-size="10.5" fill="#222" text-anchor="start" >Système de fichiers : chemins, droits, propriétaires</text>
+<circle cx="723.0" cy="656.0" r="2.5" fill="#4C6EF5" stroke="none" stroke-width="1"/>
+<text x="732.0" y="660.0" font-size="10.5" fill="#222" text-anchor="start" >Processus : signaux, variables d&#x27;environnement, cron</text>
+<circle cx="723.0" cy="674.0" r="2.5" fill="#4C6EF5" stroke="none" stroke-width="1"/>
+<text x="732.0" y="678.0" font-size="10.5" fill="#222" text-anchor="start" >Outils texte : grep, sed, awk, head, tail, wc</text>
+<circle cx="723.0" cy="692.0" r="2.5" fill="#4C6EF5" stroke="none" stroke-width="1"/>
+<text x="732.0" y="696.0" font-size="10.5" fill="#222" text-anchor="start" >Scripts shell : paramètres, codes retour, pipes</text>
+<circle cx="723.0" cy="710.0" r="2.5" fill="#4C6EF5" stroke="none" stroke-width="1"/>
+<text x="732.0" y="714.0" font-size="10.5" fill="#222" text-anchor="start" >Accès distant : SSH, transfert de fichiers</text>
+<line x1="30.0" y1="758.0" x2="1470.0" y2="758.0" stroke="#eef2f7" stroke-width="1"/>
+<line x1="145.0" y1="780.0" x2="300.0" y2="806.6" stroke="#94a3b8" stroke-width="1.3"/>
+<g class="comp" data-id="FND-04">
+<rect x="300.0" y="766.0" width="380.0" height="81.2" rx="6" fill="#e9edfd" stroke="#354dab" stroke-width="1.6" stroke-dasharray="2,3" />
+<rect x="300.0" y="766.0" width="6.0" height="81.2" rx="2" fill="#4C6EF5" stroke="none" stroke-width="0" />
+<text x="312.0" y="782.0" font-size="10.5" fill="#293c86" text-anchor="start" font-weight="bold" >FND-04</text>
+<rect x="646.3" y="771.0" width="27.7" height="14.0" rx="3" fill="#ffffff" stroke="#333" stroke-width="0.8" />
+<text x="660.2" y="781.5" font-size="9" fill="#222" text-anchor="middle" font-weight="bold" >PRÉ</text>
+<circle cx="638.3" cy="778.0" r="2.8" fill="#ffffff" stroke="#222" stroke-width="0.8"/>
+<circle cx="630.3" cy="778.0" r="2.8" fill="#222" stroke="#222" stroke-width="0.8"/>
+<circle cx="622.3" cy="778.0" r="2.8" fill="#222" stroke="#222" stroke-width="0.8"/>
+<text x="312.0" y="798.0" font-size="12" fill="#111" text-anchor="start" >Comprendre les bases des réseaux et des systèmes</text>
+<text x="312.0" y="813.6" font-size="12" fill="#111" text-anchor="start" >distribués</text>
+<text x="312.0" y="840.2" font-size="9.5" fill="#333" text-anchor="start" >Niveaux J/C/S/L : J1  C2  S2  L3</text>
+</g>
+<line x1="680.0" y1="782.0" x2="710.0" y2="782.0" stroke="#cbd5e1" stroke-width="1"/>
+<circle cx="723.0" cy="776.0" r="2.5" fill="#4C6EF5" stroke="none" stroke-width="1"/>
+<text x="732.0" y="780.0" font-size="10.5" fill="#222" text-anchor="start" >Réseau : IP, DNS, ports, HTTP/HTTPS, TLS, pare-feu</text>
+<circle cx="723.0" cy="794.0" r="2.5" fill="#4C6EF5" stroke="none" stroke-width="1"/>
+<text x="732.0" y="798.0" font-size="10.5" fill="#222" text-anchor="start" >Stockage et calcul : disque, mémoire, CPU, stockage objet vs bloc</text>
+<circle cx="723.0" cy="812.0" r="2.5" fill="#4C6EF5" stroke="none" stroke-width="1"/>
+<text x="732.0" y="816.0" font-size="10.5" fill="#222" text-anchor="start" >Systèmes distribués : partitionnement, réplication, tolérance aux pannes, théorème CAP</text>
+<circle cx="723.0" cy="830.0" r="2.5" fill="#4C6EF5" stroke="none" stroke-width="1"/>
+<text x="732.0" y="834.0" font-size="10.5" fill="#222" text-anchor="start" >Cohérence : cohérence forte vs éventuelle</text>
+<line x1="30.0" y1="878.0" x2="1470.0" y2="878.0" stroke="#eef2f7" stroke-width="1"/>
+<rect x="60.0" y="888.0" width="170.0" height="24.0" rx="12" fill="#fff" stroke="#4C6EF5" stroke-width="1.6" />
+<text x="145.0" y="904.0" font-size="10.5" fill="#2d4293" text-anchor="middle" font-weight="bold" >Génie logiciel</text>
+<line x1="230.0" y1="900.0" x2="300.0" y2="918.8" stroke="#94a3b8" stroke-width="1.3"/>
+<g class="comp" data-id="FND-05">
+<rect x="300.0" y="886.0" width="380.0" height="65.6" rx="6" fill="#e9edfd" stroke="#354dab" stroke-width="3.0" />
+<rect x="300.0" y="886.0" width="6.0" height="65.6" rx="2" fill="#4C6EF5" stroke="none" stroke-width="0" />
+<text x="312.0" y="902.0" font-size="10.5" fill="#293c86" text-anchor="start" font-weight="bold" >FND-05</text>
+<rect x="645.2" y="891.0" width="28.8" height="14.0" rx="3" fill="#ffffff" stroke="#333" stroke-width="0.8" />
+<text x="659.6" y="901.5" font-size="9" fill="#222" text-anchor="middle" font-weight="bold" >SOC</text>
+<circle cx="637.2" cy="898.0" r="2.8" fill="#ffffff" stroke="#222" stroke-width="0.8"/>
+<circle cx="629.2" cy="898.0" r="2.8" fill="#222" stroke="#222" stroke-width="0.8"/>
+<circle cx="621.2" cy="898.0" r="2.8" fill="#222" stroke="#222" stroke-width="0.8"/>
+<text x="312.0" y="918.0" font-size="12" fill="#111" text-anchor="start" >Gérer le code avec Git</text>
+<text x="312.0" y="944.6" font-size="9.5" fill="#333" text-anchor="start" >Niveaux J/C/S/L : J2  C2  S3  L3</text>
+</g>
+<line x1="680.0" y1="902.0" x2="710.0" y2="902.0" stroke="#cbd5e1" stroke-width="1"/>
+<circle cx="723.0" cy="896.0" r="2.5" fill="#4C6EF5" stroke="none" stroke-width="1"/>
+<text x="732.0" y="900.0" font-size="10.5" fill="#222" text-anchor="start" >Concepts : commit, branche, fusion, rebase, tag</text>
+<circle cx="723.0" cy="914.0" r="2.5" fill="#4C6EF5" stroke="none" stroke-width="1"/>
+<text x="732.0" y="918.0" font-size="10.5" fill="#222" text-anchor="start" >Collaboration : pull/merge request, revue de code, conventions de commit</text>
+<circle cx="723.0" cy="932.0" r="2.5" fill="#4C6EF5" stroke="none" stroke-width="1"/>
+<text x="732.0" y="936.0" font-size="10.5" fill="#222" text-anchor="start" >Stratégies : trunk-based, GitFlow</text>
+<circle cx="723.0" cy="950.0" r="2.5" fill="#4C6EF5" stroke="none" stroke-width="1"/>
+<text x="732.0" y="954.0" font-size="10.5" fill="#222" text-anchor="start" >Hygiène : .gitignore, secrets hors dépôt</text>
+<line x1="30.0" y1="998.0" x2="1470.0" y2="998.0" stroke="#eef2f7" stroke-width="1"/>
+<line x1="145.0" y1="1020.0" x2="300.0" y2="1046.6" stroke="#94a3b8" stroke-width="1.3"/>
+<g class="comp" data-id="FND-06">
+<rect x="300.0" y="1006.0" width="380.0" height="81.2" rx="6" fill="#e9edfd" stroke="#354dab" stroke-width="3.0" />
+<rect x="300.0" y="1006.0" width="6.0" height="81.2" rx="2" fill="#4C6EF5" stroke="none" stroke-width="0" />
+<text x="312.0" y="1022.0" font-size="10.5" fill="#293c86" text-anchor="start" font-weight="bold" >FND-06</text>
+<rect x="645.2" y="1011.0" width="28.8" height="14.0" rx="3" fill="#ffffff" stroke="#333" stroke-width="0.8" />
+<text x="659.6" y="1021.5" font-size="9" fill="#222" text-anchor="middle" font-weight="bold" >SOC</text>
+<circle cx="637.2" cy="1018.0" r="2.8" fill="#ffffff" stroke="#222" stroke-width="0.8"/>
+<circle cx="629.2" cy="1018.0" r="2.8" fill="#222" stroke="#222" stroke-width="0.8"/>
+<circle cx="621.2" cy="1018.0" r="2.8" fill="#222" stroke="#222" stroke-width="0.8"/>
+<text x="312.0" y="1038.0" font-size="12" fill="#111" text-anchor="start" >Appliquer les pratiques de qualité logicielle (tests, revue,</text>
+<text x="312.0" y="1053.6" font-size="12" fill="#111" text-anchor="start" >clean code)</text>
+<text x="312.0" y="1080.2" font-size="9.5" fill="#333" text-anchor="start" >Niveaux J/C/S/L : J1  C2  S3  L4</text>
+</g>
+<line x1="680.0" y1="1022.0" x2="710.0" y2="1022.0" stroke="#cbd5e1" stroke-width="1"/>
+<circle cx="723.0" cy="1016.0" r="2.5" fill="#4C6EF5" stroke="none" stroke-width="1"/>
+<text x="732.0" y="1020.0" font-size="10.5" fill="#222" text-anchor="start" >Tests : unitaires, intégration, bout en bout, données de test</text>
+<circle cx="723.0" cy="1034.0" r="2.5" fill="#4C6EF5" stroke="none" stroke-width="1"/>
+<text x="732.0" y="1038.0" font-size="10.5" fill="#222" text-anchor="start" >Conception : fonctions pures, injection de dépendances, séparation I/O et logique</text>
+<circle cx="723.0" cy="1052.0" r="2.5" fill="#4C6EF5" stroke="none" stroke-width="1"/>
+<text x="732.0" y="1056.0" font-size="10.5" fill="#222" text-anchor="start" >Lisibilité : nommage, conventions, linters, formatage</text>
+<circle cx="723.0" cy="1070.0" r="2.5" fill="#4C6EF5" stroke="none" stroke-width="1"/>
+<text x="732.0" y="1074.0" font-size="10.5" fill="#222" text-anchor="start" >Revue de code : grille de relecture, feedback constructif</text>
+<line x1="30.0" y1="1118.0" x2="1470.0" y2="1118.0" stroke="#eef2f7" stroke-width="1"/>
+<rect x="60.0" y="1128.0" width="170.0" height="24.0" rx="12" fill="#fff" stroke="#4C6EF5" stroke-width="1.6" />
+<text x="145.0" y="1144.0" font-size="10.5" fill="#2d4293" text-anchor="middle" font-weight="bold" >Données</text>
+<line x1="230.0" y1="1140.0" x2="300.0" y2="1158.8" stroke="#94a3b8" stroke-width="1.3"/>
+<g class="comp" data-id="FND-08">
+<rect x="300.0" y="1126.0" width="380.0" height="65.6" rx="6" fill="#e9edfd" stroke="#354dab" stroke-width="3.0" />
+<rect x="300.0" y="1126.0" width="6.0" height="65.6" rx="2" fill="#4C6EF5" stroke="none" stroke-width="0" />
+<text x="312.0" y="1142.0" font-size="10.5" fill="#293c86" text-anchor="start" font-weight="bold" >FND-08</text>
+<rect x="645.2" y="1131.0" width="28.8" height="14.0" rx="3" fill="#ffffff" stroke="#333" stroke-width="0.8" />
+<text x="659.6" y="1141.5" font-size="9" fill="#222" text-anchor="middle" font-weight="bold" >SOC</text>
+<circle cx="637.2" cy="1138.0" r="2.8" fill="#ffffff" stroke="#222" stroke-width="0.8"/>
+<circle cx="629.2" cy="1138.0" r="2.8" fill="#222" stroke="#222" stroke-width="0.8"/>
+<circle cx="621.2" cy="1138.0" r="2.8" fill="#222" stroke="#222" stroke-width="0.8"/>
+<text x="312.0" y="1158.0" font-size="12" fill="#111" text-anchor="start" >Maîtriser les formats et la sérialisation des données</text>
+<text x="312.0" y="1184.6" font-size="9.5" fill="#333" text-anchor="start" >Niveaux J/C/S/L : J2  C2  S3  L3</text>
+</g>
+<line x1="680.0" y1="1142.0" x2="710.0" y2="1142.0" stroke="#cbd5e1" stroke-width="1"/>
+<circle cx="723.0" cy="1136.0" r="2.5" fill="#4C6EF5" stroke="none" stroke-width="1"/>
+<text x="732.0" y="1140.0" font-size="10.5" fill="#222" text-anchor="start" >Formats texte : CSV, JSON, XML, encodages, délimiteurs</text>
+<circle cx="723.0" cy="1154.0" r="2.5" fill="#4C6EF5" stroke="none" stroke-width="1"/>
+<text x="732.0" y="1158.0" font-size="10.5" fill="#222" text-anchor="start" >Formats binaires : Parquet, ORC (colonne), Avro (ligne, schéma)</text>
+<circle cx="723.0" cy="1172.0" r="2.5" fill="#4C6EF5" stroke="none" stroke-width="1"/>
+<text x="732.0" y="1176.0" font-size="10.5" fill="#222" text-anchor="start" >Compression : gzip, snappy, zstd, fichiers découpables</text>
+<circle cx="723.0" cy="1190.0" r="2.5" fill="#4C6EF5" stroke="none" stroke-width="1"/>
+<text x="732.0" y="1194.0" font-size="10.5" fill="#222" text-anchor="start" >Schéma : schéma explicite vs implicite, évolution de schéma</text>
+<line x1="30.0" y1="1238.0" x2="1470.0" y2="1238.0" stroke="#eef2f7" stroke-width="1"/>
+<text x="30.0" y="1296.0" font-size="11" fill="#333" text-anchor="start" >Niveaux J/C/S/L = niveau attendu (0 à 4) pour Junior, Confirmé, Senior, Lead. « Requiert aussi » = prérequis situés dans un autre domaine.</text>
+<text x="30.0" y="1328.0" font-size="10.5" fill="#555" text-anchor="start" >Source : Referentiel_Roadmap.json v1.0.0 (2026-12-13) — corpus de 65 offres et 18 sources de référence.</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpjY2ZmNWI0ZC00NzQ3LTRjMjAtOGQ5NS02NTU0YzQyYzEwNzAAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaF3rN8AR+nL/mByJl4B7aQAAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo1NGVmYmFmZC02Nzk1LTRjMTktYWU4Ny0wYjAwNzliZDY1ZTZscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoG2wwNnq9rhUx36vsNIjCgAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggj7e83Mspj5AH+xMD/z7sWwqncbcfSpdapE2py28+5ZSkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaDzry6v/kKUGhzaTZ5LUoYoAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIOjhcQ1RBy9tfbusTTyNxer626Gyowse4BHbu/ZdDVH0ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GWUvZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmNjZmY1YjRkLTQ3NDctNGMyMC04ZDk1LTY1NTRjNDJjMTA3MC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmQyNWM2NjdhLTFmNzktNDFkNS1iZDhmLWI2ODMwMzFiYTg0Y3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCPt7zcyymPkAf7EwP/PuxbCqdxtx9Kl1qkTanLbz7llKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggtQRZlNlGVN7AJ+ZmaKTYrTvuY3ZWBwypE19+5j+WVgGiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg4mtM/4R+HDGul4fBsg9b4CqM6/qFrVr0ZMFtqrJ/CKZ0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQGl/l85JRBDWS+u8gSw+4SWyUQlAJ34+e3SRhkPggXDtVqjXZTWnCeoWKthPk+wR1LviZtL+4v9cJPK7Eibb+84=</c2pa:manifest></metadata></svg>

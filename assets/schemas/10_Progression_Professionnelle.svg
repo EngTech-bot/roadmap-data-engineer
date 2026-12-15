@@ -1,0 +1,727 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1940" width="1500" height="1940" font-family="'DejaVu Sans', Verdana, 'Segoe UI', Arial, sans-serif" role="img" aria-labelledby="t d" xmlns:c2pa="http://c2pa.org/manifest">
+<title id="t">Progression professionnelle</title>
+<desc id="d">Niveau attendu de chaque compétence pour les profils Junior, Confirmé, Senior et Lead.</desc>
+<defs>
+<marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker>
+<marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10" fill="none" stroke="#777" stroke-width="1.6"/></marker>
+<marker id="arrb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f3a93"/></marker>
+</defs>
+<rect x="0" y="0" width="1500" height="1940" fill="#ffffff"/>
+<text x="30.0" y="42.0" font-size="26" fill="#111" text-anchor="start" font-weight="bold" >Progression professionnelle : niveau attendu par profil</text>
+<text x="30.0" y="66.0" font-size="13" fill="#444" text-anchor="start" >Échelle 0 (non attendu) à 4 (optimiser, industrialiser, décider) — chiffre et densité de remplissage</text>
+<line x1="30.0" y1="78.0" x2="1470.0" y2="78.0" stroke="#ccc" stroke-width="1"/>
+<rect x="30.0" y="100.0" width="350.0" height="110.0" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1" />
+<text x="40.0" y="120.0" font-size="11.5" fill="#1a1a1a" text-anchor="start" font-weight="bold" >Data Engineer junior (0 à 2 ans)</text>
+<text x="40.0" y="136.0" font-size="10" fill="#444" text-anchor="start" >Autonomie : Encadrée — SFIA Niveaux 2–3</text>
+<text x="40.0" y="154.0" font-size="9.5" fill="#333" text-anchor="start" >Réalise des tâches définies (pipelines simples, transformations,</text>
+<text x="40.0" y="167.0" font-size="9.5" fill="#333" text-anchor="start" >tests) sous la supervision d&#x27;un pair ; participe aux revues et au</text>
+<text x="40.0" y="180.0" font-size="9.5" fill="#333" text-anchor="start" >support.</text>
+<rect x="392.0" y="100.0" width="350.0" height="110.0" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1" />
+<text x="402.0" y="120.0" font-size="11.5" fill="#1a1a1a" text-anchor="start" font-weight="bold" >Data Engineer confirmé (intermédiaire) (2 à 5 ans)</text>
+<text x="402.0" y="136.0" font-size="10" fill="#444" text-anchor="start" >Autonomie : Autonome sur son périmètre — SFIA Niveaux 3–4</text>
+<text x="402.0" y="154.0" font-size="9.5" fill="#333" text-anchor="start" >Conçoit et livre des pipelines complets, assure leur exploitation,</text>
+<text x="402.0" y="167.0" font-size="9.5" fill="#333" text-anchor="start" >diagnostique les incidents, contribue aux choix techniques.</text>
+<rect x="754.0" y="100.0" width="350.0" height="110.0" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1" />
+<text x="764.0" y="120.0" font-size="11.5" fill="#1a1a1a" text-anchor="start" font-weight="bold" >Senior Data Engineer (5 ans et plus)</text>
+<text x="764.0" y="136.0" font-size="10" fill="#444" text-anchor="start" >Autonomie : Référent technique — SFIA Niveaux 4–5</text>
+<text x="764.0" y="154.0" font-size="9.5" fill="#333" text-anchor="start" >Conçoit des solutions complexes, garantit fiabilité, performance et</text>
+<text x="764.0" y="167.0" font-size="9.5" fill="#333" text-anchor="start" >coûts, encadre techniquement, porte les décisions d&#x27;architecture de</text>
+<text x="764.0" y="180.0" font-size="9.5" fill="#333" text-anchor="start" >son domaine.</text>
+<rect x="1116.0" y="100.0" width="350.0" height="110.0" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1" />
+<text x="1126.0" y="120.0" font-size="11.5" fill="#1a1a1a" text-anchor="start" font-weight="bold" >Lead / Principal Data Engineer (8 ans et plus (variable))</text>
+<text x="1126.0" y="136.0" font-size="10" fill="#444" text-anchor="start" >Autonomie : Pilote et influence — SFIA Niveaux 5–6</text>
+<text x="1126.0" y="154.0" font-size="9.5" fill="#333" text-anchor="start" >Définit standards et architecture d&#x27;une plateforme ou d&#x27;un</text>
+<text x="1126.0" y="167.0" font-size="9.5" fill="#333" text-anchor="start" >programme, encadre une équipe, arbitre les compromis, représente</text>
+<text x="1126.0" y="180.0" font-size="9.5" fill="#333" text-anchor="start" >la technique auprès des parties prenantes.</text>
+<rect x="30.0" y="230.0" width="26.0" height="18.0" rx="3" fill="#ffffff" stroke="#333" stroke-width="0.8" />
+<text x="43.0" y="243.0" font-size="11" fill="#000" text-anchor="middle" font-weight="bold" >0</text>
+<text x="62.0" y="243.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >Non attendu</text>
+<rect x="320.0" y="230.0" width="26.0" height="18.0" rx="3" fill="#e5e7eb" stroke="#333" stroke-width="0.8" />
+<text x="333.0" y="243.0" font-size="11" fill="#000" text-anchor="middle" font-weight="bold" >1</text>
+<text x="352.0" y="243.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >Comprendre et expliquer</text>
+<rect x="610.0" y="230.0" width="26.0" height="18.0" rx="3" fill="#9ca3af" stroke="#333" stroke-width="0.8" />
+<text x="623.0" y="243.0" font-size="11" fill="#000" text-anchor="middle" font-weight="bold" >2</text>
+<text x="642.0" y="243.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >Appliquer et mettre en œuvre</text>
+<rect x="900.0" y="230.0" width="26.0" height="18.0" rx="3" fill="#4b5563" stroke="#333" stroke-width="0.8" />
+<text x="913.0" y="243.0" font-size="11" fill="#fff" text-anchor="middle" font-weight="bold" >3</text>
+<text x="932.0" y="243.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >Concevoir, intégrer et diagnostiquer</text>
+<rect x="1190.0" y="230.0" width="26.0" height="18.0" rx="3" fill="#111827" stroke="#333" stroke-width="0.8" />
+<text x="1203.0" y="243.0" font-size="11" fill="#fff" text-anchor="middle" font-weight="bold" >4</text>
+<text x="1222.0" y="243.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >Optimiser, industrialiser et décider</text>
+<text x="740.0" y="280.0" font-size="13" fill="#1a1a1a" text-anchor="middle" font-weight="bold" >Junior</text>
+<text x="940.0" y="280.0" font-size="13" fill="#1a1a1a" text-anchor="middle" font-weight="bold" >Confirmé</text>
+<text x="1140.0" y="280.0" font-size="13" fill="#1a1a1a" text-anchor="middle" font-weight="bold" >Senior</text>
+<text x="1340.0" y="280.0" font-size="13" fill="#1a1a1a" text-anchor="middle" font-weight="bold" >Lead</text>
+<rect x="30.0" y="292.0" width="1440.0" height="22.0" rx="3" fill="#4C6EF5" stroke="none" stroke-width="1" />
+<text x="40.0" y="307.0" font-size="11.5" fill="#fff" text-anchor="start" font-weight="bold" >FND — Fondamentaux informatiques et génie logiciel</text>
+<text x="40.0" y="329.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >FND-01  Programmer en Python pour la donnée</text>
+<text x="628.0" y="329.0" font-size="9" fill="#555" text-anchor="end" font-weight="bold" >SOC</text>
+<rect x="660.0" y="317.0" width="160.0" height="16.0" rx="3" fill="#9ca3af" stroke="#d1d5db" stroke-width="0.6" />
+<text x="740.0" y="329.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >2</text>
+<rect x="860.0" y="317.0" width="160.0" height="16.0" rx="3" fill="#4b5563" stroke="#d1d5db" stroke-width="0.6" />
+<text x="940.0" y="329.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >3</text>
+<rect x="1060.0" y="317.0" width="160.0" height="16.0" rx="3" fill="#4b5563" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1140.0" y="329.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >3</text>
+<rect x="1260.0" y="317.0" width="160.0" height="16.0" rx="3" fill="#4b5563" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1340.0" y="329.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >3</text>
+<line x1="30.0" y1="336.0" x2="1470.0" y2="336.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="40.0" y="351.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >FND-02  Raisonner avec l&#x27;algorithmique et les structures de données</text>
+<text x="628.0" y="351.0" font-size="9" fill="#555" text-anchor="end" font-weight="bold" >PRÉ</text>
+<rect x="660.0" y="339.0" width="160.0" height="16.0" rx="3" fill="#e5e7eb" stroke="#d1d5db" stroke-width="0.6" />
+<text x="740.0" y="351.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >1</text>
+<rect x="860.0" y="339.0" width="160.0" height="16.0" rx="3" fill="#9ca3af" stroke="#d1d5db" stroke-width="0.6" />
+<text x="940.0" y="351.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >2</text>
+<rect x="1060.0" y="339.0" width="160.0" height="16.0" rx="3" fill="#9ca3af" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1140.0" y="351.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >2</text>
+<rect x="1260.0" y="339.0" width="160.0" height="16.0" rx="3" fill="#9ca3af" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1340.0" y="351.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >2</text>
+<line x1="30.0" y1="358.0" x2="1470.0" y2="358.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="40.0" y="373.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >FND-03  Utiliser Linux et la ligne de commande</text>
+<text x="628.0" y="373.0" font-size="9" fill="#555" text-anchor="end" font-weight="bold" >PRÉ</text>
+<rect x="660.0" y="361.0" width="160.0" height="16.0" rx="3" fill="#9ca3af" stroke="#d1d5db" stroke-width="0.6" />
+<text x="740.0" y="373.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >2</text>
+<rect x="860.0" y="361.0" width="160.0" height="16.0" rx="3" fill="#9ca3af" stroke="#d1d5db" stroke-width="0.6" />
+<text x="940.0" y="373.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >2</text>
+<rect x="1060.0" y="361.0" width="160.0" height="16.0" rx="3" fill="#4b5563" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1140.0" y="373.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >3</text>
+<rect x="1260.0" y="361.0" width="160.0" height="16.0" rx="3" fill="#4b5563" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1340.0" y="373.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >3</text>
+<line x1="30.0" y1="380.0" x2="1470.0" y2="380.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="40.0" y="395.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >FND-04  Comprendre les bases des réseaux et des systèmes distribués</text>
+<text x="628.0" y="395.0" font-size="9" fill="#555" text-anchor="end" font-weight="bold" >PRÉ</text>
+<rect x="660.0" y="383.0" width="160.0" height="16.0" rx="3" fill="#e5e7eb" stroke="#d1d5db" stroke-width="0.6" />
+<text x="740.0" y="395.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >1</text>
+<rect x="860.0" y="383.0" width="160.0" height="16.0" rx="3" fill="#9ca3af" stroke="#d1d5db" stroke-width="0.6" />
+<text x="940.0" y="395.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >2</text>
+<rect x="1060.0" y="383.0" width="160.0" height="16.0" rx="3" fill="#9ca3af" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1140.0" y="395.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >2</text>
+<rect x="1260.0" y="383.0" width="160.0" height="16.0" rx="3" fill="#4b5563" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1340.0" y="395.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >3</text>
+<line x1="30.0" y1="402.0" x2="1470.0" y2="402.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="40.0" y="417.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >FND-05  Gérer le code avec Git</text>
+<text x="628.0" y="417.0" font-size="9" fill="#555" text-anchor="end" font-weight="bold" >SOC</text>
+<rect x="660.0" y="405.0" width="160.0" height="16.0" rx="3" fill="#9ca3af" stroke="#d1d5db" stroke-width="0.6" />
+<text x="740.0" y="417.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >2</text>
+<rect x="860.0" y="405.0" width="160.0" height="16.0" rx="3" fill="#9ca3af" stroke="#d1d5db" stroke-width="0.6" />
+<text x="940.0" y="417.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >2</text>
+<rect x="1060.0" y="405.0" width="160.0" height="16.0" rx="3" fill="#4b5563" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1140.0" y="417.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >3</text>
+<rect x="1260.0" y="405.0" width="160.0" height="16.0" rx="3" fill="#4b5563" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1340.0" y="417.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >3</text>
+<line x1="30.0" y1="424.0" x2="1470.0" y2="424.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="40.0" y="439.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >FND-06  Appliquer les pratiques de qualité logicielle (tests, revue, clean code)</text>
+<text x="628.0" y="439.0" font-size="9" fill="#555" text-anchor="end" font-weight="bold" >SOC</text>
+<rect x="660.0" y="427.0" width="160.0" height="16.0" rx="3" fill="#e5e7eb" stroke="#d1d5db" stroke-width="0.6" />
+<text x="740.0" y="439.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >1</text>
+<rect x="860.0" y="427.0" width="160.0" height="16.0" rx="3" fill="#9ca3af" stroke="#d1d5db" stroke-width="0.6" />
+<text x="940.0" y="439.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >2</text>
+<rect x="1060.0" y="427.0" width="160.0" height="16.0" rx="3" fill="#4b5563" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1140.0" y="439.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >3</text>
+<rect x="1260.0" y="427.0" width="160.0" height="16.0" rx="3" fill="#111827" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1340.0" y="439.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >4</text>
+<line x1="30.0" y1="446.0" x2="1470.0" y2="446.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="40.0" y="461.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >FND-07  Programmer dans un langage JVM (Scala ou Java)</text>
+<text x="628.0" y="461.0" font-size="9" fill="#555" text-anchor="end" font-weight="bold" >SPÉ</text>
+<rect x="660.0" y="449.0" width="160.0" height="16.0" rx="3" fill="#ffffff" stroke="#d1d5db" stroke-width="0.6" />
+<text x="740.0" y="461.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >—</text>
+<rect x="860.0" y="449.0" width="160.0" height="16.0" rx="3" fill="#e5e7eb" stroke="#d1d5db" stroke-width="0.6" />
+<text x="940.0" y="461.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >1</text>
+<rect x="1060.0" y="449.0" width="160.0" height="16.0" rx="3" fill="#9ca3af" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1140.0" y="461.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >2</text>
+<rect x="1260.0" y="449.0" width="160.0" height="16.0" rx="3" fill="#9ca3af" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1340.0" y="461.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >2</text>
+<line x1="30.0" y1="468.0" x2="1470.0" y2="468.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="40.0" y="483.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >FND-08  Maîtriser les formats et la sérialisation des données</text>
+<text x="628.0" y="483.0" font-size="9" fill="#555" text-anchor="end" font-weight="bold" >SOC</text>
+<rect x="660.0" y="471.0" width="160.0" height="16.0" rx="3" fill="#9ca3af" stroke="#d1d5db" stroke-width="0.6" />
+<text x="740.0" y="483.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >2</text>
+<rect x="860.0" y="471.0" width="160.0" height="16.0" rx="3" fill="#9ca3af" stroke="#d1d5db" stroke-width="0.6" />
+<text x="940.0" y="483.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >2</text>
+<rect x="1060.0" y="471.0" width="160.0" height="16.0" rx="3" fill="#4b5563" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1140.0" y="483.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >3</text>
+<rect x="1260.0" y="471.0" width="160.0" height="16.0" rx="3" fill="#4b5563" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1340.0" y="483.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >3</text>
+<line x1="30.0" y1="490.0" x2="1470.0" y2="490.0" stroke="#f1f5f9" stroke-width="1"/>
+<rect x="30.0" y="490.0" width="1440.0" height="22.0" rx="3" fill="#1C7ED6" stroke="none" stroke-width="1" />
+<text x="40.0" y="505.0" font-size="11.5" fill="#fff" text-anchor="start" font-weight="bold" >SQL — Bases de données et SQL</text>
+<text x="40.0" y="527.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >SQL-01  Écrire du SQL analytique</text>
+<text x="628.0" y="527.0" font-size="9" fill="#555" text-anchor="end" font-weight="bold" >SOC</text>
+<rect x="660.0" y="515.0" width="160.0" height="16.0" rx="3" fill="#9ca3af" stroke="#d1d5db" stroke-width="0.6" />
+<text x="740.0" y="527.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >2</text>
+<rect x="860.0" y="515.0" width="160.0" height="16.0" rx="3" fill="#4b5563" stroke="#d1d5db" stroke-width="0.6" />
+<text x="940.0" y="527.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >3</text>
+<rect x="1060.0" y="515.0" width="160.0" height="16.0" rx="3" fill="#111827" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1140.0" y="527.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >4</text>
+<rect x="1260.0" y="515.0" width="160.0" height="16.0" rx="3" fill="#111827" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1340.0" y="527.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >4</text>
+<line x1="30.0" y1="534.0" x2="1470.0" y2="534.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="40.0" y="549.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >SQL-02  Concevoir des bases relationnelles normalisées</text>
+<text x="628.0" y="549.0" font-size="9" fill="#555" text-anchor="end" font-weight="bold" >SOC</text>
+<rect x="660.0" y="537.0" width="160.0" height="16.0" rx="3" fill="#9ca3af" stroke="#d1d5db" stroke-width="0.6" />
+<text x="740.0" y="549.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >2</text>
+<rect x="860.0" y="537.0" width="160.0" height="16.0" rx="3" fill="#9ca3af" stroke="#d1d5db" stroke-width="0.6" />
+<text x="940.0" y="549.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >2</text>
+<rect x="1060.0" y="537.0" width="160.0" height="16.0" rx="3" fill="#4b5563" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1140.0" y="549.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >3</text>
+<rect x="1260.0" y="537.0" width="160.0" height="16.0" rx="3" fill="#4b5563" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1340.0" y="549.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >3</text>
+<line x1="30.0" y1="556.0" x2="1470.0" y2="556.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="40.0" y="571.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >SQL-03  Comprendre transactions, concurrence et propriétés ACID</text>
+<text x="628.0" y="571.0" font-size="9" fill="#555" text-anchor="end" font-weight="bold" >PRÉ</text>
+<rect x="660.0" y="559.0" width="160.0" height="16.0" rx="3" fill="#e5e7eb" stroke="#d1d5db" stroke-width="0.6" />
+<text x="740.0" y="571.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >1</text>
+<rect x="860.0" y="559.0" width="160.0" height="16.0" rx="3" fill="#9ca3af" stroke="#d1d5db" stroke-width="0.6" />
+<text x="940.0" y="571.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >2</text>
+<rect x="1060.0" y="559.0" width="160.0" height="16.0" rx="3" fill="#9ca3af" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1140.0" y="571.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >2</text>
+<rect x="1260.0" y="559.0" width="160.0" height="16.0" rx="3" fill="#4b5563" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1340.0" y="571.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >3</text>
+<line x1="30.0" y1="578.0" x2="1470.0" y2="578.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="40.0" y="593.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >SQL-04  Optimiser les requêtes et le stockage (index, plans, partitionnement)</text>
+<text x="628.0" y="593.0" font-size="9" fill="#555" text-anchor="end" font-weight="bold" >REC</text>
+<rect x="660.0" y="581.0" width="160.0" height="16.0" rx="3" fill="#e5e7eb" stroke="#d1d5db" stroke-width="0.6" />
+<text x="740.0" y="593.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >1</text>
+<rect x="860.0" y="581.0" width="160.0" height="16.0" rx="3" fill="#9ca3af" stroke="#d1d5db" stroke-width="0.6" />
+<text x="940.0" y="593.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >2</text>
+<rect x="1060.0" y="581.0" width="160.0" height="16.0" rx="3" fill="#4b5563" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1140.0" y="593.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >3</text>
+<rect x="1260.0" y="581.0" width="160.0" height="16.0" rx="3" fill="#111827" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1340.0" y="593.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >4</text>
+<line x1="30.0" y1="600.0" x2="1470.0" y2="600.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="40.0" y="615.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >SQL-05  Choisir et utiliser des bases NoSQL</text>
+<text x="628.0" y="615.0" font-size="9" fill="#555" text-anchor="end" font-weight="bold" >REC</text>
+<rect x="660.0" y="603.0" width="160.0" height="16.0" rx="3" fill="#e5e7eb" stroke="#d1d5db" stroke-width="0.6" />
+<text x="740.0" y="615.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >1</text>
+<rect x="860.0" y="603.0" width="160.0" height="16.0" rx="3" fill="#e5e7eb" stroke="#d1d5db" stroke-width="0.6" />
+<text x="940.0" y="615.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >1</text>
+<rect x="1060.0" y="603.0" width="160.0" height="16.0" rx="3" fill="#9ca3af" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1140.0" y="615.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >2</text>
+<rect x="1260.0" y="603.0" width="160.0" height="16.0" rx="3" fill="#4b5563" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1340.0" y="615.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >3</text>
+<line x1="30.0" y1="622.0" x2="1470.0" y2="622.0" stroke="#f1f5f9" stroke-width="1"/>
+<rect x="30.0" y="622.0" width="1440.0" height="22.0" rx="3" fill="#0CA678" stroke="none" stroke-width="1" />
+<text x="40.0" y="637.0" font-size="11.5" fill="#fff" text-anchor="start" font-weight="bold" >MOD — Modélisation et architectures de stockage</text>
+<text x="40.0" y="659.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >MOD-01  Modéliser des données analytiques (modélisation dimensionnelle)</text>
+<text x="628.0" y="659.0" font-size="9" fill="#555" text-anchor="end" font-weight="bold" >SOC</text>
+<rect x="660.0" y="647.0" width="160.0" height="16.0" rx="3" fill="#9ca3af" stroke="#d1d5db" stroke-width="0.6" />
+<text x="740.0" y="659.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >2</text>
+<rect x="860.0" y="647.0" width="160.0" height="16.0" rx="3" fill="#4b5563" stroke="#d1d5db" stroke-width="0.6" />
+<text x="940.0" y="659.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >3</text>
+<rect x="1060.0" y="647.0" width="160.0" height="16.0" rx="3" fill="#111827" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1140.0" y="659.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >4</text>
+<rect x="1260.0" y="647.0" width="160.0" height="16.0" rx="3" fill="#111827" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1340.0" y="659.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >4</text>
+<line x1="30.0" y1="666.0" x2="1470.0" y2="666.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="40.0" y="681.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >MOD-02  Concevoir et alimenter un entrepôt de données</text>
+<text x="628.0" y="681.0" font-size="9" fill="#555" text-anchor="end" font-weight="bold" >SOC</text>
+<rect x="660.0" y="669.0" width="160.0" height="16.0" rx="3" fill="#e5e7eb" stroke="#d1d5db" stroke-width="0.6" />
+<text x="740.0" y="681.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >1</text>
+<rect x="860.0" y="669.0" width="160.0" height="16.0" rx="3" fill="#9ca3af" stroke="#d1d5db" stroke-width="0.6" />
+<text x="940.0" y="681.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >2</text>
+<rect x="1060.0" y="669.0" width="160.0" height="16.0" rx="3" fill="#4b5563" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1140.0" y="681.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >3</text>
+<rect x="1260.0" y="669.0" width="160.0" height="16.0" rx="3" fill="#111827" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1340.0" y="681.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >4</text>
+<line x1="30.0" y1="688.0" x2="1470.0" y2="688.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="40.0" y="703.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >MOD-03  Concevoir un data lake ou un lakehouse</text>
+<text x="628.0" y="703.0" font-size="9" fill="#555" text-anchor="end" font-weight="bold" >REC</text>
+<rect x="660.0" y="691.0" width="160.0" height="16.0" rx="3" fill="#e5e7eb" stroke="#d1d5db" stroke-width="0.6" />
+<text x="740.0" y="703.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >1</text>
+<rect x="860.0" y="691.0" width="160.0" height="16.0" rx="3" fill="#9ca3af" stroke="#d1d5db" stroke-width="0.6" />
+<text x="940.0" y="703.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >2</text>
+<rect x="1060.0" y="691.0" width="160.0" height="16.0" rx="3" fill="#4b5563" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1140.0" y="703.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >3</text>
+<rect x="1260.0" y="691.0" width="160.0" height="16.0" rx="3" fill="#111827" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1340.0" y="703.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >4</text>
+<line x1="30.0" y1="710.0" x2="1470.0" y2="710.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="40.0" y="725.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >MOD-04  Exploiter les formats de tables ouverts et le stockage en colonnes</text>
+<text x="628.0" y="725.0" font-size="9" fill="#555" text-anchor="end" font-weight="bold" >REC</text>
+<rect x="660.0" y="713.0" width="160.0" height="16.0" rx="3" fill="#ffffff" stroke="#d1d5db" stroke-width="0.6" />
+<text x="740.0" y="725.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >—</text>
+<rect x="860.0" y="713.0" width="160.0" height="16.0" rx="3" fill="#e5e7eb" stroke="#d1d5db" stroke-width="0.6" />
+<text x="940.0" y="725.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >1</text>
+<rect x="1060.0" y="713.0" width="160.0" height="16.0" rx="3" fill="#4b5563" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1140.0" y="725.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >3</text>
+<rect x="1260.0" y="713.0" width="160.0" height="16.0" rx="3" fill="#4b5563" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1340.0" y="725.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >3</text>
+<line x1="30.0" y1="732.0" x2="1470.0" y2="732.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="40.0" y="747.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >MOD-05  Modéliser une plateforme d&#x27;entreprise avec Data Vault</text>
+<text x="628.0" y="747.0" font-size="9" fill="#555" text-anchor="end" font-weight="bold" >SPÉ</text>
+<rect x="660.0" y="735.0" width="160.0" height="16.0" rx="3" fill="#ffffff" stroke="#d1d5db" stroke-width="0.6" />
+<text x="740.0" y="747.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >—</text>
+<rect x="860.0" y="735.0" width="160.0" height="16.0" rx="3" fill="#e5e7eb" stroke="#d1d5db" stroke-width="0.6" />
+<text x="940.0" y="747.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >1</text>
+<rect x="1060.0" y="735.0" width="160.0" height="16.0" rx="3" fill="#9ca3af" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1140.0" y="747.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >2</text>
+<rect x="1260.0" y="735.0" width="160.0" height="16.0" rx="3" fill="#4b5563" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1340.0" y="747.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >3</text>
+<line x1="30.0" y1="754.0" x2="1470.0" y2="754.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="40.0" y="769.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >MOD-06  Choisir une architecture data et arbitrer les compromis</text>
+<text x="628.0" y="769.0" font-size="9" fill="#555" text-anchor="end" font-weight="bold" >AVA</text>
+<rect x="660.0" y="757.0" width="160.0" height="16.0" rx="3" fill="#ffffff" stroke="#d1d5db" stroke-width="0.6" />
+<text x="740.0" y="769.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >—</text>
+<rect x="860.0" y="757.0" width="160.0" height="16.0" rx="3" fill="#e5e7eb" stroke="#d1d5db" stroke-width="0.6" />
+<text x="940.0" y="769.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >1</text>
+<rect x="1060.0" y="757.0" width="160.0" height="16.0" rx="3" fill="#4b5563" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1140.0" y="769.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >3</text>
+<rect x="1260.0" y="757.0" width="160.0" height="16.0" rx="3" fill="#111827" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1340.0" y="769.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >4</text>
+<line x1="30.0" y1="776.0" x2="1470.0" y2="776.0" stroke="#f1f5f9" stroke-width="1"/>
+<rect x="30.0" y="776.0" width="1440.0" height="22.0" rx="3" fill="#37B24D" stroke="none" stroke-width="1" />
+<text x="40.0" y="791.0" font-size="11.5" fill="#fff" text-anchor="start" font-weight="bold" >ING — Ingestion et intégration</text>
+<text x="40.0" y="813.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >ING-01  Extraire des données de sources hétérogènes</text>
+<text x="628.0" y="813.0" font-size="9" fill="#555" text-anchor="end" font-weight="bold" >SOC</text>
+<rect x="660.0" y="801.0" width="160.0" height="16.0" rx="3" fill="#9ca3af" stroke="#d1d5db" stroke-width="0.6" />
+<text x="740.0" y="813.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >2</text>
+<rect x="860.0" y="801.0" width="160.0" height="16.0" rx="3" fill="#4b5563" stroke="#d1d5db" stroke-width="0.6" />
+<text x="940.0" y="813.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >3</text>
+<rect x="1060.0" y="801.0" width="160.0" height="16.0" rx="3" fill="#4b5563" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1140.0" y="813.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >3</text>
+<rect x="1260.0" y="801.0" width="160.0" height="16.0" rx="3" fill="#4b5563" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1340.0" y="813.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >3</text>
+<line x1="30.0" y1="820.0" x2="1470.0" y2="820.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="40.0" y="835.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >ING-02  Concevoir des chargements incrémentaux et idempotents</text>
+<text x="628.0" y="835.0" font-size="9" fill="#555" text-anchor="end" font-weight="bold" >SOC</text>
+<rect x="660.0" y="823.0" width="160.0" height="16.0" rx="3" fill="#9ca3af" stroke="#d1d5db" stroke-width="0.6" />
+<text x="740.0" y="835.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >2</text>
+<rect x="860.0" y="823.0" width="160.0" height="16.0" rx="3" fill="#4b5563" stroke="#d1d5db" stroke-width="0.6" />
+<text x="940.0" y="835.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >3</text>
+<rect x="1060.0" y="823.0" width="160.0" height="16.0" rx="3" fill="#111827" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1140.0" y="835.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >4</text>
+<rect x="1260.0" y="823.0" width="160.0" height="16.0" rx="3" fill="#111827" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1340.0" y="835.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >4</text>
+<line x1="30.0" y1="842.0" x2="1470.0" y2="842.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="40.0" y="857.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >ING-03  Mettre en œuvre les patterns ETL et ELT et les outils d&#x27;intégration</text>
+<text x="628.0" y="857.0" font-size="9" fill="#555" text-anchor="end" font-weight="bold" >SOC</text>
+<rect x="660.0" y="845.0" width="160.0" height="16.0" rx="3" fill="#9ca3af" stroke="#d1d5db" stroke-width="0.6" />
+<text x="740.0" y="857.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >2</text>
+<rect x="860.0" y="845.0" width="160.0" height="16.0" rx="3" fill="#4b5563" stroke="#d1d5db" stroke-width="0.6" />
+<text x="940.0" y="857.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >3</text>
+<rect x="1060.0" y="845.0" width="160.0" height="16.0" rx="3" fill="#4b5563" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1140.0" y="857.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >3</text>
+<rect x="1260.0" y="845.0" width="160.0" height="16.0" rx="3" fill="#111827" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1340.0" y="857.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >4</text>
+<line x1="30.0" y1="864.0" x2="1470.0" y2="864.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="40.0" y="879.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >ING-04  Capturer les changements de données (CDC)</text>
+<text x="628.0" y="879.0" font-size="9" fill="#555" text-anchor="end" font-weight="bold" >SPÉ</text>
+<rect x="660.0" y="867.0" width="160.0" height="16.0" rx="3" fill="#ffffff" stroke="#d1d5db" stroke-width="0.6" />
+<text x="740.0" y="879.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >—</text>
+<rect x="860.0" y="867.0" width="160.0" height="16.0" rx="3" fill="#e5e7eb" stroke="#d1d5db" stroke-width="0.6" />
+<text x="940.0" y="879.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >1</text>
+<rect x="1060.0" y="867.0" width="160.0" height="16.0" rx="3" fill="#4b5563" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1140.0" y="879.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >3</text>
+<rect x="1260.0" y="867.0" width="160.0" height="16.0" rx="3" fill="#4b5563" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1340.0" y="879.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >3</text>
+<line x1="30.0" y1="886.0" x2="1470.0" y2="886.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="40.0" y="901.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >ING-05  Traiter des données semi-structurées et non structurées</text>
+<text x="628.0" y="901.0" font-size="9" fill="#555" text-anchor="end" font-weight="bold" >REC</text>
+<rect x="660.0" y="889.0" width="160.0" height="16.0" rx="3" fill="#e5e7eb" stroke="#d1d5db" stroke-width="0.6" />
+<text x="740.0" y="901.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >1</text>
+<rect x="860.0" y="889.0" width="160.0" height="16.0" rx="3" fill="#9ca3af" stroke="#d1d5db" stroke-width="0.6" />
+<text x="940.0" y="901.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >2</text>
+<rect x="1060.0" y="889.0" width="160.0" height="16.0" rx="3" fill="#4b5563" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1140.0" y="901.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >3</text>
+<rect x="1260.0" y="889.0" width="160.0" height="16.0" rx="3" fill="#4b5563" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1340.0" y="901.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >3</text>
+<line x1="30.0" y1="908.0" x2="1470.0" y2="908.0" stroke="#f1f5f9" stroke-width="1"/>
+<rect x="30.0" y="908.0" width="1440.0" height="22.0" rx="3" fill="#F59F00" stroke="none" stroke-width="1" />
+<text x="40.0" y="923.0" font-size="11.5" fill="#fff" text-anchor="start" font-weight="bold" >TRT — Traitement et transformation</text>
+<text x="40.0" y="945.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >TRT-01  Industrialiser les transformations SQL (analytics engineering)</text>
+<text x="628.0" y="945.0" font-size="9" fill="#555" text-anchor="end" font-weight="bold" >SOC</text>
+<rect x="660.0" y="933.0" width="160.0" height="16.0" rx="3" fill="#9ca3af" stroke="#d1d5db" stroke-width="0.6" />
+<text x="740.0" y="945.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >2</text>
+<rect x="860.0" y="933.0" width="160.0" height="16.0" rx="3" fill="#4b5563" stroke="#d1d5db" stroke-width="0.6" />
+<text x="940.0" y="945.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >3</text>
+<rect x="1060.0" y="933.0" width="160.0" height="16.0" rx="3" fill="#4b5563" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1140.0" y="945.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >3</text>
+<rect x="1260.0" y="933.0" width="160.0" height="16.0" rx="3" fill="#111827" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1340.0" y="945.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >4</text>
+<line x1="30.0" y1="952.0" x2="1470.0" y2="952.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="40.0" y="967.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >TRT-02  Traiter de grands volumes en batch avec un moteur distribué</text>
+<text x="628.0" y="967.0" font-size="9" fill="#555" text-anchor="end" font-weight="bold" >REC</text>
+<rect x="660.0" y="955.0" width="160.0" height="16.0" rx="3" fill="#e5e7eb" stroke="#d1d5db" stroke-width="0.6" />
+<text x="740.0" y="967.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >1</text>
+<rect x="860.0" y="955.0" width="160.0" height="16.0" rx="3" fill="#9ca3af" stroke="#d1d5db" stroke-width="0.6" />
+<text x="940.0" y="967.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >2</text>
+<rect x="1060.0" y="955.0" width="160.0" height="16.0" rx="3" fill="#4b5563" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1140.0" y="967.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >3</text>
+<rect x="1260.0" y="955.0" width="160.0" height="16.0" rx="3" fill="#111827" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1340.0" y="967.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >4</text>
+<line x1="30.0" y1="974.0" x2="1470.0" y2="974.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="40.0" y="989.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >TRT-03  Optimiser les traitements distribués</text>
+<text x="628.0" y="989.0" font-size="9" fill="#555" text-anchor="end" font-weight="bold" >AVA</text>
+<rect x="660.0" y="977.0" width="160.0" height="16.0" rx="3" fill="#ffffff" stroke="#d1d5db" stroke-width="0.6" />
+<text x="740.0" y="989.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >—</text>
+<rect x="860.0" y="977.0" width="160.0" height="16.0" rx="3" fill="#e5e7eb" stroke="#d1d5db" stroke-width="0.6" />
+<text x="940.0" y="989.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >1</text>
+<rect x="1060.0" y="977.0" width="160.0" height="16.0" rx="3" fill="#4b5563" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1140.0" y="989.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >3</text>
+<rect x="1260.0" y="977.0" width="160.0" height="16.0" rx="3" fill="#111827" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1340.0" y="989.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >4</text>
+<line x1="30.0" y1="996.0" x2="1470.0" y2="996.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="40.0" y="1011.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >TRT-04  Comprendre et mettre en œuvre le traitement de flux</text>
+<text x="628.0" y="1011.0" font-size="9" fill="#555" text-anchor="end" font-weight="bold" >REC</text>
+<rect x="660.0" y="999.0" width="160.0" height="16.0" rx="3" fill="#e5e7eb" stroke="#d1d5db" stroke-width="0.6" />
+<text x="740.0" y="1011.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >1</text>
+<rect x="860.0" y="999.0" width="160.0" height="16.0" rx="3" fill="#9ca3af" stroke="#d1d5db" stroke-width="0.6" />
+<text x="940.0" y="1011.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >2</text>
+<rect x="1060.0" y="999.0" width="160.0" height="16.0" rx="3" fill="#4b5563" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1140.0" y="1011.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >3</text>
+<rect x="1260.0" y="999.0" width="160.0" height="16.0" rx="3" fill="#111827" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1340.0" y="1011.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >4</text>
+<line x1="30.0" y1="1018.0" x2="1470.0" y2="1018.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="40.0" y="1033.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >TRT-05  Concevoir des traitements temps réel avec état</text>
+<text x="628.0" y="1033.0" font-size="9" fill="#555" text-anchor="end" font-weight="bold" >SPÉ</text>
+<rect x="660.0" y="1021.0" width="160.0" height="16.0" rx="3" fill="#ffffff" stroke="#d1d5db" stroke-width="0.6" />
+<text x="740.0" y="1033.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >—</text>
+<rect x="860.0" y="1021.0" width="160.0" height="16.0" rx="3" fill="#ffffff" stroke="#d1d5db" stroke-width="0.6" />
+<text x="940.0" y="1033.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >—</text>
+<rect x="1060.0" y="1021.0" width="160.0" height="16.0" rx="3" fill="#9ca3af" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1140.0" y="1033.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >2</text>
+<rect x="1260.0" y="1021.0" width="160.0" height="16.0" rx="3" fill="#4b5563" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1340.0" y="1033.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >3</text>
+<line x1="30.0" y1="1040.0" x2="1470.0" y2="1040.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="40.0" y="1055.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >TRT-06  Manipuler des données en Python (DataFrames)</text>
+<text x="628.0" y="1055.0" font-size="9" fill="#555" text-anchor="end" font-weight="bold" >SOC</text>
+<rect x="660.0" y="1043.0" width="160.0" height="16.0" rx="3" fill="#9ca3af" stroke="#d1d5db" stroke-width="0.6" />
+<text x="740.0" y="1055.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >2</text>
+<rect x="860.0" y="1043.0" width="160.0" height="16.0" rx="3" fill="#9ca3af" stroke="#d1d5db" stroke-width="0.6" />
+<text x="940.0" y="1055.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >2</text>
+<rect x="1060.0" y="1043.0" width="160.0" height="16.0" rx="3" fill="#4b5563" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1140.0" y="1055.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >3</text>
+<rect x="1260.0" y="1043.0" width="160.0" height="16.0" rx="3" fill="#4b5563" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1340.0" y="1055.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >3</text>
+<line x1="30.0" y1="1062.0" x2="1470.0" y2="1062.0" stroke="#f1f5f9" stroke-width="1"/>
+<rect x="30.0" y="1062.0" width="1440.0" height="22.0" rx="3" fill="#F76707" stroke="none" stroke-width="1" />
+<text x="40.0" y="1077.0" font-size="11.5" fill="#fff" text-anchor="start" font-weight="bold" >ORC — Orchestration et automatisation</text>
+<text x="40.0" y="1099.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >ORC-01  Orchestrer des pipelines (DAG, planification, dépendances)</text>
+<text x="628.0" y="1099.0" font-size="9" fill="#555" text-anchor="end" font-weight="bold" >SOC</text>
+<rect x="660.0" y="1087.0" width="160.0" height="16.0" rx="3" fill="#9ca3af" stroke="#d1d5db" stroke-width="0.6" />
+<text x="740.0" y="1099.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >2</text>
+<rect x="860.0" y="1087.0" width="160.0" height="16.0" rx="3" fill="#4b5563" stroke="#d1d5db" stroke-width="0.6" />
+<text x="940.0" y="1099.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >3</text>
+<rect x="1060.0" y="1087.0" width="160.0" height="16.0" rx="3" fill="#4b5563" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1140.0" y="1099.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >3</text>
+<rect x="1260.0" y="1087.0" width="160.0" height="16.0" rx="3" fill="#111827" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1340.0" y="1099.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >4</text>
+<line x1="30.0" y1="1106.0" x2="1470.0" y2="1106.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="40.0" y="1121.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >ORC-02  Gérer reprises, backfills et défaillances</text>
+<text x="628.0" y="1121.0" font-size="9" fill="#555" text-anchor="end" font-weight="bold" >REC</text>
+<rect x="660.0" y="1109.0" width="160.0" height="16.0" rx="3" fill="#e5e7eb" stroke="#d1d5db" stroke-width="0.6" />
+<text x="740.0" y="1121.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >1</text>
+<rect x="860.0" y="1109.0" width="160.0" height="16.0" rx="3" fill="#9ca3af" stroke="#d1d5db" stroke-width="0.6" />
+<text x="940.0" y="1121.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >2</text>
+<rect x="1060.0" y="1109.0" width="160.0" height="16.0" rx="3" fill="#4b5563" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1140.0" y="1121.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >3</text>
+<rect x="1260.0" y="1109.0" width="160.0" height="16.0" rx="3" fill="#111827" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1340.0" y="1121.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >4</text>
+<line x1="30.0" y1="1128.0" x2="1470.0" y2="1128.0" stroke="#f1f5f9" stroke-width="1"/>
+<rect x="30.0" y="1128.0" width="1440.0" height="22.0" rx="3" fill="#E03131" stroke="none" stroke-width="1" />
+<text x="40.0" y="1143.0" font-size="11.5" fill="#fff" text-anchor="start" font-weight="bold" >QGS — Qualité, gouvernance et sécurité</text>
+<text x="40.0" y="1165.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >QGS-01  Garantir la qualité des données (dimensions, tests, validation)</text>
+<text x="628.0" y="1165.0" font-size="9" fill="#555" text-anchor="end" font-weight="bold" >SOC</text>
+<rect x="660.0" y="1153.0" width="160.0" height="16.0" rx="3" fill="#9ca3af" stroke="#d1d5db" stroke-width="0.6" />
+<text x="740.0" y="1165.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >2</text>
+<rect x="860.0" y="1153.0" width="160.0" height="16.0" rx="3" fill="#4b5563" stroke="#d1d5db" stroke-width="0.6" />
+<text x="940.0" y="1165.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >3</text>
+<rect x="1060.0" y="1153.0" width="160.0" height="16.0" rx="3" fill="#111827" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1140.0" y="1165.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >4</text>
+<rect x="1260.0" y="1153.0" width="160.0" height="16.0" rx="3" fill="#111827" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1340.0" y="1165.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >4</text>
+<line x1="30.0" y1="1172.0" x2="1470.0" y2="1172.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="40.0" y="1187.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >QGS-02  Gérer les contrats de données et l&#x27;évolution des schémas</text>
+<text x="628.0" y="1187.0" font-size="9" fill="#555" text-anchor="end" font-weight="bold" >AVA</text>
+<rect x="660.0" y="1175.0" width="160.0" height="16.0" rx="3" fill="#ffffff" stroke="#d1d5db" stroke-width="0.6" />
+<text x="740.0" y="1187.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >—</text>
+<rect x="860.0" y="1175.0" width="160.0" height="16.0" rx="3" fill="#e5e7eb" stroke="#d1d5db" stroke-width="0.6" />
+<text x="940.0" y="1187.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >1</text>
+<rect x="1060.0" y="1175.0" width="160.0" height="16.0" rx="3" fill="#4b5563" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1140.0" y="1187.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >3</text>
+<rect x="1260.0" y="1175.0" width="160.0" height="16.0" rx="3" fill="#111827" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1340.0" y="1187.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >4</text>
+<line x1="30.0" y1="1194.0" x2="1470.0" y2="1194.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="40.0" y="1209.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >QGS-03  Gérer métadonnées, catalogue et lineage</text>
+<text x="628.0" y="1209.0" font-size="9" fill="#555" text-anchor="end" font-weight="bold" >REC</text>
+<rect x="660.0" y="1197.0" width="160.0" height="16.0" rx="3" fill="#e5e7eb" stroke="#d1d5db" stroke-width="0.6" />
+<text x="740.0" y="1209.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >1</text>
+<rect x="860.0" y="1197.0" width="160.0" height="16.0" rx="3" fill="#9ca3af" stroke="#d1d5db" stroke-width="0.6" />
+<text x="940.0" y="1209.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >2</text>
+<rect x="1060.0" y="1197.0" width="160.0" height="16.0" rx="3" fill="#4b5563" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1140.0" y="1209.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >3</text>
+<rect x="1260.0" y="1197.0" width="160.0" height="16.0" rx="3" fill="#111827" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1340.0" y="1209.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >4</text>
+<line x1="30.0" y1="1216.0" x2="1470.0" y2="1216.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="40.0" y="1231.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >QGS-04  Sécuriser les données et gérer les accès</text>
+<text x="628.0" y="1231.0" font-size="9" fill="#555" text-anchor="end" font-weight="bold" >SOC</text>
+<rect x="660.0" y="1219.0" width="160.0" height="16.0" rx="3" fill="#e5e7eb" stroke="#d1d5db" stroke-width="0.6" />
+<text x="740.0" y="1231.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >1</text>
+<rect x="860.0" y="1219.0" width="160.0" height="16.0" rx="3" fill="#9ca3af" stroke="#d1d5db" stroke-width="0.6" />
+<text x="940.0" y="1231.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >2</text>
+<rect x="1060.0" y="1219.0" width="160.0" height="16.0" rx="3" fill="#4b5563" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1140.0" y="1231.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >3</text>
+<rect x="1260.0" y="1219.0" width="160.0" height="16.0" rx="3" fill="#111827" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1340.0" y="1231.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >4</text>
+<line x1="30.0" y1="1238.0" x2="1470.0" y2="1238.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="40.0" y="1253.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >QGS-05  Respecter confidentialité, réglementation et éthique des données</text>
+<text x="628.0" y="1253.0" font-size="9" fill="#555" text-anchor="end" font-weight="bold" >REC</text>
+<rect x="660.0" y="1241.0" width="160.0" height="16.0" rx="3" fill="#e5e7eb" stroke="#d1d5db" stroke-width="0.6" />
+<text x="740.0" y="1253.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >1</text>
+<rect x="860.0" y="1241.0" width="160.0" height="16.0" rx="3" fill="#9ca3af" stroke="#d1d5db" stroke-width="0.6" />
+<text x="940.0" y="1253.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >2</text>
+<rect x="1060.0" y="1241.0" width="160.0" height="16.0" rx="3" fill="#4b5563" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1140.0" y="1253.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >3</text>
+<rect x="1260.0" y="1241.0" width="160.0" height="16.0" rx="3" fill="#4b5563" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1340.0" y="1253.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >3</text>
+<line x1="30.0" y1="1260.0" x2="1470.0" y2="1260.0" stroke="#f1f5f9" stroke-width="1"/>
+<rect x="30.0" y="1260.0" width="1440.0" height="22.0" rx="3" fill="#C2255C" stroke="none" stroke-width="1" />
+<text x="40.0" y="1275.0" font-size="11.5" fill="#fff" text-anchor="start" font-weight="bold" >OPS — Industrialisation et exploitation (DataOps)</text>
+<text x="40.0" y="1297.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >OPS-01  Automatiser tests et déploiements (CI/CD pour la donnée)</text>
+<text x="628.0" y="1297.0" font-size="9" fill="#555" text-anchor="end" font-weight="bold" >REC</text>
+<rect x="660.0" y="1285.0" width="160.0" height="16.0" rx="3" fill="#e5e7eb" stroke="#d1d5db" stroke-width="0.6" />
+<text x="740.0" y="1297.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >1</text>
+<rect x="860.0" y="1285.0" width="160.0" height="16.0" rx="3" fill="#9ca3af" stroke="#d1d5db" stroke-width="0.6" />
+<text x="940.0" y="1297.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >2</text>
+<rect x="1060.0" y="1285.0" width="160.0" height="16.0" rx="3" fill="#4b5563" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1140.0" y="1297.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >3</text>
+<rect x="1260.0" y="1285.0" width="160.0" height="16.0" rx="3" fill="#111827" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1340.0" y="1297.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >4</text>
+<line x1="30.0" y1="1304.0" x2="1470.0" y2="1304.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="40.0" y="1319.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >OPS-02  Conteneuriser et exécuter des charges data (Docker, Kubernetes)</text>
+<text x="628.0" y="1319.0" font-size="9" fill="#555" text-anchor="end" font-weight="bold" >REC</text>
+<rect x="660.0" y="1307.0" width="160.0" height="16.0" rx="3" fill="#e5e7eb" stroke="#d1d5db" stroke-width="0.6" />
+<text x="740.0" y="1319.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >1</text>
+<rect x="860.0" y="1307.0" width="160.0" height="16.0" rx="3" fill="#9ca3af" stroke="#d1d5db" stroke-width="0.6" />
+<text x="940.0" y="1319.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >2</text>
+<rect x="1060.0" y="1307.0" width="160.0" height="16.0" rx="3" fill="#4b5563" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1140.0" y="1319.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >3</text>
+<rect x="1260.0" y="1307.0" width="160.0" height="16.0" rx="3" fill="#4b5563" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1340.0" y="1319.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >3</text>
+<line x1="30.0" y1="1326.0" x2="1470.0" y2="1326.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="40.0" y="1341.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >OPS-03  Décrire l&#x27;infrastructure par le code (IaC)</text>
+<text x="628.0" y="1341.0" font-size="9" fill="#555" text-anchor="end" font-weight="bold" >REC</text>
+<rect x="660.0" y="1329.0" width="160.0" height="16.0" rx="3" fill="#ffffff" stroke="#d1d5db" stroke-width="0.6" />
+<text x="740.0" y="1341.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >—</text>
+<rect x="860.0" y="1329.0" width="160.0" height="16.0" rx="3" fill="#e5e7eb" stroke="#d1d5db" stroke-width="0.6" />
+<text x="940.0" y="1341.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >1</text>
+<rect x="1060.0" y="1329.0" width="160.0" height="16.0" rx="3" fill="#4b5563" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1140.0" y="1341.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >3</text>
+<rect x="1260.0" y="1329.0" width="160.0" height="16.0" rx="3" fill="#111827" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1340.0" y="1341.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >4</text>
+<line x1="30.0" y1="1348.0" x2="1470.0" y2="1348.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="40.0" y="1363.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >OPS-04  Surveiller et observer les pipelines en production</text>
+<text x="628.0" y="1363.0" font-size="9" fill="#555" text-anchor="end" font-weight="bold" >SOC</text>
+<rect x="660.0" y="1351.0" width="160.0" height="16.0" rx="3" fill="#e5e7eb" stroke="#d1d5db" stroke-width="0.6" />
+<text x="740.0" y="1363.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >1</text>
+<rect x="860.0" y="1351.0" width="160.0" height="16.0" rx="3" fill="#9ca3af" stroke="#d1d5db" stroke-width="0.6" />
+<text x="940.0" y="1363.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >2</text>
+<rect x="1060.0" y="1351.0" width="160.0" height="16.0" rx="3" fill="#4b5563" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1140.0" y="1363.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >3</text>
+<rect x="1260.0" y="1351.0" width="160.0" height="16.0" rx="3" fill="#111827" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1340.0" y="1363.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >4</text>
+<line x1="30.0" y1="1370.0" x2="1470.0" y2="1370.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="40.0" y="1385.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >OPS-05  Gérer les incidents et analyser les causes racines</text>
+<text x="628.0" y="1385.0" font-size="9" fill="#555" text-anchor="end" font-weight="bold" >REC</text>
+<rect x="660.0" y="1373.0" width="160.0" height="16.0" rx="3" fill="#e5e7eb" stroke="#d1d5db" stroke-width="0.6" />
+<text x="740.0" y="1385.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >1</text>
+<rect x="860.0" y="1373.0" width="160.0" height="16.0" rx="3" fill="#9ca3af" stroke="#d1d5db" stroke-width="0.6" />
+<text x="940.0" y="1385.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >2</text>
+<rect x="1060.0" y="1373.0" width="160.0" height="16.0" rx="3" fill="#4b5563" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1140.0" y="1385.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >3</text>
+<rect x="1260.0" y="1373.0" width="160.0" height="16.0" rx="3" fill="#111827" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1340.0" y="1385.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >4</text>
+<line x1="30.0" y1="1392.0" x2="1470.0" y2="1392.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="40.0" y="1407.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >OPS-06  Définir niveaux de service, fiabilité et continuité</text>
+<text x="628.0" y="1407.0" font-size="9" fill="#555" text-anchor="end" font-weight="bold" >AVA</text>
+<rect x="660.0" y="1395.0" width="160.0" height="16.0" rx="3" fill="#ffffff" stroke="#d1d5db" stroke-width="0.6" />
+<text x="740.0" y="1407.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >—</text>
+<rect x="860.0" y="1395.0" width="160.0" height="16.0" rx="3" fill="#e5e7eb" stroke="#d1d5db" stroke-width="0.6" />
+<text x="940.0" y="1407.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >1</text>
+<rect x="1060.0" y="1395.0" width="160.0" height="16.0" rx="3" fill="#4b5563" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1140.0" y="1407.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >3</text>
+<rect x="1260.0" y="1395.0" width="160.0" height="16.0" rx="3" fill="#111827" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1340.0" y="1407.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >4</text>
+<line x1="30.0" y1="1414.0" x2="1470.0" y2="1414.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="40.0" y="1429.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >OPS-07  Maîtriser les coûts des plateformes data (FinOps)</text>
+<text x="628.0" y="1429.0" font-size="9" fill="#555" text-anchor="end" font-weight="bold" >AVA</text>
+<rect x="660.0" y="1417.0" width="160.0" height="16.0" rx="3" fill="#ffffff" stroke="#d1d5db" stroke-width="0.6" />
+<text x="740.0" y="1429.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >—</text>
+<rect x="860.0" y="1417.0" width="160.0" height="16.0" rx="3" fill="#e5e7eb" stroke="#d1d5db" stroke-width="0.6" />
+<text x="940.0" y="1429.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >1</text>
+<rect x="1060.0" y="1417.0" width="160.0" height="16.0" rx="3" fill="#4b5563" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1140.0" y="1429.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >3</text>
+<rect x="1260.0" y="1417.0" width="160.0" height="16.0" rx="3" fill="#111827" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1340.0" y="1429.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >4</text>
+<line x1="30.0" y1="1436.0" x2="1470.0" y2="1436.0" stroke="#f1f5f9" stroke-width="1"/>
+<rect x="30.0" y="1436.0" width="1440.0" height="22.0" rx="3" fill="#7048E8" stroke="none" stroke-width="1" />
+<text x="40.0" y="1451.0" font-size="11.5" fill="#fff" text-anchor="start" font-weight="bold" >CLD — Plateformes cloud</text>
+<text x="40.0" y="1473.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >CLD-01  Comprendre les fondamentaux du cloud</text>
+<text x="628.0" y="1473.0" font-size="9" fill="#555" text-anchor="end" font-weight="bold" >SOC</text>
+<rect x="660.0" y="1461.0" width="160.0" height="16.0" rx="3" fill="#e5e7eb" stroke="#d1d5db" stroke-width="0.6" />
+<text x="740.0" y="1473.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >1</text>
+<rect x="860.0" y="1461.0" width="160.0" height="16.0" rx="3" fill="#9ca3af" stroke="#d1d5db" stroke-width="0.6" />
+<text x="940.0" y="1473.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >2</text>
+<rect x="1060.0" y="1461.0" width="160.0" height="16.0" rx="3" fill="#4b5563" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1140.0" y="1473.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >3</text>
+<rect x="1260.0" y="1461.0" width="160.0" height="16.0" rx="3" fill="#4b5563" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1340.0" y="1473.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >3</text>
+<line x1="30.0" y1="1480.0" x2="1470.0" y2="1480.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="40.0" y="1495.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >CLD-02  Utiliser les services data managés d&#x27;un fournisseur cloud</text>
+<text x="628.0" y="1495.0" font-size="9" fill="#555" text-anchor="end" font-weight="bold" >REC</text>
+<rect x="660.0" y="1483.0" width="160.0" height="16.0" rx="3" fill="#e5e7eb" stroke="#d1d5db" stroke-width="0.6" />
+<text x="740.0" y="1495.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >1</text>
+<rect x="860.0" y="1483.0" width="160.0" height="16.0" rx="3" fill="#9ca3af" stroke="#d1d5db" stroke-width="0.6" />
+<text x="940.0" y="1495.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >2</text>
+<rect x="1060.0" y="1483.0" width="160.0" height="16.0" rx="3" fill="#4b5563" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1140.0" y="1495.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >3</text>
+<rect x="1260.0" y="1483.0" width="160.0" height="16.0" rx="3" fill="#4b5563" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1340.0" y="1495.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >3</text>
+<line x1="30.0" y1="1502.0" x2="1470.0" y2="1502.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="40.0" y="1517.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >CLD-03  Exploiter une plateforme analytique cloud (entrepôt ou lakehouse)</text>
+<text x="628.0" y="1517.0" font-size="9" fill="#555" text-anchor="end" font-weight="bold" >REC</text>
+<rect x="660.0" y="1505.0" width="160.0" height="16.0" rx="3" fill="#e5e7eb" stroke="#d1d5db" stroke-width="0.6" />
+<text x="740.0" y="1517.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >1</text>
+<rect x="860.0" y="1505.0" width="160.0" height="16.0" rx="3" fill="#9ca3af" stroke="#d1d5db" stroke-width="0.6" />
+<text x="940.0" y="1517.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >2</text>
+<rect x="1060.0" y="1505.0" width="160.0" height="16.0" rx="3" fill="#4b5563" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1140.0" y="1517.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >3</text>
+<rect x="1260.0" y="1505.0" width="160.0" height="16.0" rx="3" fill="#111827" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1340.0" y="1517.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >4</text>
+<line x1="30.0" y1="1524.0" x2="1470.0" y2="1524.0" stroke="#f1f5f9" stroke-width="1"/>
+<rect x="30.0" y="1524.0" width="1440.0" height="22.0" rx="3" fill="#1098AD" stroke="none" stroke-width="1" />
+<text x="40.0" y="1539.0" font-size="11.5" fill="#fff" text-anchor="start" font-weight="bold" >CON — Mise à disposition et valorisation</text>
+<text x="40.0" y="1561.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >CON-01  Mettre les données à disposition de la BI et de l&#x27;analytique</text>
+<text x="628.0" y="1561.0" font-size="9" fill="#555" text-anchor="end" font-weight="bold" >REC</text>
+<rect x="660.0" y="1549.0" width="160.0" height="16.0" rx="3" fill="#e5e7eb" stroke="#d1d5db" stroke-width="0.6" />
+<text x="740.0" y="1561.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >1</text>
+<rect x="860.0" y="1549.0" width="160.0" height="16.0" rx="3" fill="#9ca3af" stroke="#d1d5db" stroke-width="0.6" />
+<text x="940.0" y="1561.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >2</text>
+<rect x="1060.0" y="1549.0" width="160.0" height="16.0" rx="3" fill="#4b5563" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1140.0" y="1561.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >3</text>
+<rect x="1260.0" y="1549.0" width="160.0" height="16.0" rx="3" fill="#4b5563" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1340.0" y="1561.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >3</text>
+<line x1="30.0" y1="1568.0" x2="1470.0" y2="1568.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="40.0" y="1583.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >CON-02  Concevoir des data products et contribuer à un data mesh</text>
+<text x="628.0" y="1583.0" font-size="9" fill="#555" text-anchor="end" font-weight="bold" >SPÉ</text>
+<rect x="660.0" y="1571.0" width="160.0" height="16.0" rx="3" fill="#ffffff" stroke="#d1d5db" stroke-width="0.6" />
+<text x="740.0" y="1583.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >—</text>
+<rect x="860.0" y="1571.0" width="160.0" height="16.0" rx="3" fill="#e5e7eb" stroke="#d1d5db" stroke-width="0.6" />
+<text x="940.0" y="1583.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >1</text>
+<rect x="1060.0" y="1571.0" width="160.0" height="16.0" rx="3" fill="#9ca3af" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1140.0" y="1583.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >2</text>
+<rect x="1260.0" y="1571.0" width="160.0" height="16.0" rx="3" fill="#4b5563" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1340.0" y="1583.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >3</text>
+<line x1="30.0" y1="1590.0" x2="1470.0" y2="1590.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="40.0" y="1605.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >CON-03  Préparer les données pour le machine learning et soutenir le MLOps</text>
+<text x="628.0" y="1605.0" font-size="9" fill="#555" text-anchor="end" font-weight="bold" >SPÉ</text>
+<rect x="660.0" y="1593.0" width="160.0" height="16.0" rx="3" fill="#ffffff" stroke="#d1d5db" stroke-width="0.6" />
+<text x="740.0" y="1605.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >—</text>
+<rect x="860.0" y="1593.0" width="160.0" height="16.0" rx="3" fill="#e5e7eb" stroke="#d1d5db" stroke-width="0.6" />
+<text x="940.0" y="1605.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >1</text>
+<rect x="1060.0" y="1593.0" width="160.0" height="16.0" rx="3" fill="#9ca3af" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1140.0" y="1605.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >2</text>
+<rect x="1260.0" y="1593.0" width="160.0" height="16.0" rx="3" fill="#4b5563" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1340.0" y="1605.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >3</text>
+<line x1="30.0" y1="1612.0" x2="1470.0" y2="1612.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="40.0" y="1627.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >CON-04  Préparer les données pour l&#x27;IA générative (RAG, données non structurées)</text>
+<text x="628.0" y="1627.0" font-size="9" fill="#555" text-anchor="end" font-weight="bold" >SPÉ</text>
+<rect x="660.0" y="1615.0" width="160.0" height="16.0" rx="3" fill="#ffffff" stroke="#d1d5db" stroke-width="0.6" />
+<text x="740.0" y="1627.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >—</text>
+<rect x="860.0" y="1615.0" width="160.0" height="16.0" rx="3" fill="#e5e7eb" stroke="#d1d5db" stroke-width="0.6" />
+<text x="940.0" y="1627.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >1</text>
+<rect x="1060.0" y="1615.0" width="160.0" height="16.0" rx="3" fill="#9ca3af" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1140.0" y="1627.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >2</text>
+<rect x="1260.0" y="1615.0" width="160.0" height="16.0" rx="3" fill="#4b5563" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1340.0" y="1627.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >3</text>
+<line x1="30.0" y1="1634.0" x2="1470.0" y2="1634.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="40.0" y="1649.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >CON-05  Exposer des données par API</text>
+<text x="628.0" y="1649.0" font-size="9" fill="#555" text-anchor="end" font-weight="bold" >SPÉ</text>
+<rect x="660.0" y="1637.0" width="160.0" height="16.0" rx="3" fill="#ffffff" stroke="#d1d5db" stroke-width="0.6" />
+<text x="740.0" y="1649.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >—</text>
+<rect x="860.0" y="1637.0" width="160.0" height="16.0" rx="3" fill="#e5e7eb" stroke="#d1d5db" stroke-width="0.6" />
+<text x="940.0" y="1649.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >1</text>
+<rect x="1060.0" y="1637.0" width="160.0" height="16.0" rx="3" fill="#9ca3af" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1140.0" y="1649.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >2</text>
+<rect x="1260.0" y="1637.0" width="160.0" height="16.0" rx="3" fill="#9ca3af" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1340.0" y="1649.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >2</text>
+<line x1="30.0" y1="1656.0" x2="1470.0" y2="1656.0" stroke="#f1f5f9" stroke-width="1"/>
+<rect x="30.0" y="1656.0" width="1440.0" height="22.0" rx="3" fill="#495057" stroke="none" stroke-width="1" />
+<text x="40.0" y="1671.0" font-size="11.5" fill="#fff" text-anchor="start" font-weight="bold" >PRO — Compétences professionnelles transversales</text>
+<text x="40.0" y="1693.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >PRO-01  Recueillir et analyser les besoins métier</text>
+<text x="628.0" y="1693.0" font-size="9" fill="#555" text-anchor="end" font-weight="bold" >SOC</text>
+<rect x="660.0" y="1681.0" width="160.0" height="16.0" rx="3" fill="#e5e7eb" stroke="#d1d5db" stroke-width="0.6" />
+<text x="740.0" y="1693.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >1</text>
+<rect x="860.0" y="1681.0" width="160.0" height="16.0" rx="3" fill="#9ca3af" stroke="#d1d5db" stroke-width="0.6" />
+<text x="940.0" y="1693.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >2</text>
+<rect x="1060.0" y="1681.0" width="160.0" height="16.0" rx="3" fill="#4b5563" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1140.0" y="1693.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >3</text>
+<rect x="1260.0" y="1681.0" width="160.0" height="16.0" rx="3" fill="#111827" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1340.0" y="1693.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >4</text>
+<line x1="30.0" y1="1700.0" x2="1470.0" y2="1700.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="40.0" y="1715.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >PRO-02  Communiquer et documenter</text>
+<text x="628.0" y="1715.0" font-size="9" fill="#555" text-anchor="end" font-weight="bold" >SOC</text>
+<rect x="660.0" y="1703.0" width="160.0" height="16.0" rx="3" fill="#9ca3af" stroke="#d1d5db" stroke-width="0.6" />
+<text x="740.0" y="1715.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >2</text>
+<rect x="860.0" y="1703.0" width="160.0" height="16.0" rx="3" fill="#9ca3af" stroke="#d1d5db" stroke-width="0.6" />
+<text x="940.0" y="1715.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >2</text>
+<rect x="1060.0" y="1703.0" width="160.0" height="16.0" rx="3" fill="#4b5563" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1140.0" y="1715.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >3</text>
+<rect x="1260.0" y="1703.0" width="160.0" height="16.0" rx="3" fill="#111827" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1340.0" y="1715.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >4</text>
+<line x1="30.0" y1="1722.0" x2="1470.0" y2="1722.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="40.0" y="1737.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >PRO-03  Collaborer en équipe et en mode agile</text>
+<text x="628.0" y="1737.0" font-size="9" fill="#555" text-anchor="end" font-weight="bold" >SOC</text>
+<rect x="660.0" y="1725.0" width="160.0" height="16.0" rx="3" fill="#9ca3af" stroke="#d1d5db" stroke-width="0.6" />
+<text x="740.0" y="1737.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >2</text>
+<rect x="860.0" y="1725.0" width="160.0" height="16.0" rx="3" fill="#9ca3af" stroke="#d1d5db" stroke-width="0.6" />
+<text x="940.0" y="1737.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >2</text>
+<rect x="1060.0" y="1725.0" width="160.0" height="16.0" rx="3" fill="#4b5563" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1140.0" y="1737.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >3</text>
+<rect x="1260.0" y="1725.0" width="160.0" height="16.0" rx="3" fill="#111827" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1340.0" y="1737.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >4</text>
+<line x1="30.0" y1="1744.0" x2="1470.0" y2="1744.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="40.0" y="1759.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >PRO-04  Résoudre des problèmes et déboguer méthodiquement</text>
+<text x="628.0" y="1759.0" font-size="9" fill="#555" text-anchor="end" font-weight="bold" >SOC</text>
+<rect x="660.0" y="1747.0" width="160.0" height="16.0" rx="3" fill="#9ca3af" stroke="#d1d5db" stroke-width="0.6" />
+<text x="740.0" y="1759.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >2</text>
+<rect x="860.0" y="1747.0" width="160.0" height="16.0" rx="3" fill="#4b5563" stroke="#d1d5db" stroke-width="0.6" />
+<text x="940.0" y="1759.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >3</text>
+<rect x="1060.0" y="1747.0" width="160.0" height="16.0" rx="3" fill="#111827" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1140.0" y="1759.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >4</text>
+<rect x="1260.0" y="1747.0" width="160.0" height="16.0" rx="3" fill="#111827" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1340.0" y="1759.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >4</text>
+<line x1="30.0" y1="1766.0" x2="1470.0" y2="1766.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="40.0" y="1781.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >PRO-05  Exercer un leadership technique et accompagner l&#x27;équipe</text>
+<text x="628.0" y="1781.0" font-size="9" fill="#555" text-anchor="end" font-weight="bold" >AVA</text>
+<rect x="660.0" y="1769.0" width="160.0" height="16.0" rx="3" fill="#ffffff" stroke="#d1d5db" stroke-width="0.6" />
+<text x="740.0" y="1781.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >—</text>
+<rect x="860.0" y="1769.0" width="160.0" height="16.0" rx="3" fill="#e5e7eb" stroke="#d1d5db" stroke-width="0.6" />
+<text x="940.0" y="1781.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >1</text>
+<rect x="1060.0" y="1769.0" width="160.0" height="16.0" rx="3" fill="#4b5563" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1140.0" y="1781.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >3</text>
+<rect x="1260.0" y="1769.0" width="160.0" height="16.0" rx="3" fill="#111827" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1340.0" y="1781.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >4</text>
+<line x1="30.0" y1="1788.0" x2="1470.0" y2="1788.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="40.0" y="1803.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >PRO-06  Assurer une veille et apprendre en continu</text>
+<text x="628.0" y="1803.0" font-size="9" fill="#555" text-anchor="end" font-weight="bold" >SOC</text>
+<rect x="660.0" y="1791.0" width="160.0" height="16.0" rx="3" fill="#9ca3af" stroke="#d1d5db" stroke-width="0.6" />
+<text x="740.0" y="1803.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >2</text>
+<rect x="860.0" y="1791.0" width="160.0" height="16.0" rx="3" fill="#9ca3af" stroke="#d1d5db" stroke-width="0.6" />
+<text x="940.0" y="1803.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >2</text>
+<rect x="1060.0" y="1791.0" width="160.0" height="16.0" rx="3" fill="#4b5563" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1140.0" y="1803.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >3</text>
+<rect x="1260.0" y="1791.0" width="160.0" height="16.0" rx="3" fill="#4b5563" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1340.0" y="1803.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >3</text>
+<line x1="30.0" y1="1810.0" x2="1470.0" y2="1810.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="40.0" y="1825.0" font-size="10.5" fill="#1a1a1a" text-anchor="start" >PRO-07  Utiliser de façon responsable les assistants IA en ingénierie</text>
+<text x="628.0" y="1825.0" font-size="9" fill="#555" text-anchor="end" font-weight="bold" >REC</text>
+<rect x="660.0" y="1813.0" width="160.0" height="16.0" rx="3" fill="#e5e7eb" stroke="#d1d5db" stroke-width="0.6" />
+<text x="740.0" y="1825.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >1</text>
+<rect x="860.0" y="1813.0" width="160.0" height="16.0" rx="3" fill="#9ca3af" stroke="#d1d5db" stroke-width="0.6" />
+<text x="940.0" y="1825.0" font-size="10.5" fill="#000" text-anchor="middle" font-weight="bold" >2</text>
+<rect x="1060.0" y="1813.0" width="160.0" height="16.0" rx="3" fill="#4b5563" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1140.0" y="1825.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >3</text>
+<rect x="1260.0" y="1813.0" width="160.0" height="16.0" rx="3" fill="#4b5563" stroke="#d1d5db" stroke-width="0.6" />
+<text x="1340.0" y="1825.0" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="bold" >3</text>
+<line x1="30.0" y1="1832.0" x2="1470.0" y2="1832.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="30.0" y="1912.0" font-size="10.5" fill="#555" text-anchor="start" >Source : Referentiel_Roadmap.json v1.0.0 (2026-12-13) — corpus de 65 offres et 18 sources de référence.</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYToyZTk0YTQ1Yi04NzcwLTQ4MjQtOWQyYy01M2RkZmFiY2Q0NGEAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaPHwok81pcWjdcKYIP1CjwcAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo5MzcwYzU1Ni01MTI2LTQ1YzQtYWZkZC0xNTc3NjIzOWE0NTlscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNofMhF4UTVw99XlEA0ZoDd9QAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgg2pgCxoaX2HCNxcYHtNsk+Ea2gP0uWBBp/FotMrTvYqukZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaCyBdcovg36ujYtql/7CrdkAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRKAAAAAAAAAAAAAGRoYXNoWCDrvIAbnGAPDegp6CGlcVCbbQ/sNRPS+0nRMCQF5XAUMWRuYW1lbmp1bWJmIG1hbmlmZXN0amV4Y2x1c2lvbnOBomVzdGFydBoAAT/3Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjJlOTRhNDViLTg3NzAtNDgyNC05ZDJjLTUzZGRmYWJjZDQ0YS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmIwZjhmNzQ2LWI1YTEtNGU2My05ZmFjLThiOGFmYjZjNjQ0MHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCDamALGhpfYcI3Fxge02yT4RraA/S5YEGn8Wi0ytO9iq6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggRvm3tv76lBHHkgG3cwsgY4+jd/jIjkZ1D4ow8WphblmiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgghPV6SLLWNeND5Yq1+XOWJXUo6EtbO+vF3gzM5VqG8NZ0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQI8ZelQV4tTuChFg7u6G/gesvh2ffgP2DtvORLcugho8FtHepUcItbETSUIMjmT250EPhPSfVKVuqrM+S2oWqzw=</c2pa:manifest></metadata></svg>

@@ -1,0 +1,215 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1170" width="1500" height="1170" font-family="'DejaVu Sans', Verdana, 'Segoe UI', Arial, sans-serif" role="img" aria-labelledby="t d" xmlns:c2pa="http://c2pa.org/manifest">
+<title id="t">Roadmap du domaine TRT — Traitement et transformation</title>
+<desc id="d">Sous-domaines, compétences, notions et sous-notions du domaine Traitement et transformation.</desc>
+<defs>
+<marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker>
+<marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10" fill="none" stroke="#777" stroke-width="1.6"/></marker>
+<marker id="arrb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f3a93"/></marker>
+</defs>
+<rect x="0" y="0" width="1500" height="1170" fill="#ffffff"/>
+<text x="30.0" y="42.0" font-size="26" fill="#111" text-anchor="start" font-weight="bold" >Roadmap détaillée — TRT Traitement et transformation</text>
+<text x="30.0" y="66.0" font-size="13" fill="#444" text-anchor="start" >Transformations SQL industrialisées, DataFrames, traitement distribué batch et traitement de flux.</text>
+<line x1="30.0" y1="78.0" x2="1470.0" y2="78.0" stroke="#ccc" stroke-width="1"/>
+<rect x="30.0" y="88.0" width="1440.0" height="0.0" rx="6" fill="none" stroke="none" stroke-width="1" />
+<text x="30.0" y="102.0" font-size="13" fill="#1a1a1a" text-anchor="start" font-weight="bold" >Légende</text>
+<rect x="30.0" y="114.0" width="34.0" height="18.0" rx="4" fill="#f4f4f4" stroke="#333" stroke-width="1.6" stroke-dasharray="2,3" />
+<text x="47.0" y="127.0" font-size="8.5" fill="#1a1a1a" text-anchor="middle" font-weight="bold" >PRÉ</text>
+<text x="70.0" y="127.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Prérequis</text>
+<rect x="147.3" y="114.0" width="34.0" height="18.0" rx="4" fill="#f4f4f4" stroke="#333" stroke-width="3.0" />
+<text x="164.3" y="127.0" font-size="8.5" fill="#1a1a1a" text-anchor="middle" font-weight="bold" >SOC</text>
+<text x="187.3" y="127.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Socle indispensable</text>
+<rect x="322.2" y="114.0" width="34.0" height="18.0" rx="4" fill="#f4f4f4" stroke="#333" stroke-width="1.3" />
+<text x="339.2" y="127.0" font-size="8.5" fill="#1a1a1a" text-anchor="middle" font-weight="bold" >REC</text>
+<text x="362.2" y="127.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Recommandée</text>
+<rect x="470.5" y="114.0" width="34.0" height="18.0" rx="4" fill="#f4f4f4" stroke="#333" stroke-width="1.6" stroke-dasharray="7,4" />
+<text x="487.5" y="127.0" font-size="8.5" fill="#1a1a1a" text-anchor="middle" font-weight="bold" >SPÉ</text>
+<text x="510.5" y="127.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Spécialisée</text>
+<rect x="598.5" y="114.0" width="34.0" height="18.0" rx="4" fill="#f4f4f4" stroke="#333" stroke-width="1.3" />
+<rect x="601.5" y="117.0" width="28.0" height="12.0" rx="3" fill="none" stroke="#333" stroke-width="0.8" />
+<text x="615.5" y="127.0" font-size="8.5" fill="#1a1a1a" text-anchor="middle" font-weight="bold" >AVA</text>
+<text x="638.5" y="127.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Avancée</text>
+<circle cx="721.2" cy="123.0" r="2.8" fill="#222" stroke="#222" stroke-width="0.8"/>
+<circle cx="729.2" cy="123.0" r="2.8" fill="#222" stroke="#222" stroke-width="0.8"/>
+<circle cx="737.2" cy="123.0" r="2.8" fill="#222" stroke="#222" stroke-width="0.8"/>
+<text x="747.2" y="127.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Preuve forte</text>
+<circle cx="836.7" cy="123.0" r="2.8" fill="#222" stroke="#222" stroke-width="0.8"/>
+<circle cx="844.7" cy="123.0" r="2.8" fill="#222" stroke="#222" stroke-width="0.8"/>
+<circle cx="852.7" cy="123.0" r="2.8" fill="#fff" stroke="#222" stroke-width="0.8"/>
+<text x="862.7" y="127.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Preuve modérée</text>
+<circle cx="974.9" cy="123.0" r="2.8" fill="#222" stroke="#222" stroke-width="0.8"/>
+<circle cx="982.9" cy="123.0" r="2.8" fill="#fff" stroke="#222" stroke-width="0.8"/>
+<circle cx="990.9" cy="123.0" r="2.8" fill="#fff" stroke="#222" stroke-width="0.8"/>
+<text x="1000.9" y="127.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Preuve limitée</text>
+<text x="1107.9" y="128.0" font-size="13" fill="#b8860b" text-anchor="middle" >★</text>
+<text x="1117.9" y="127.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Émergent</text>
+<rect x="30.0" y="160.0" width="230.0" height="50.0" rx="10" fill="#F59F00" stroke="#ab6f00" stroke-width="2" />
+<text x="145.0" y="189.0" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold" >Traitement et transformation</text>
+<text x="720.0" y="235.0" font-size="13" fill="#1a1a1a" text-anchor="start" font-weight="bold" >Notions et sous-notions</text>
+<text x="300.0" y="235.0" font-size="13" fill="#1a1a1a" text-anchor="start" font-weight="bold" >Compétences (ordre de progression conseillé)</text>
+<line x1="145.0" y1="210.0" x2="145.0" y2="952.0" stroke="#F59F00" stroke-width="4"/>
+<rect x="60.0" y="252.0" width="170.0" height="24.0" rx="12" fill="#fff" stroke="#F59F00" stroke-width="1.6" />
+<text x="145.0" y="268.0" font-size="10.5" fill="#935f00" text-anchor="middle" font-weight="bold" >Transformation</text>
+<line x1="230.0" y1="264.0" x2="300.0" y2="290.6" stroke="#94a3b8" stroke-width="1.3"/>
+<g class="comp" data-id="TRT-01">
+<rect x="300.0" y="250.0" width="380.0" height="81.2" rx="6" fill="#fdf3e0" stroke="#ab6f00" stroke-width="3.0" />
+<rect x="300.0" y="250.0" width="6.0" height="81.2" rx="2" fill="#F59F00" stroke="none" stroke-width="0" />
+<text x="312.0" y="266.0" font-size="10.5" fill="#865700" text-anchor="start" font-weight="bold" >TRT-01</text>
+<rect x="645.2" y="255.0" width="28.8" height="14.0" rx="3" fill="#ffffff" stroke="#333" stroke-width="0.8" />
+<text x="659.6" y="265.5" font-size="9" fill="#222" text-anchor="middle" font-weight="bold" >SOC</text>
+<circle cx="637.2" cy="262.0" r="2.8" fill="#ffffff" stroke="#222" stroke-width="0.8"/>
+<circle cx="629.2" cy="262.0" r="2.8" fill="#222" stroke="#222" stroke-width="0.8"/>
+<circle cx="621.2" cy="262.0" r="2.8" fill="#222" stroke="#222" stroke-width="0.8"/>
+<text x="312.0" y="282.0" font-size="12" fill="#111" text-anchor="start" >Industrialiser les transformations SQL (analytics</text>
+<text x="312.0" y="297.6" font-size="12" fill="#111" text-anchor="start" >engineering)</text>
+<text x="312.0" y="324.2" font-size="9.5" fill="#333" text-anchor="start" >Niveaux J/C/S/L : J2  C3  S3  L4</text>
+</g>
+<text x="300.0" y="344.2" font-size="10" fill="#444" text-anchor="start" font-style="italic" >↳ requiert aussi : SQL-01, FND-05, MOD-01</text>
+<line x1="680.0" y1="266.0" x2="710.0" y2="266.0" stroke="#cbd5e1" stroke-width="1"/>
+<circle cx="723.0" cy="260.0" r="2.5" fill="#F59F00" stroke="none" stroke-width="1"/>
+<text x="732.0" y="264.0" font-size="10.5" fill="#222" text-anchor="start" >Modèles : staging, intermédiaire, marts</text>
+<circle cx="723.0" cy="278.0" r="2.5" fill="#F59F00" stroke="none" stroke-width="1"/>
+<text x="732.0" y="282.0" font-size="10.5" fill="#222" text-anchor="start" >Dépendances : graphe de modèles, références</text>
+<circle cx="723.0" cy="296.0" r="2.5" fill="#F59F00" stroke="none" stroke-width="1"/>
+<text x="732.0" y="300.0" font-size="10.5" fill="#222" text-anchor="start" >Matérialisations : vue, table, incrémental, instantané</text>
+<circle cx="723.0" cy="314.0" r="2.5" fill="#F59F00" stroke="none" stroke-width="1"/>
+<text x="732.0" y="318.0" font-size="10.5" fill="#222" text-anchor="start" >Tests et documentation générée</text>
+<circle cx="723.0" cy="332.0" r="2.5" fill="#F59F00" stroke="none" stroke-width="1"/>
+<text x="732.0" y="336.0" font-size="10.5" fill="#222" text-anchor="start" >Macros et paramétrage par environnement</text>
+<line x1="30.0" y1="380.0" x2="1470.0" y2="380.0" stroke="#eef2f7" stroke-width="1"/>
+<line x1="145.0" y1="402.0" x2="300.0" y2="420.8" stroke="#94a3b8" stroke-width="1.3"/>
+<g class="comp" data-id="TRT-06">
+<rect x="300.0" y="388.0" width="380.0" height="65.6" rx="6" fill="#fdf3e0" stroke="#ab6f00" stroke-width="3.0" />
+<rect x="300.0" y="388.0" width="6.0" height="65.6" rx="2" fill="#F59F00" stroke="none" stroke-width="0" />
+<text x="312.0" y="404.0" font-size="10.5" fill="#865700" text-anchor="start" font-weight="bold" >TRT-06</text>
+<rect x="645.2" y="393.0" width="28.8" height="14.0" rx="3" fill="#ffffff" stroke="#333" stroke-width="0.8" />
+<text x="659.6" y="403.5" font-size="9" fill="#222" text-anchor="middle" font-weight="bold" >SOC</text>
+<circle cx="637.2" cy="400.0" r="2.8" fill="#ffffff" stroke="#222" stroke-width="0.8"/>
+<circle cx="629.2" cy="400.0" r="2.8" fill="#222" stroke="#222" stroke-width="0.8"/>
+<circle cx="621.2" cy="400.0" r="2.8" fill="#222" stroke="#222" stroke-width="0.8"/>
+<text x="312.0" y="420.0" font-size="12" fill="#111" text-anchor="start" >Manipuler des données en Python (DataFrames)</text>
+<text x="312.0" y="446.6" font-size="9.5" fill="#333" text-anchor="start" >Niveaux J/C/S/L : J2  C2  S3  L3</text>
+</g>
+<text x="300.0" y="466.6" font-size="10" fill="#444" text-anchor="start" font-style="italic" >↳ requiert aussi : FND-01</text>
+<line x1="680.0" y1="404.0" x2="710.0" y2="404.0" stroke="#cbd5e1" stroke-width="1"/>
+<circle cx="723.0" cy="398.0" r="2.5" fill="#F59F00" stroke="none" stroke-width="1"/>
+<text x="732.0" y="402.0" font-size="10.5" fill="#222" text-anchor="start" >DataFrames : sélection, filtres, types</text>
+<circle cx="723.0" cy="416.0" r="2.5" fill="#F59F00" stroke="none" stroke-width="1"/>
+<text x="732.0" y="420.0" font-size="10.5" fill="#222" text-anchor="start" >Nettoyage : valeurs manquantes, doublons, conversions</text>
+<circle cx="723.0" cy="434.0" r="2.5" fill="#F59F00" stroke="none" stroke-width="1"/>
+<text x="732.0" y="438.0" font-size="10.5" fill="#222" text-anchor="start" >Jointures, agrégations, pivots</text>
+<circle cx="723.0" cy="452.0" r="2.5" fill="#F59F00" stroke="none" stroke-width="1"/>
+<text x="732.0" y="456.0" font-size="10.5" fill="#222" text-anchor="start" >Limites mémoire et lecture par morceaux</text>
+<line x1="30.0" y1="500.0" x2="1470.0" y2="500.0" stroke="#eef2f7" stroke-width="1"/>
+<rect x="60.0" y="510.0" width="170.0" height="24.0" rx="12" fill="#fff" stroke="#F59F00" stroke-width="1.6" />
+<text x="145.0" y="526.0" font-size="10.5" fill="#935f00" text-anchor="middle" font-weight="bold" >Traitement distribué</text>
+<line x1="230.0" y1="522.0" x2="300.0" y2="548.6" stroke="#94a3b8" stroke-width="1.3"/>
+<g class="comp" data-id="TRT-02">
+<rect x="300.0" y="508.0" width="380.0" height="81.2" rx="6" fill="#fdf3e0" stroke="#ab6f00" stroke-width="1.3" />
+<rect x="300.0" y="508.0" width="6.0" height="81.2" rx="2" fill="#F59F00" stroke="none" stroke-width="0" />
+<text x="312.0" y="524.0" font-size="10.5" fill="#865700" text-anchor="start" font-weight="bold" >TRT-02</text>
+<rect x="646.3" y="513.0" width="27.7" height="14.0" rx="3" fill="#ffffff" stroke="#333" stroke-width="0.8" />
+<text x="660.2" y="523.5" font-size="9" fill="#222" text-anchor="middle" font-weight="bold" >REC</text>
+<circle cx="638.3" cy="520.0" r="2.8" fill="#222" stroke="#222" stroke-width="0.8"/>
+<circle cx="630.3" cy="520.0" r="2.8" fill="#222" stroke="#222" stroke-width="0.8"/>
+<circle cx="622.3" cy="520.0" r="2.8" fill="#222" stroke="#222" stroke-width="0.8"/>
+<text x="312.0" y="540.0" font-size="12" fill="#111" text-anchor="start" >Traiter de grands volumes en batch avec un moteur</text>
+<text x="312.0" y="555.6" font-size="12" fill="#111" text-anchor="start" >distribué</text>
+<text x="312.0" y="582.2" font-size="9.5" fill="#333" text-anchor="start" >Niveaux J/C/S/L : J1  C2  S3  L4</text>
+</g>
+<text x="300.0" y="602.2" font-size="10" fill="#444" text-anchor="start" font-style="italic" >↳ requiert aussi : FND-01, SQL-01, FND-04, FND-02</text>
+<line x1="680.0" y1="524.0" x2="710.0" y2="524.0" stroke="#cbd5e1" stroke-width="1"/>
+<circle cx="723.0" cy="518.0" r="2.5" fill="#F59F00" stroke="none" stroke-width="1"/>
+<text x="732.0" y="522.0" font-size="10.5" fill="#222" text-anchor="start" >Modèle d&#x27;exécution : driver, executors, tâches, étapes</text>
+<circle cx="723.0" cy="536.0" r="2.5" fill="#F59F00" stroke="none" stroke-width="1"/>
+<text x="732.0" y="540.0" font-size="10.5" fill="#222" text-anchor="start" >DataFrames : transformations, actions, évaluation paresseuse</text>
+<circle cx="723.0" cy="554.0" r="2.5" fill="#F59F00" stroke="none" stroke-width="1"/>
+<text x="732.0" y="558.0" font-size="10.5" fill="#222" text-anchor="start" >Partitions et shuffle : jointures, agrégations</text>
+<circle cx="723.0" cy="572.0" r="2.5" fill="#F59F00" stroke="none" stroke-width="1"/>
+<text x="732.0" y="576.0" font-size="10.5" fill="#222" text-anchor="start" >Lecture/écriture : formats colonne, partitionnement</text>
+<circle cx="723.0" cy="590.0" r="2.5" fill="#F59F00" stroke="none" stroke-width="1"/>
+<text x="732.0" y="594.0" font-size="10.5" fill="#222" text-anchor="start" >Exécution : cluster managé vs serverless</text>
+<line x1="30.0" y1="638.0" x2="1470.0" y2="638.0" stroke="#eef2f7" stroke-width="1"/>
+<line x1="145.0" y1="660.0" x2="300.0" y2="678.8" stroke="#94a3b8" stroke-width="1.3"/>
+<g class="comp" data-id="TRT-03">
+<rect x="300.0" y="646.0" width="380.0" height="65.6" rx="6" fill="#fdf3e0" stroke="#ab6f00" stroke-width="1.3" />
+<rect x="303.0" y="649.0" width="374.0" height="59.6" rx="4" fill="none" stroke="#ab6f00" stroke-width="1" />
+<rect x="300.0" y="646.0" width="6.0" height="65.6" rx="2" fill="#F59F00" stroke="none" stroke-width="0" />
+<text x="312.0" y="662.0" font-size="10.5" fill="#865700" text-anchor="start" font-weight="bold" >TRT-03</text>
+<rect x="646.3" y="651.0" width="27.7" height="14.0" rx="3" fill="#ffffff" stroke="#333" stroke-width="0.8" />
+<text x="660.2" y="661.5" font-size="9" fill="#222" text-anchor="middle" font-weight="bold" >AVA</text>
+<circle cx="638.3" cy="658.0" r="2.8" fill="#ffffff" stroke="#222" stroke-width="0.8"/>
+<circle cx="630.3" cy="658.0" r="2.8" fill="#222" stroke="#222" stroke-width="0.8"/>
+<circle cx="622.3" cy="658.0" r="2.8" fill="#222" stroke="#222" stroke-width="0.8"/>
+<text x="312.0" y="678.0" font-size="12" fill="#111" text-anchor="start" >Optimiser les traitements distribués</text>
+<text x="312.0" y="704.6" font-size="9.5" fill="#333" text-anchor="start" >Niveaux J/C/S/L : J0  C1  S3  L4</text>
+</g>
+<text x="300.0" y="724.6" font-size="10" fill="#444" text-anchor="start" font-style="italic" >↳ requiert aussi : SQL-04, FND-02</text>
+<line x1="680.0" y1="662.0" x2="710.0" y2="662.0" stroke="#cbd5e1" stroke-width="1"/>
+<circle cx="723.0" cy="656.0" r="2.5" fill="#F59F00" stroke="none" stroke-width="1"/>
+<text x="732.0" y="660.0" font-size="10.5" fill="#222" text-anchor="start" >Diagnostic : interface d&#x27;exécution, métriques de tâches</text>
+<circle cx="723.0" cy="674.0" r="2.5" fill="#F59F00" stroke="none" stroke-width="1"/>
+<text x="732.0" y="678.0" font-size="10.5" fill="#222" text-anchor="start" >Asymétrie (skew) : salage, jointures adaptatives</text>
+<circle cx="723.0" cy="692.0" r="2.5" fill="#F59F00" stroke="none" stroke-width="1"/>
+<text x="732.0" y="696.0" font-size="10.5" fill="#222" text-anchor="start" >Jointures : broadcast, sort-merge</text>
+<circle cx="723.0" cy="710.0" r="2.5" fill="#F59F00" stroke="none" stroke-width="1"/>
+<text x="732.0" y="714.0" font-size="10.5" fill="#222" text-anchor="start" >Mémoire et parallélisme : partitions, cache</text>
+<circle cx="723.0" cy="728.0" r="2.5" fill="#F59F00" stroke="none" stroke-width="1"/>
+<text x="732.0" y="732.0" font-size="10.5" fill="#222" text-anchor="start" >Disposition des données : taille des fichiers, clustering</text>
+<line x1="30.0" y1="776.0" x2="1470.0" y2="776.0" stroke="#eef2f7" stroke-width="1"/>
+<rect x="60.0" y="786.0" width="170.0" height="24.0" rx="12" fill="#fff" stroke="#F59F00" stroke-width="1.6" />
+<text x="145.0" y="802.0" font-size="10.5" fill="#935f00" text-anchor="middle" font-weight="bold" >Streaming</text>
+<line x1="230.0" y1="798.0" x2="300.0" y2="816.8" stroke="#94a3b8" stroke-width="1.3"/>
+<g class="comp" data-id="TRT-04">
+<rect x="300.0" y="784.0" width="380.0" height="65.6" rx="6" fill="#fdf3e0" stroke="#ab6f00" stroke-width="1.3" />
+<rect x="300.0" y="784.0" width="6.0" height="65.6" rx="2" fill="#F59F00" stroke="none" stroke-width="0" />
+<text x="312.0" y="800.0" font-size="10.5" fill="#865700" text-anchor="start" font-weight="bold" >TRT-04</text>
+<rect x="646.3" y="789.0" width="27.7" height="14.0" rx="3" fill="#ffffff" stroke="#333" stroke-width="0.8" />
+<text x="660.2" y="799.5" font-size="9" fill="#222" text-anchor="middle" font-weight="bold" >REC</text>
+<circle cx="638.3" cy="796.0" r="2.8" fill="#222" stroke="#222" stroke-width="0.8"/>
+<circle cx="630.3" cy="796.0" r="2.8" fill="#222" stroke="#222" stroke-width="0.8"/>
+<circle cx="622.3" cy="796.0" r="2.8" fill="#222" stroke="#222" stroke-width="0.8"/>
+<text x="312.0" y="816.0" font-size="12" fill="#111" text-anchor="start" >Comprendre et mettre en œuvre le traitement de flux</text>
+<text x="312.0" y="842.6" font-size="9.5" fill="#333" text-anchor="start" >Niveaux J/C/S/L : J1  C2  S3  L4</text>
+</g>
+<text x="300.0" y="862.6" font-size="10" fill="#444" text-anchor="start" font-style="italic" >↳ requiert aussi : FND-01, FND-04, ING-02</text>
+<line x1="680.0" y1="800.0" x2="710.0" y2="800.0" stroke="#cbd5e1" stroke-width="1"/>
+<circle cx="723.0" cy="794.0" r="2.5" fill="#F59F00" stroke="none" stroke-width="1"/>
+<text x="732.0" y="798.0" font-size="10.5" fill="#222" text-anchor="start" >Log distribué : topics, partitions, offsets, groupes de consommateurs</text>
+<circle cx="723.0" cy="812.0" r="2.5" fill="#F59F00" stroke="none" stroke-width="1"/>
+<text x="732.0" y="816.0" font-size="10.5" fill="#222" text-anchor="start" >Temps : temps d&#x27;événement vs traitement, filigranes, retards</text>
+<circle cx="723.0" cy="830.0" r="2.5" fill="#F59F00" stroke="none" stroke-width="1"/>
+<text x="732.0" y="834.0" font-size="10.5" fill="#222" text-anchor="start" >Fenêtres : fixes, glissantes, sessions</text>
+<circle cx="723.0" cy="848.0" r="2.5" fill="#F59F00" stroke="none" stroke-width="1"/>
+<text x="732.0" y="852.0" font-size="10.5" fill="#222" text-anchor="start" >Garanties : au plus une fois, au moins une fois, exactement une fois</text>
+<circle cx="723.0" cy="866.0" r="2.5" fill="#F59F00" stroke="none" stroke-width="1"/>
+<text x="732.0" y="870.0" font-size="10.5" fill="#222" text-anchor="start" >Batch vs micro-batch vs flux continu</text>
+<line x1="30.0" y1="914.0" x2="1470.0" y2="914.0" stroke="#eef2f7" stroke-width="1"/>
+<line x1="145.0" y1="936.0" x2="300.0" y2="954.8" stroke="#94a3b8" stroke-width="1.3"/>
+<g class="comp" data-id="TRT-05">
+<rect x="300.0" y="922.0" width="380.0" height="65.6" rx="6" fill="#fdf3e0" stroke="#ab6f00" stroke-width="1.6" stroke-dasharray="7,4" />
+<rect x="300.0" y="922.0" width="6.0" height="65.6" rx="2" fill="#F59F00" stroke="none" stroke-width="0" />
+<text x="312.0" y="938.0" font-size="10.5" fill="#865700" text-anchor="start" font-weight="bold" >TRT-05</text>
+<rect x="646.8" y="927.0" width="27.2" height="14.0" rx="3" fill="#ffffff" stroke="#333" stroke-width="0.8" />
+<text x="660.4" y="937.5" font-size="9" fill="#222" text-anchor="middle" font-weight="bold" >SPÉ</text>
+<circle cx="638.8" cy="934.0" r="2.8" fill="#ffffff" stroke="#222" stroke-width="0.8"/>
+<circle cx="630.8" cy="934.0" r="2.8" fill="#222" stroke="#222" stroke-width="0.8"/>
+<circle cx="622.8" cy="934.0" r="2.8" fill="#222" stroke="#222" stroke-width="0.8"/>
+<text x="312.0" y="954.0" font-size="12" fill="#111" text-anchor="start" >Concevoir des traitements temps réel avec état</text>
+<text x="312.0" y="980.6" font-size="9.5" fill="#333" text-anchor="start" >Niveaux J/C/S/L : J0  C0  S2  L3</text>
+</g>
+<text x="300.0" y="1000.6" font-size="10" fill="#444" text-anchor="start" font-style="italic" >↳ requiert aussi : FND-07</text>
+<line x1="680.0" y1="938.0" x2="710.0" y2="938.0" stroke="#cbd5e1" stroke-width="1"/>
+<circle cx="723.0" cy="932.0" r="2.5" fill="#F59F00" stroke="none" stroke-width="1"/>
+<text x="732.0" y="936.0" font-size="10.5" fill="#222" text-anchor="start" >État : stockage d&#x27;état, points de contrôle</text>
+<circle cx="723.0" cy="950.0" r="2.5" fill="#F59F00" stroke="none" stroke-width="1"/>
+<text x="732.0" y="954.0" font-size="10.5" fill="#222" text-anchor="start" >Jointures de flux et enrichissement</text>
+<circle cx="723.0" cy="968.0" r="2.5" fill="#F59F00" stroke="none" stroke-width="1"/>
+<text x="732.0" y="972.0" font-size="10.5" fill="#222" text-anchor="start" >Exactement une fois de bout en bout</text>
+<circle cx="723.0" cy="986.0" r="2.5" fill="#F59F00" stroke="none" stroke-width="1"/>
+<text x="732.0" y="990.0" font-size="10.5" fill="#222" text-anchor="start" >Évolution d&#x27;application : savepoints, migration d&#x27;état</text>
+<circle cx="723.0" cy="1004.0" r="2.5" fill="#F59F00" stroke="none" stroke-width="1"/>
+<text x="732.0" y="1008.0" font-size="10.5" fill="#222" text-anchor="start" >Serveurs analytiques temps réel</text>
+<line x1="30.0" y1="1052.0" x2="1470.0" y2="1052.0" stroke="#eef2f7" stroke-width="1"/>
+<text x="30.0" y="1110.0" font-size="11" fill="#333" text-anchor="start" >Niveaux J/C/S/L = niveau attendu (0 à 4) pour Junior, Confirmé, Senior, Lead. « Requiert aussi » = prérequis situés dans un autre domaine.</text>
+<text x="30.0" y="1142.0" font-size="10.5" fill="#555" text-anchor="start" >Source : Referentiel_Roadmap.json v1.0.0 (2026-12-13) — corpus de 65 offres et 18 sources de référence.</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTphMjU3ZjNhMi0wMTVlLTRiZmEtYjUwZS1mMjZiNTFmZWI5ZmIAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaMQvLPrijL5wa9B9lUPrTq4AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo0NDAxYWYzNi0wYzJmLTQ4NzktYmQ0Ny02NWMzMWFiNDMyZmVscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoc5zjcCGPdeQA8YNA5gMcNwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggMi6+UR/2f5UyFEBUZHRASJqOuX9nAdQh/SF9IrgJMeekZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaKgNKoYoODxrFgBMbDnj9bgAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIKGnM2rL12viY+KISDGpRCTCFYg0DOV/ID3Ua49X9ZgDZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GVXpZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmEyNTdmM2EyLTAxNWUtNGJmYS1iNTBlLWYyNmI1MWZlYjlmYi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjY1YWFmYzk3LTlhYzgtNDNmMC04Y2MzLWVlMzY3ODMwN2I5M3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCAyLr5RH/Z/lTIUQFRkdEBImo65f2cB1CH9IX0iuAkx56JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggA0T1sbp361fOF3jZVmplluwcouLCE7OBQwXRJ915FZqiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg1ky8jl+oLa1EiArBlUz6sQFJEuDEmOsdhIMdZjwzsbh0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQA41g5BYYHZiQCtociXySZ7UT7i12lDHm4r75JTyhYRnXXIhOSq41oHm1pnODo5hvnUIprI+ncCW4ZZmpJcpxyY=</c2pa:manifest></metadata></svg>

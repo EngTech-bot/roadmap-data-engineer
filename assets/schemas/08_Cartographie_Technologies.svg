@@ -1,0 +1,383 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1038" width="1500" height="1038" font-family="'DejaVu Sans', Verdana, 'Segoe UI', Arial, sans-serif" role="img" aria-labelledby="t d" xmlns:c2pa="http://c2pa.org/manifest">
+<title id="t">Cartographie des technologies par fonction</title>
+<desc id="d">Outils observés dans les offres et les guides de certification, classés par fonction ; type d&#x27;outil et nombre d&#x27;offres le citant.</desc>
+<defs>
+<marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker>
+<marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10" fill="none" stroke="#777" stroke-width="1.6"/></marker>
+<marker id="arrb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f3a93"/></marker>
+</defs>
+<rect x="0" y="0" width="1500" height="1038" fill="#ffffff"/>
+<text x="30.0" y="42.0" font-size="26" fill="#111" text-anchor="start" font-weight="bold" >Cartographie des technologies par fonction</text>
+<text x="30.0" y="66.0" font-size="13" fill="#444" text-anchor="start" >Les outils sont des exemples interchangeables d&#x27;une même fonction ; à apprendre après les concepts</text>
+<line x1="30.0" y1="78.0" x2="1470.0" y2="78.0" stroke="#ccc" stroke-width="1"/>
+<circle cx="36.0" cy="104.0" r="5" fill="#fff" stroke="#111" stroke-width="1.5"/>
+<text x="46.0" y="108.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Open source / multi-environnements</text>
+<rect x="292" y="99" width="10" height="10" transform="rotate(45 297 104)" fill="#111"/>
+<text x="310.0" y="108.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Produit commercial (éditeur)</text>
+<polygon points="530.0,109.0 536.0,98.0 542.0,109.0" fill="#7048E8" stroke="none" stroke-width="1"/>
+<text x="548.0" y="108.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Service propre à un fournisseur cloud</text>
+<text x="820.0" y="108.0" font-size="11" fill="#333" text-anchor="start" >(n) = nombre d&#x27;offres citant l&#x27;outil dans leur liste d&#x27;outils (N = 65)</text>
+<text x="30.0" y="132.0" font-size="10.5" fill="#444" text-anchor="start" >Groupes d’alternatives : Orchestrateurs (Apache Airflow, Dagster, Prefect, Cloud Composer, AWS Step Functions) ; Entrepôts cloud (Snowflake, BigQuery, Redshift, Microsoft Fabric / Synapse) ; Formats de tables (Delta Lake, Apache Iceberg, Apache Hudi) ; Journaux</text>
+<text x="30.0" y="147.0" font-size="10.5" fill="#444" text-anchor="start" >d&#x27;événements (Apache Kafka, Amazon Kinesis, Google Pub/Sub, Azure Event Hubs) ; Fournisseurs cloud (AWS, Azure, Google Cloud) ; IaC (Terraform, Pulumi, CloudFormation) ; Qualité (Great Expectations, Soda, Tests dbt)</text>
+<rect x="30.0" y="180.0" width="348.0" height="129.0" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.2" />
+<rect x="30.0" y="180.0" width="348.0" height="26.0" rx="8" fill="#334155" stroke="none" stroke-width="1" />
+<rect x="30.0" y="196.0" width="348.0" height="10.0" rx="0" fill="#334155" stroke="none" stroke-width="1" />
+<text x="40.0" y="198.0" font-size="12" fill="#fff" text-anchor="start" font-weight="bold" >Langages</text>
+<circle cx="46.0" cy="222.0" r="4.5" fill="#fff" stroke="#111" stroke-width="1.4"/>
+<text x="58.0" y="226.0" font-size="11" fill="#1a1a1a" text-anchor="start" font-weight="bold" >Python</text>
+<text x="368.0" y="226.0" font-size="9.5" fill="#555" text-anchor="end" >(32)  Tous</text>
+<circle cx="46.0" cy="239.0" r="4.5" fill="#fff" stroke="#111" stroke-width="1.4"/>
+<text x="58.0" y="243.0" font-size="11" fill="#1a1a1a" text-anchor="start" font-weight="bold" >SQL</text>
+<text x="368.0" y="243.0" font-size="9.5" fill="#555" text-anchor="end" >(26)  Tous</text>
+<circle cx="46.0" cy="256.0" r="4.5" fill="#fff" stroke="#111" stroke-width="1.4"/>
+<text x="58.0" y="260.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Scala</text>
+<text x="368.0" y="260.0" font-size="9.5" fill="#555" text-anchor="end" >JVM / Spark</text>
+<circle cx="46.0" cy="273.0" r="4.5" fill="#fff" stroke="#111" stroke-width="1.4"/>
+<text x="58.0" y="277.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Java</text>
+<text x="368.0" y="277.0" font-size="9.5" fill="#555" text-anchor="end" >JVM</text>
+<circle cx="46.0" cy="290.0" r="4.5" fill="#fff" stroke="#111" stroke-width="1.4"/>
+<text x="58.0" y="294.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Bash</text>
+<text x="368.0" y="294.0" font-size="9.5" fill="#555" text-anchor="end" >Linux</text>
+<rect x="394.0" y="180.0" width="348.0" height="163.0" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.2" />
+<rect x="394.0" y="180.0" width="348.0" height="26.0" rx="8" fill="#334155" stroke="none" stroke-width="1" />
+<rect x="394.0" y="196.0" width="348.0" height="10.0" rx="0" fill="#334155" stroke="none" stroke-width="1" />
+<text x="404.0" y="198.0" font-size="12" fill="#fff" text-anchor="start" font-weight="bold" >Bases opérationnelles</text>
+<circle cx="410.0" cy="222.0" r="4.5" fill="#fff" stroke="#111" stroke-width="1.4"/>
+<text x="422.0" y="226.0" font-size="11" fill="#1a1a1a" text-anchor="start" >PostgreSQL</text>
+<text x="732.0" y="226.0" font-size="9.5" fill="#555" text-anchor="end" >(6)  Tous</text>
+<circle cx="410.0" cy="239.0" r="4.5" fill="#fff" stroke="#111" stroke-width="1.4"/>
+<text x="422.0" y="243.0" font-size="11" fill="#1a1a1a" text-anchor="start" >MySQL</text>
+<text x="732.0" y="243.0" font-size="9.5" fill="#555" text-anchor="end" >(4)  Tous</text>
+<rect x="406.0" y="252" width="8" height="8" transform="rotate(45 410.0 256)" fill="#111"/>
+<text x="422.0" y="260.0" font-size="11" fill="#1a1a1a" text-anchor="start" >SQL Server</text>
+<text x="732.0" y="260.0" font-size="9.5" fill="#555" text-anchor="end" >(5)  Microsoft</text>
+<rect x="406.0" y="269" width="8" height="8" transform="rotate(45 410.0 273)" fill="#111"/>
+<text x="422.0" y="277.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Oracle</text>
+<text x="732.0" y="277.0" font-size="9.5" fill="#555" text-anchor="end" >(4)  Oracle</text>
+<circle cx="410.0" cy="290.0" r="4.5" fill="#fff" stroke="#111" stroke-width="1.4"/>
+<text x="422.0" y="294.0" font-size="11" fill="#1a1a1a" text-anchor="start" >MongoDB</text>
+<text x="732.0" y="294.0" font-size="9.5" fill="#555" text-anchor="end" >(5)  Tous</text>
+<circle cx="410.0" cy="307.0" r="4.5" fill="#fff" stroke="#111" stroke-width="1.4"/>
+<text x="422.0" y="311.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Cassandra</text>
+<text x="732.0" y="311.0" font-size="9.5" fill="#555" text-anchor="end" >Tous</text>
+<polygon points="405.0,329.0 410.0,319.0 415.0,329.0" fill="#7048E8" stroke="none" stroke-width="1"/>
+<text x="422.0" y="328.0" font-size="11" fill="#1a1a1a" text-anchor="start" >DynamoDB</text>
+<text x="732.0" y="328.0" font-size="9.5" fill="#555" text-anchor="end" >AWS</text>
+<rect x="758.0" y="180.0" width="348.0" height="231.0" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.2" />
+<rect x="758.0" y="180.0" width="348.0" height="26.0" rx="8" fill="#334155" stroke="none" stroke-width="1" />
+<rect x="758.0" y="196.0" width="348.0" height="10.0" rx="0" fill="#334155" stroke="none" stroke-width="1" />
+<text x="768.0" y="198.0" font-size="12" fill="#fff" text-anchor="start" font-weight="bold" >Ingestion et intégration</text>
+<circle cx="774.0" cy="222.0" r="4.5" fill="#fff" stroke="#111" stroke-width="1.4"/>
+<text x="786.0" y="226.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Airbyte</text>
+<text x="1096.0" y="226.0" font-size="9.5" fill="#555" text-anchor="end" >Tous</text>
+<circle cx="774.0" cy="239.0" r="4.5" fill="#fff" stroke="#111" stroke-width="1.4"/>
+<text x="786.0" y="243.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Kafka Connect</text>
+<text x="1096.0" y="243.0" font-size="9.5" fill="#555" text-anchor="end" >Kafka</text>
+<circle cx="774.0" cy="256.0" r="4.5" fill="#fff" stroke="#111" stroke-width="1.4"/>
+<text x="786.0" y="260.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Debezium</text>
+<text x="1096.0" y="260.0" font-size="9.5" fill="#555" text-anchor="end" >Kafka</text>
+<circle cx="774.0" cy="273.0" r="4.5" fill="#fff" stroke="#111" stroke-width="1.4"/>
+<text x="786.0" y="277.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Apache NiFi</text>
+<text x="1096.0" y="277.0" font-size="9.5" fill="#555" text-anchor="end" >(3)  Tous</text>
+<rect x="770.0" y="286" width="8" height="8" transform="rotate(45 774.0 290)" fill="#111"/>
+<text x="786.0" y="294.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Informatica</text>
+<text x="1096.0" y="294.0" font-size="9.5" fill="#555" text-anchor="end" >(7)  Multi</text>
+<rect x="770.0" y="303" width="8" height="8" transform="rotate(45 774.0 307)" fill="#111"/>
+<text x="786.0" y="311.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Talend</text>
+<text x="1096.0" y="311.0" font-size="9.5" fill="#555" text-anchor="end" >(6)  Multi</text>
+<rect x="770.0" y="320" width="8" height="8" transform="rotate(45 774.0 324)" fill="#111"/>
+<text x="786.0" y="328.0" font-size="11" fill="#1a1a1a" text-anchor="start" >SSIS</text>
+<text x="1096.0" y="328.0" font-size="9.5" fill="#555" text-anchor="end" >(3)  Microsoft</text>
+<rect x="770.0" y="337" width="8" height="8" transform="rotate(45 774.0 341)" fill="#111"/>
+<text x="786.0" y="345.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Matillion</text>
+<text x="1096.0" y="345.0" font-size="9.5" fill="#555" text-anchor="end" >Multi</text>
+<polygon points="769.0,363.0 774.0,353.0 779.0,363.0" fill="#7048E8" stroke="none" stroke-width="1"/>
+<text x="786.0" y="362.0" font-size="11" fill="#1a1a1a" text-anchor="start" font-weight="bold" >Azure Data Factory</text>
+<text x="1096.0" y="362.0" font-size="9.5" fill="#555" text-anchor="end" >(12)  Azure</text>
+<polygon points="769.0,380.0 774.0,370.0 779.0,380.0" fill="#7048E8" stroke="none" stroke-width="1"/>
+<text x="786.0" y="379.0" font-size="11" fill="#1a1a1a" text-anchor="start" font-weight="bold" >AWS Glue</text>
+<text x="1096.0" y="379.0" font-size="9.5" fill="#555" text-anchor="end" >(10)  AWS</text>
+<polygon points="769.0,397.0 774.0,387.0 779.0,397.0" fill="#7048E8" stroke="none" stroke-width="1"/>
+<text x="786.0" y="396.0" font-size="11" fill="#1a1a1a" text-anchor="start" >AWS DMS</text>
+<text x="1096.0" y="396.0" font-size="9.5" fill="#555" text-anchor="end" >AWS</text>
+<rect x="1122.0" y="180.0" width="348.0" height="197.0" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.2" />
+<rect x="1122.0" y="180.0" width="348.0" height="26.0" rx="8" fill="#334155" stroke="none" stroke-width="1" />
+<rect x="1122.0" y="196.0" width="348.0" height="10.0" rx="0" fill="#334155" stroke="none" stroke-width="1" />
+<text x="1132.0" y="198.0" font-size="12" fill="#fff" text-anchor="start" font-weight="bold" >Stockage objet et formats</text>
+<polygon points="1133.0,227.0 1138.0,217.0 1143.0,227.0" fill="#7048E8" stroke="none" stroke-width="1"/>
+<text x="1150.0" y="226.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Amazon S3</text>
+<text x="1460.0" y="226.0" font-size="9.5" fill="#555" text-anchor="end" >(9)  AWS</text>
+<polygon points="1133.0,244.0 1138.0,234.0 1143.0,244.0" fill="#7048E8" stroke="none" stroke-width="1"/>
+<text x="1150.0" y="243.0" font-size="11" fill="#1a1a1a" text-anchor="start" >ADLS Gen2</text>
+<text x="1460.0" y="243.0" font-size="9.5" fill="#555" text-anchor="end" >Azure</text>
+<polygon points="1133.0,261.0 1138.0,251.0 1143.0,261.0" fill="#7048E8" stroke="none" stroke-width="1"/>
+<text x="1150.0" y="260.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Google Cloud Storage</text>
+<text x="1460.0" y="260.0" font-size="9.5" fill="#555" text-anchor="end" >GCP</text>
+<circle cx="1138.0" cy="273.0" r="4.5" fill="#fff" stroke="#111" stroke-width="1.4"/>
+<text x="1150.0" y="277.0" font-size="11" fill="#1a1a1a" text-anchor="start" >HDFS</text>
+<text x="1460.0" y="277.0" font-size="9.5" fill="#555" text-anchor="end" >(3)  Hadoop</text>
+<circle cx="1138.0" cy="290.0" r="4.5" fill="#fff" stroke="#111" stroke-width="1.4"/>
+<text x="1150.0" y="294.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Parquet</text>
+<text x="1460.0" y="294.0" font-size="9.5" fill="#555" text-anchor="end" >Tous</text>
+<circle cx="1138.0" cy="307.0" r="4.5" fill="#fff" stroke="#111" stroke-width="1.4"/>
+<text x="1150.0" y="311.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Avro</text>
+<text x="1460.0" y="311.0" font-size="9.5" fill="#555" text-anchor="end" >Tous</text>
+<circle cx="1138.0" cy="324.0" r="4.5" fill="#fff" stroke="#111" stroke-width="1.4"/>
+<text x="1150.0" y="328.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Delta Lake</text>
+<text x="1460.0" y="328.0" font-size="9.5" fill="#555" text-anchor="end" >(7)  Tous (origine Databricks)</text>
+<circle cx="1138.0" cy="341.0" r="4.5" fill="#fff" stroke="#111" stroke-width="1.4"/>
+<text x="1150.0" y="345.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Apache Iceberg</text>
+<text x="1460.0" y="345.0" font-size="9.5" fill="#555" text-anchor="end" >(5)  Tous</text>
+<circle cx="1138.0" cy="358.0" r="4.5" fill="#fff" stroke="#111" stroke-width="1.4"/>
+<text x="1150.0" y="362.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Apache Hudi</text>
+<text x="1460.0" y="362.0" font-size="9.5" fill="#555" text-anchor="end" >Tous</text>
+<rect x="30.0" y="325.0" width="348.0" height="163.0" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.2" />
+<rect x="30.0" y="325.0" width="348.0" height="26.0" rx="8" fill="#334155" stroke="none" stroke-width="1" />
+<rect x="30.0" y="341.0" width="348.0" height="10.0" rx="0" fill="#334155" stroke="none" stroke-width="1" />
+<text x="40.0" y="343.0" font-size="12" fill="#fff" text-anchor="start" font-weight="bold" >Entrepôts et plateformes analytiques</text>
+<rect x="42.0" y="363" width="8" height="8" transform="rotate(45 46.0 367)" fill="#111"/>
+<text x="58.0" y="371.0" font-size="11" fill="#1a1a1a" text-anchor="start" font-weight="bold" >Snowflake</text>
+<text x="368.0" y="371.0" font-size="9.5" fill="#555" text-anchor="end" >(28)  Multi-cloud</text>
+<rect x="42.0" y="380" width="8" height="8" transform="rotate(45 46.0 384)" fill="#111"/>
+<text x="58.0" y="388.0" font-size="11" fill="#1a1a1a" text-anchor="start" font-weight="bold" >Databricks</text>
+<text x="368.0" y="388.0" font-size="9.5" fill="#555" text-anchor="end" >(26)  Multi-cloud</text>
+<polygon points="41.0,406.0 46.0,396.0 51.0,406.0" fill="#7048E8" stroke="none" stroke-width="1"/>
+<text x="58.0" y="405.0" font-size="11" fill="#1a1a1a" text-anchor="start" font-weight="bold" >BigQuery</text>
+<text x="368.0" y="405.0" font-size="9.5" fill="#555" text-anchor="end" >(20)  GCP</text>
+<polygon points="41.0,423.0 46.0,413.0 51.0,423.0" fill="#7048E8" stroke="none" stroke-width="1"/>
+<text x="58.0" y="422.0" font-size="11" fill="#1a1a1a" text-anchor="start" font-weight="bold" >Redshift</text>
+<text x="368.0" y="422.0" font-size="9.5" fill="#555" text-anchor="end" >(19)  AWS</text>
+<polygon points="41.0,440.0 46.0,430.0 51.0,440.0" fill="#7048E8" stroke="none" stroke-width="1"/>
+<text x="58.0" y="439.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Microsoft Fabric / Synapse</text>
+<text x="368.0" y="439.0" font-size="9.5" fill="#555" text-anchor="end" >(5)  Azure</text>
+<circle cx="46.0" cy="452.0" r="4.5" fill="#fff" stroke="#111" stroke-width="1.4"/>
+<text x="58.0" y="456.0" font-size="11" fill="#1a1a1a" text-anchor="start" >ClickHouse</text>
+<text x="368.0" y="456.0" font-size="9.5" fill="#555" text-anchor="end" >Tous</text>
+<rect x="42.0" y="465" width="8" height="8" transform="rotate(45 46.0 469)" fill="#111"/>
+<text x="58.0" y="473.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Teradata</text>
+<text x="368.0" y="473.0" font-size="9.5" fill="#555" text-anchor="end" >On-premise / multi</text>
+<rect x="394.0" y="359.0" width="348.0" height="180.0" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.2" />
+<rect x="394.0" y="359.0" width="348.0" height="26.0" rx="8" fill="#334155" stroke="none" stroke-width="1" />
+<rect x="394.0" y="375.0" width="348.0" height="10.0" rx="0" fill="#334155" stroke="none" stroke-width="1" />
+<text x="404.0" y="377.0" font-size="12" fill="#fff" text-anchor="start" font-weight="bold" >Moteurs de traitement</text>
+<circle cx="410.0" cy="401.0" r="4.5" fill="#fff" stroke="#111" stroke-width="1.4"/>
+<text x="422.0" y="405.0" font-size="11" fill="#1a1a1a" text-anchor="start" font-weight="bold" >Apache Spark</text>
+<text x="732.0" y="405.0" font-size="9.5" fill="#555" text-anchor="end" >(23)  Tous</text>
+<circle cx="410.0" cy="418.0" r="4.5" fill="#fff" stroke="#111" stroke-width="1.4"/>
+<text x="422.0" y="422.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Apache Flink</text>
+<text x="732.0" y="422.0" font-size="9.5" fill="#555" text-anchor="end" >(4)  Tous</text>
+<circle cx="410.0" cy="435.0" r="4.5" fill="#fff" stroke="#111" stroke-width="1.4"/>
+<text x="422.0" y="439.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Apache Beam / Dataflow</text>
+<text x="732.0" y="439.0" font-size="9.5" fill="#555" text-anchor="end" >(5)  Tous / GCP</text>
+<circle cx="410.0" cy="452.0" r="4.5" fill="#fff" stroke="#111" stroke-width="1.4"/>
+<text x="422.0" y="456.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Trino / Presto</text>
+<text x="732.0" y="456.0" font-size="9.5" fill="#555" text-anchor="end" >Tous</text>
+<circle cx="410.0" cy="469.0" r="4.5" fill="#fff" stroke="#111" stroke-width="1.4"/>
+<text x="422.0" y="473.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Hive</text>
+<text x="732.0" y="473.0" font-size="9.5" fill="#555" text-anchor="end" >(6)  Hadoop</text>
+<circle cx="410.0" cy="486.0" r="4.5" fill="#fff" stroke="#111" stroke-width="1.4"/>
+<text x="422.0" y="490.0" font-size="11" fill="#1a1a1a" text-anchor="start" >pandas</text>
+<text x="732.0" y="490.0" font-size="9.5" fill="#555" text-anchor="end" >Python</text>
+<polygon points="405.0,508.0 410.0,498.0 415.0,508.0" fill="#7048E8" stroke="none" stroke-width="1"/>
+<text x="422.0" y="507.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Amazon EMR</text>
+<text x="732.0" y="507.0" font-size="9.5" fill="#555" text-anchor="end" >(6)  AWS</text>
+<polygon points="405.0,525.0 410.0,515.0 415.0,525.0" fill="#7048E8" stroke="none" stroke-width="1"/>
+<text x="422.0" y="524.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Dataproc</text>
+<text x="732.0" y="524.0" font-size="9.5" fill="#555" text-anchor="end" >GCP</text>
+<rect x="1122.0" y="393.0" width="348.0" height="146.0" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.2" />
+<rect x="1122.0" y="393.0" width="348.0" height="26.0" rx="8" fill="#334155" stroke="none" stroke-width="1" />
+<rect x="1122.0" y="409.0" width="348.0" height="10.0" rx="0" fill="#334155" stroke="none" stroke-width="1" />
+<text x="1132.0" y="411.0" font-size="12" fill="#fff" text-anchor="start" font-weight="bold" >Streaming</text>
+<circle cx="1138.0" cy="435.0" r="4.5" fill="#fff" stroke="#111" stroke-width="1.4"/>
+<text x="1150.0" y="439.0" font-size="11" fill="#1a1a1a" text-anchor="start" font-weight="bold" >Apache Kafka</text>
+<text x="1460.0" y="439.0" font-size="9.5" fill="#555" text-anchor="end" >(24)  Tous</text>
+<polygon points="1133.0,457.0 1138.0,447.0 1143.0,457.0" fill="#7048E8" stroke="none" stroke-width="1"/>
+<text x="1150.0" y="456.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Amazon Kinesis</text>
+<text x="1460.0" y="456.0" font-size="9.5" fill="#555" text-anchor="end" >(9)  AWS</text>
+<polygon points="1133.0,474.0 1138.0,464.0 1143.0,474.0" fill="#7048E8" stroke="none" stroke-width="1"/>
+<text x="1150.0" y="473.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Google Pub/Sub</text>
+<text x="1460.0" y="473.0" font-size="9.5" fill="#555" text-anchor="end" >(5)  GCP</text>
+<polygon points="1133.0,491.0 1138.0,481.0 1143.0,491.0" fill="#7048E8" stroke="none" stroke-width="1"/>
+<text x="1150.0" y="490.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Azure Event Hubs</text>
+<text x="1460.0" y="490.0" font-size="9.5" fill="#555" text-anchor="end" >Azure</text>
+<circle cx="1138.0" cy="503.0" r="4.5" fill="#fff" stroke="#111" stroke-width="1.4"/>
+<text x="1150.0" y="507.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Apache Pulsar</text>
+<text x="1460.0" y="507.0" font-size="9.5" fill="#555" text-anchor="end" >Tous</text>
+<circle cx="1138.0" cy="520.0" r="4.5" fill="#fff" stroke="#111" stroke-width="1.4"/>
+<text x="1150.0" y="524.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Apache Pinot</text>
+<text x="1460.0" y="524.0" font-size="9.5" fill="#555" text-anchor="end" >Tous</text>
+<rect x="758.0" y="427.0" width="348.0" height="163.0" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.2" />
+<rect x="758.0" y="427.0" width="348.0" height="26.0" rx="8" fill="#334155" stroke="none" stroke-width="1" />
+<rect x="758.0" y="443.0" width="348.0" height="10.0" rx="0" fill="#334155" stroke="none" stroke-width="1" />
+<text x="768.0" y="445.0" font-size="12" fill="#fff" text-anchor="start" font-weight="bold" >Orchestration</text>
+<circle cx="774.0" cy="469.0" r="4.5" fill="#fff" stroke="#111" stroke-width="1.4"/>
+<text x="786.0" y="473.0" font-size="11" fill="#1a1a1a" text-anchor="start" font-weight="bold" >Apache Airflow</text>
+<text x="1096.0" y="473.0" font-size="9.5" fill="#555" text-anchor="end" >(32)  Tous</text>
+<circle cx="774.0" cy="486.0" r="4.5" fill="#fff" stroke="#111" stroke-width="1.4"/>
+<text x="786.0" y="490.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Dagster</text>
+<text x="1096.0" y="490.0" font-size="9.5" fill="#555" text-anchor="end" >(8)  Tous</text>
+<circle cx="774.0" cy="503.0" r="4.5" fill="#fff" stroke="#111" stroke-width="1.4"/>
+<text x="786.0" y="507.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Prefect</text>
+<text x="1096.0" y="507.0" font-size="9.5" fill="#555" text-anchor="end" >(6)  Tous</text>
+<polygon points="769.0,525.0 774.0,515.0 779.0,525.0" fill="#7048E8" stroke="none" stroke-width="1"/>
+<text x="786.0" y="524.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Cloud Composer</text>
+<text x="1096.0" y="524.0" font-size="9.5" fill="#555" text-anchor="end" >GCP</text>
+<polygon points="769.0,542.0 774.0,532.0 779.0,542.0" fill="#7048E8" stroke="none" stroke-width="1"/>
+<text x="786.0" y="541.0" font-size="11" fill="#1a1a1a" text-anchor="start" >AWS Step Functions</text>
+<text x="1096.0" y="541.0" font-size="9.5" fill="#555" text-anchor="end" >AWS</text>
+<circle cx="774.0" cy="554.0" r="4.5" fill="#fff" stroke="#111" stroke-width="1.4"/>
+<text x="786.0" y="558.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Oozie</text>
+<text x="1096.0" y="558.0" font-size="9.5" fill="#555" text-anchor="end" >(3)  Hadoop</text>
+<rect x="770.0" y="567" width="8" height="8" transform="rotate(45 774.0 571)" fill="#111"/>
+<text x="786.0" y="575.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Control-M</text>
+<text x="1096.0" y="575.0" font-size="9.5" fill="#555" text-anchor="end" >Multi</text>
+<rect x="30.0" y="504.0" width="348.0" height="95.0" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.2" />
+<rect x="30.0" y="504.0" width="348.0" height="26.0" rx="8" fill="#334155" stroke="none" stroke-width="1" />
+<rect x="30.0" y="520.0" width="348.0" height="10.0" rx="0" fill="#334155" stroke="none" stroke-width="1" />
+<text x="40.0" y="522.0" font-size="12" fill="#fff" text-anchor="start" font-weight="bold" >Transformation</text>
+<circle cx="46.0" cy="546.0" r="4.5" fill="#fff" stroke="#111" stroke-width="1.4"/>
+<text x="58.0" y="550.0" font-size="11" fill="#1a1a1a" text-anchor="start" font-weight="bold" >dbt</text>
+<text x="368.0" y="550.0" font-size="9.5" fill="#555" text-anchor="end" >(19)  Tous</text>
+<polygon points="41.0,568.0 46.0,558.0 51.0,568.0" fill="#7048E8" stroke="none" stroke-width="1"/>
+<text x="58.0" y="567.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Dataform</text>
+<text x="368.0" y="567.0" font-size="9.5" fill="#555" text-anchor="end" >GCP</text>
+<circle cx="46.0" cy="580.0" r="4.5" fill="#fff" stroke="#111" stroke-width="1.4"/>
+<text x="58.0" y="584.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Spark SQL</text>
+<text x="368.0" y="584.0" font-size="9.5" fill="#555" text-anchor="end" >Tous</text>
+<rect x="394.0" y="555.0" width="348.0" height="112.0" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.2" />
+<rect x="394.0" y="555.0" width="348.0" height="26.0" rx="8" fill="#334155" stroke="none" stroke-width="1" />
+<rect x="394.0" y="571.0" width="348.0" height="10.0" rx="0" fill="#334155" stroke="none" stroke-width="1" />
+<text x="404.0" y="573.0" font-size="12" fill="#fff" text-anchor="start" font-weight="bold" >Qualité des données</text>
+<circle cx="410.0" cy="597.0" r="4.5" fill="#fff" stroke="#111" stroke-width="1.4"/>
+<text x="422.0" y="601.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Great Expectations</text>
+<text x="732.0" y="601.0" font-size="9.5" fill="#555" text-anchor="end" >(5)  Tous</text>
+<circle cx="410.0" cy="614.0" r="4.5" fill="#fff" stroke="#111" stroke-width="1.4"/>
+<text x="422.0" y="618.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Soda</text>
+<text x="732.0" y="618.0" font-size="9.5" fill="#555" text-anchor="end" >Tous</text>
+<circle cx="410.0" cy="631.0" r="4.5" fill="#fff" stroke="#111" stroke-width="1.4"/>
+<text x="422.0" y="635.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Tests dbt</text>
+<text x="732.0" y="635.0" font-size="9.5" fill="#555" text-anchor="end" >Tous</text>
+<rect x="406.0" y="644" width="8" height="8" transform="rotate(45 410.0 648)" fill="#111"/>
+<text x="422.0" y="652.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Monte Carlo</text>
+<text x="732.0" y="652.0" font-size="9.5" fill="#555" text-anchor="end" >Multi</text>
+<rect x="1122.0" y="555.0" width="348.0" height="146.0" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.2" />
+<rect x="1122.0" y="555.0" width="348.0" height="26.0" rx="8" fill="#334155" stroke="none" stroke-width="1" />
+<rect x="1122.0" y="571.0" width="348.0" height="10.0" rx="0" fill="#334155" stroke="none" stroke-width="1" />
+<text x="1132.0" y="573.0" font-size="12" fill="#fff" text-anchor="start" font-weight="bold" >Gouvernance et catalogue</text>
+<rect x="1134.0" y="593" width="8" height="8" transform="rotate(45 1138.0 597)" fill="#111"/>
+<text x="1150.0" y="601.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Unity Catalog</text>
+<text x="1460.0" y="601.0" font-size="9.5" fill="#555" text-anchor="end" >(4)  Databricks</text>
+<polygon points="1133.0,619.0 1138.0,609.0 1143.0,619.0" fill="#7048E8" stroke="none" stroke-width="1"/>
+<text x="1150.0" y="618.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Microsoft Purview</text>
+<text x="1460.0" y="618.0" font-size="9.5" fill="#555" text-anchor="end" >Azure</text>
+<rect x="1134.0" y="627" width="8" height="8" transform="rotate(45 1138.0 631)" fill="#111"/>
+<text x="1150.0" y="635.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Collibra</text>
+<text x="1460.0" y="635.0" font-size="9.5" fill="#555" text-anchor="end" >Multi</text>
+<rect x="1134.0" y="644" width="8" height="8" transform="rotate(45 1138.0 648)" fill="#111"/>
+<text x="1150.0" y="652.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Atlan</text>
+<text x="1460.0" y="652.0" font-size="9.5" fill="#555" text-anchor="end" >Multi</text>
+<rect x="1134.0" y="661" width="8" height="8" transform="rotate(45 1138.0 665)" fill="#111"/>
+<text x="1150.0" y="669.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Alation</text>
+<text x="1460.0" y="669.0" font-size="9.5" fill="#555" text-anchor="end" >Multi</text>
+<polygon points="1133.0,687.0 1138.0,677.0 1143.0,687.0" fill="#7048E8" stroke="none" stroke-width="1"/>
+<text x="1150.0" y="686.0" font-size="11" fill="#1a1a1a" text-anchor="start" >AWS Lake Formation</text>
+<text x="1460.0" y="686.0" font-size="9.5" fill="#555" text-anchor="end" >AWS</text>
+<rect x="758.0" y="606.0" width="348.0" height="129.0" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.2" />
+<rect x="758.0" y="606.0" width="348.0" height="26.0" rx="8" fill="#334155" stroke="none" stroke-width="1" />
+<rect x="758.0" y="622.0" width="348.0" height="10.0" rx="0" fill="#334155" stroke="none" stroke-width="1" />
+<text x="768.0" y="624.0" font-size="12" fill="#fff" text-anchor="start" font-weight="bold" >DevOps et CI/CD</text>
+<circle cx="774.0" cy="648.0" r="4.5" fill="#fff" stroke="#111" stroke-width="1.4"/>
+<text x="786.0" y="652.0" font-size="11" fill="#1a1a1a" text-anchor="start" font-weight="bold" >Git</text>
+<text x="1096.0" y="652.0" font-size="9.5" fill="#555" text-anchor="end" >(12)  Tous</text>
+<rect x="770.0" y="661" width="8" height="8" transform="rotate(45 774.0 665)" fill="#111"/>
+<text x="786.0" y="669.0" font-size="11" fill="#1a1a1a" text-anchor="start" >GitHub Actions</text>
+<text x="1096.0" y="669.0" font-size="9.5" fill="#555" text-anchor="end" >(5)  GitHub</text>
+<circle cx="774.0" cy="682.0" r="4.5" fill="#fff" stroke="#111" stroke-width="1.4"/>
+<text x="786.0" y="686.0" font-size="11" fill="#1a1a1a" text-anchor="start" >GitLab CI</text>
+<text x="1096.0" y="686.0" font-size="9.5" fill="#555" text-anchor="end" >(3)  GitLab</text>
+<circle cx="774.0" cy="699.0" r="4.5" fill="#fff" stroke="#111" stroke-width="1.4"/>
+<text x="786.0" y="703.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Jenkins</text>
+<text x="1096.0" y="703.0" font-size="9.5" fill="#555" text-anchor="end" >(3)  Tous</text>
+<polygon points="769.0,721.0 774.0,711.0 779.0,721.0" fill="#7048E8" stroke="none" stroke-width="1"/>
+<text x="786.0" y="720.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Azure DevOps</text>
+<text x="1096.0" y="720.0" font-size="9.5" fill="#555" text-anchor="end" >(3)  Azure</text>
+<rect x="30.0" y="615.0" width="348.0" height="112.0" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.2" />
+<rect x="30.0" y="615.0" width="348.0" height="26.0" rx="8" fill="#334155" stroke="none" stroke-width="1" />
+<rect x="30.0" y="631.0" width="348.0" height="10.0" rx="0" fill="#334155" stroke="none" stroke-width="1" />
+<text x="40.0" y="633.0" font-size="12" fill="#fff" text-anchor="start" font-weight="bold" >Infrastructure as Code</text>
+<circle cx="46.0" cy="657.0" r="4.5" fill="#fff" stroke="#111" stroke-width="1.4"/>
+<text x="58.0" y="661.0" font-size="11" fill="#1a1a1a" text-anchor="start" font-weight="bold" >Terraform</text>
+<text x="368.0" y="661.0" font-size="9.5" fill="#555" text-anchor="end" >(16)  Tous</text>
+<circle cx="46.0" cy="674.0" r="4.5" fill="#fff" stroke="#111" stroke-width="1.4"/>
+<text x="58.0" y="678.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Pulumi</text>
+<text x="368.0" y="678.0" font-size="9.5" fill="#555" text-anchor="end" >Tous</text>
+<polygon points="41.0,696.0 46.0,686.0 51.0,696.0" fill="#7048E8" stroke="none" stroke-width="1"/>
+<text x="58.0" y="695.0" font-size="11" fill="#1a1a1a" text-anchor="start" >CloudFormation</text>
+<text x="368.0" y="695.0" font-size="9.5" fill="#555" text-anchor="end" >(3)  AWS</text>
+<circle cx="46.0" cy="708.0" r="4.5" fill="#fff" stroke="#111" stroke-width="1.4"/>
+<text x="58.0" y="712.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Ansible</text>
+<text x="368.0" y="712.0" font-size="9.5" fill="#555" text-anchor="end" >(3)  Tous</text>
+<rect x="394.0" y="683.0" width="348.0" height="112.0" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.2" />
+<rect x="394.0" y="683.0" width="348.0" height="26.0" rx="8" fill="#334155" stroke="none" stroke-width="1" />
+<rect x="394.0" y="699.0" width="348.0" height="10.0" rx="0" fill="#334155" stroke="none" stroke-width="1" />
+<text x="404.0" y="701.0" font-size="12" fill="#fff" text-anchor="start" font-weight="bold" >Conteneurs</text>
+<circle cx="410.0" cy="725.0" r="4.5" fill="#fff" stroke="#111" stroke-width="1.4"/>
+<text x="422.0" y="729.0" font-size="11" fill="#1a1a1a" text-anchor="start" font-weight="bold" >Docker</text>
+<text x="732.0" y="729.0" font-size="9.5" fill="#555" text-anchor="end" >(12)  Tous</text>
+<circle cx="410.0" cy="742.0" r="4.5" fill="#fff" stroke="#111" stroke-width="1.4"/>
+<text x="422.0" y="746.0" font-size="11" fill="#1a1a1a" text-anchor="start" font-weight="bold" >Kubernetes</text>
+<text x="732.0" y="746.0" font-size="9.5" fill="#555" text-anchor="end" >(15)  Tous</text>
+<circle cx="410.0" cy="759.0" r="4.5" fill="#fff" stroke="#111" stroke-width="1.4"/>
+<text x="422.0" y="763.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Helm</text>
+<text x="732.0" y="763.0" font-size="9.5" fill="#555" text-anchor="end" >Kubernetes</text>
+<rect x="406.0" y="772" width="8" height="8" transform="rotate(45 410.0 776)" fill="#111"/>
+<text x="422.0" y="780.0" font-size="11" fill="#1a1a1a" text-anchor="start" >OpenShift</text>
+<text x="732.0" y="780.0" font-size="9.5" fill="#555" text-anchor="end" >Red Hat</text>
+<rect x="1122.0" y="717.0" width="348.0" height="95.0" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.2" />
+<rect x="1122.0" y="717.0" width="348.0" height="26.0" rx="8" fill="#334155" stroke="none" stroke-width="1" />
+<rect x="1122.0" y="733.0" width="348.0" height="10.0" rx="0" fill="#334155" stroke="none" stroke-width="1" />
+<text x="1132.0" y="735.0" font-size="12" fill="#fff" text-anchor="start" font-weight="bold" >Observabilité</text>
+<rect x="1134.0" y="755" width="8" height="8" transform="rotate(45 1138.0 759)" fill="#111"/>
+<text x="1150.0" y="763.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Datadog</text>
+<text x="1460.0" y="763.0" font-size="9.5" fill="#555" text-anchor="end" >Multi</text>
+<circle cx="1138.0" cy="776.0" r="4.5" fill="#fff" stroke="#111" stroke-width="1.4"/>
+<text x="1150.0" y="780.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Grafana</text>
+<text x="1460.0" y="780.0" font-size="9.5" fill="#555" text-anchor="end" >Tous</text>
+<circle cx="1138.0" cy="793.0" r="4.5" fill="#fff" stroke="#111" stroke-width="1.4"/>
+<text x="1150.0" y="797.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Prometheus</text>
+<text x="1460.0" y="797.0" font-size="9.5" fill="#555" text-anchor="end" >Tous</text>
+<rect x="30.0" y="743.0" width="348.0" height="129.0" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.2" />
+<rect x="30.0" y="743.0" width="348.0" height="26.0" rx="8" fill="#334155" stroke="none" stroke-width="1" />
+<rect x="30.0" y="759.0" width="348.0" height="10.0" rx="0" fill="#334155" stroke="none" stroke-width="1" />
+<text x="40.0" y="761.0" font-size="12" fill="#fff" text-anchor="start" font-weight="bold" >BI et visualisation</text>
+<rect x="42.0" y="781" width="8" height="8" transform="rotate(45 46.0 785)" fill="#111"/>
+<text x="58.0" y="789.0" font-size="11" fill="#1a1a1a" text-anchor="start" font-weight="bold" >Power BI</text>
+<text x="368.0" y="789.0" font-size="9.5" fill="#555" text-anchor="end" >(15)  Microsoft</text>
+<rect x="42.0" y="798" width="8" height="8" transform="rotate(45 46.0 802)" fill="#111"/>
+<text x="58.0" y="806.0" font-size="11" fill="#1a1a1a" text-anchor="start" font-weight="bold" >Tableau</text>
+<text x="368.0" y="806.0" font-size="9.5" fill="#555" text-anchor="end" >(10)  Multi</text>
+<polygon points="41.0,824.0 46.0,814.0 51.0,824.0" fill="#7048E8" stroke="none" stroke-width="1"/>
+<text x="58.0" y="823.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Looker</text>
+<text x="368.0" y="823.0" font-size="9.5" fill="#555" text-anchor="end" >(4)  GCP</text>
+<rect x="42.0" y="832" width="8" height="8" transform="rotate(45 46.0 836)" fill="#111"/>
+<text x="58.0" y="840.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Qlik</text>
+<text x="368.0" y="840.0" font-size="9.5" fill="#555" text-anchor="end" >Multi</text>
+<circle cx="46.0" cy="853.0" r="4.5" fill="#fff" stroke="#111" stroke-width="1.4"/>
+<text x="58.0" y="857.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Apache Superset</text>
+<text x="368.0" y="857.0" font-size="9.5" fill="#555" text-anchor="end" >Tous</text>
+<rect x="758.0" y="751.0" width="348.0" height="95.0" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.2" />
+<rect x="758.0" y="751.0" width="348.0" height="26.0" rx="8" fill="#334155" stroke="none" stroke-width="1" />
+<rect x="758.0" y="767.0" width="348.0" height="10.0" rx="0" fill="#334155" stroke="none" stroke-width="1" />
+<text x="768.0" y="769.0" font-size="12" fill="#fff" text-anchor="start" font-weight="bold" >ML et IA (interfaces)</text>
+<circle cx="774.0" cy="793.0" r="4.5" fill="#fff" stroke="#111" stroke-width="1.4"/>
+<text x="786.0" y="797.0" font-size="11" fill="#1a1a1a" text-anchor="start" >MLflow</text>
+<text x="1096.0" y="797.0" font-size="9.5" fill="#555" text-anchor="end" >(3)  Tous</text>
+<polygon points="769.0,815.0 774.0,805.0 779.0,815.0" fill="#7048E8" stroke="none" stroke-width="1"/>
+<text x="786.0" y="814.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Vertex AI</text>
+<text x="1096.0" y="814.0" font-size="9.5" fill="#555" text-anchor="end" >GCP</text>
+<polygon points="769.0,832.0 774.0,822.0 779.0,832.0" fill="#7048E8" stroke="none" stroke-width="1"/>
+<text x="786.0" y="831.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Amazon SageMaker</text>
+<text x="1096.0" y="831.0" font-size="9.5" fill="#555" text-anchor="end" >AWS</text>
+<text x="30.0" y="968.0" font-size="11" fill="#333" text-anchor="start" >Gras = outil cité dans au moins 10 offres. Un outil non compté peut apparaître dans le texte des offres sans figurer dans leur liste d&#x27;outils, ou provenir des guides de certification.</text>
+<text x="30.0" y="1010.0" font-size="10.5" fill="#555" text-anchor="start" >Source : Referentiel_Roadmap.json v1.0.0 (2026-12-13) — corpus de 65 offres et 18 sources de référence.</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTphNjA2Zjg4NS03OGI3LTRkNjItYTMwYS1kOGJhYmY4ZjAxYWIAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaA1DCzYuvrHdolOIuosEjksAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo4ZmJlYTJiMS1jOTgzLTQ1MDctYTY1NC00OWY5ZmZiYTAxYjBscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNonkJC3aDlWCiVwrSTD29YjgAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgghwzlj9rv1n7OpyBJGAFIbJrQCQqsuAY82cvnZxEK67+kZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaEoH5YrQtFBSROB/Tv3lZwYAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIMpsI+ubY+KwEWujdgWewJoCxEKl9lWjZClq0r2QHeiqZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GZUVZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmE2MDZmODg1LTc4YjctNGQ2Mi1hMzBhLWQ4YmFiZjhmMDFhYi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmE3NGFjNjM4LWM2YzctNDY4Yi05Y2M2LWM0NTUzMjNjNDJhNHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCHDOWP2u/Wfs6nIEkYAUhsmtAJCqy4BjzZy+dnEQrrv6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggp6dkKDhIiB/zVBccCc1OgYK36L8DYjZrr/Z13WwFH7iiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggLwJDo8wX7Ec5lKd8IUOVSQsbb0TAubm2bSunysyYDXp0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQLLxUhX28McET3yr8GVCPWueZugOrNzWePQdrwE/ESk7UviG2RS4I8qZQB3x6tdKwBjx0zUuFvGP81yt97vNG3w=</c2pa:manifest></metadata></svg>

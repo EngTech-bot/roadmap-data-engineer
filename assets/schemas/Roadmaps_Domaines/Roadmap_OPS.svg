@@ -1,0 +1,232 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1223" width="1500" height="1223" font-family="'DejaVu Sans', Verdana, 'Segoe UI', Arial, sans-serif" role="img" aria-labelledby="t d" xmlns:c2pa="http://c2pa.org/manifest">
+<title id="t">Roadmap du domaine OPS — Industrialisation et exploitation (DataOps)</title>
+<desc id="d">Sous-domaines, compétences, notions et sous-notions du domaine Industrialisation et exploitation (DataOps).</desc>
+<defs>
+<marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker>
+<marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10" fill="none" stroke="#777" stroke-width="1.6"/></marker>
+<marker id="arrb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f3a93"/></marker>
+</defs>
+<rect x="0" y="0" width="1500" height="1223" fill="#ffffff"/>
+<text x="30.0" y="42.0" font-size="26" fill="#111" text-anchor="start" font-weight="bold" >Roadmap détaillée — OPS Industrialisation et exploitation (DataOps)</text>
+<text x="30.0" y="66.0" font-size="13" fill="#444" text-anchor="start" >CI/CD, conteneurs, infrastructure as code, monitoring, incidents, niveaux de service et coûts.</text>
+<line x1="30.0" y1="78.0" x2="1470.0" y2="78.0" stroke="#ccc" stroke-width="1"/>
+<rect x="30.0" y="88.0" width="1440.0" height="0.0" rx="6" fill="none" stroke="none" stroke-width="1" />
+<text x="30.0" y="102.0" font-size="13" fill="#1a1a1a" text-anchor="start" font-weight="bold" >Légende</text>
+<rect x="30.0" y="114.0" width="34.0" height="18.0" rx="4" fill="#f4f4f4" stroke="#333" stroke-width="1.6" stroke-dasharray="2,3" />
+<text x="47.0" y="127.0" font-size="8.5" fill="#1a1a1a" text-anchor="middle" font-weight="bold" >PRÉ</text>
+<text x="70.0" y="127.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Prérequis</text>
+<rect x="147.3" y="114.0" width="34.0" height="18.0" rx="4" fill="#f4f4f4" stroke="#333" stroke-width="3.0" />
+<text x="164.3" y="127.0" font-size="8.5" fill="#1a1a1a" text-anchor="middle" font-weight="bold" >SOC</text>
+<text x="187.3" y="127.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Socle indispensable</text>
+<rect x="322.2" y="114.0" width="34.0" height="18.0" rx="4" fill="#f4f4f4" stroke="#333" stroke-width="1.3" />
+<text x="339.2" y="127.0" font-size="8.5" fill="#1a1a1a" text-anchor="middle" font-weight="bold" >REC</text>
+<text x="362.2" y="127.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Recommandée</text>
+<rect x="470.5" y="114.0" width="34.0" height="18.0" rx="4" fill="#f4f4f4" stroke="#333" stroke-width="1.6" stroke-dasharray="7,4" />
+<text x="487.5" y="127.0" font-size="8.5" fill="#1a1a1a" text-anchor="middle" font-weight="bold" >SPÉ</text>
+<text x="510.5" y="127.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Spécialisée</text>
+<rect x="598.5" y="114.0" width="34.0" height="18.0" rx="4" fill="#f4f4f4" stroke="#333" stroke-width="1.3" />
+<rect x="601.5" y="117.0" width="28.0" height="12.0" rx="3" fill="none" stroke="#333" stroke-width="0.8" />
+<text x="615.5" y="127.0" font-size="8.5" fill="#1a1a1a" text-anchor="middle" font-weight="bold" >AVA</text>
+<text x="638.5" y="127.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Avancée</text>
+<circle cx="721.2" cy="123.0" r="2.8" fill="#222" stroke="#222" stroke-width="0.8"/>
+<circle cx="729.2" cy="123.0" r="2.8" fill="#222" stroke="#222" stroke-width="0.8"/>
+<circle cx="737.2" cy="123.0" r="2.8" fill="#222" stroke="#222" stroke-width="0.8"/>
+<text x="747.2" y="127.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Preuve forte</text>
+<circle cx="836.7" cy="123.0" r="2.8" fill="#222" stroke="#222" stroke-width="0.8"/>
+<circle cx="844.7" cy="123.0" r="2.8" fill="#222" stroke="#222" stroke-width="0.8"/>
+<circle cx="852.7" cy="123.0" r="2.8" fill="#fff" stroke="#222" stroke-width="0.8"/>
+<text x="862.7" y="127.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Preuve modérée</text>
+<circle cx="974.9" cy="123.0" r="2.8" fill="#222" stroke="#222" stroke-width="0.8"/>
+<circle cx="982.9" cy="123.0" r="2.8" fill="#fff" stroke="#222" stroke-width="0.8"/>
+<circle cx="990.9" cy="123.0" r="2.8" fill="#fff" stroke="#222" stroke-width="0.8"/>
+<text x="1000.9" y="127.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Preuve limitée</text>
+<text x="1107.9" y="128.0" font-size="13" fill="#b8860b" text-anchor="middle" >★</text>
+<text x="1117.9" y="127.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Émergent</text>
+<rect x="30.0" y="160.0" width="230.0" height="50.0" rx="10" fill="#C2255C" stroke="#871940" stroke-width="2" />
+<text x="145.0" y="181.5" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold" >Industrialisation et</text>
+<text x="145.0" y="196.5" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold" >exploitation (DataOps)</text>
+<text x="720.0" y="235.0" font-size="13" fill="#1a1a1a" text-anchor="start" font-weight="bold" >Notions et sous-notions</text>
+<text x="300.0" y="235.0" font-size="13" fill="#1a1a1a" text-anchor="start" font-weight="bold" >Compétences (ordre de progression conseillé)</text>
+<line x1="145.0" y1="210.0" x2="145.0" y2="1023.2" stroke="#C2255C" stroke-width="4"/>
+<rect x="60.0" y="252.0" width="170.0" height="24.0" rx="12" fill="#fff" stroke="#C2255C" stroke-width="1.6" />
+<text x="145.0" y="268.0" font-size="10.5" fill="#741637" text-anchor="middle" font-weight="bold" >DataOps</text>
+<line x1="230.0" y1="264.0" x2="300.0" y2="282.8" stroke="#94a3b8" stroke-width="1.3"/>
+<g class="comp" data-id="OPS-01">
+<rect x="300.0" y="250.0" width="380.0" height="65.6" rx="6" fill="#f7e4eb" stroke="#871940" stroke-width="1.3" />
+<rect x="300.0" y="250.0" width="6.0" height="65.6" rx="2" fill="#C2255C" stroke="none" stroke-width="0" />
+<text x="312.0" y="266.0" font-size="10.5" fill="#6a1432" text-anchor="start" font-weight="bold" >OPS-01</text>
+<rect x="646.3" y="255.0" width="27.7" height="14.0" rx="3" fill="#ffffff" stroke="#333" stroke-width="0.8" />
+<text x="660.2" y="265.5" font-size="9" fill="#222" text-anchor="middle" font-weight="bold" >REC</text>
+<circle cx="638.3" cy="262.0" r="2.8" fill="#222" stroke="#222" stroke-width="0.8"/>
+<circle cx="630.3" cy="262.0" r="2.8" fill="#222" stroke="#222" stroke-width="0.8"/>
+<circle cx="622.3" cy="262.0" r="2.8" fill="#222" stroke="#222" stroke-width="0.8"/>
+<text x="312.0" y="282.0" font-size="12" fill="#111" text-anchor="start" >Automatiser tests et déploiements (CI/CD pour la donnée)</text>
+<text x="312.0" y="308.6" font-size="9.5" fill="#333" text-anchor="start" >Niveaux J/C/S/L : J1  C2  S3  L4</text>
+</g>
+<text x="300.0" y="328.6" font-size="10" fill="#444" text-anchor="start" font-style="italic" >↳ requiert aussi : FND-05, FND-06</text>
+<line x1="680.0" y1="266.0" x2="710.0" y2="266.0" stroke="#cbd5e1" stroke-width="1"/>
+<circle cx="723.0" cy="260.0" r="2.5" fill="#C2255C" stroke="none" stroke-width="1"/>
+<text x="732.0" y="264.0" font-size="10.5" fill="#222" text-anchor="start" >Intégration continue : lint, tests, build à chaque modification</text>
+<circle cx="723.0" cy="278.0" r="2.5" fill="#C2255C" stroke="none" stroke-width="1"/>
+<text x="732.0" y="282.0" font-size="10.5" fill="#222" text-anchor="start" >Déploiement continu : environnements dev/recette/prod, promotion</text>
+<circle cx="723.0" cy="296.0" r="2.5" fill="#C2255C" stroke="none" stroke-width="1"/>
+<text x="732.0" y="300.0" font-size="10.5" fill="#222" text-anchor="start" >Tests de données en CI : jeux réduits, comparaison de résultats</text>
+<circle cx="723.0" cy="314.0" r="2.5" fill="#C2255C" stroke="none" stroke-width="1"/>
+<text x="732.0" y="318.0" font-size="10.5" fill="#222" text-anchor="start" >Stratégies : déploiement progressif, retour arrière</text>
+<line x1="30.0" y1="362.0" x2="1470.0" y2="362.0" stroke="#eef2f7" stroke-width="1"/>
+<rect x="60.0" y="372.0" width="170.0" height="24.0" rx="12" fill="#fff" stroke="#C2255C" stroke-width="1.6" />
+<text x="145.0" y="388.0" font-size="10.5" fill="#741637" text-anchor="middle" font-weight="bold" >Plateforme</text>
+<line x1="230.0" y1="384.0" x2="300.0" y2="410.6" stroke="#94a3b8" stroke-width="1.3"/>
+<g class="comp" data-id="OPS-02">
+<rect x="300.0" y="370.0" width="380.0" height="81.2" rx="6" fill="#f7e4eb" stroke="#871940" stroke-width="1.3" />
+<rect x="300.0" y="370.0" width="6.0" height="81.2" rx="2" fill="#C2255C" stroke="none" stroke-width="0" />
+<text x="312.0" y="386.0" font-size="10.5" fill="#6a1432" text-anchor="start" font-weight="bold" >OPS-02</text>
+<rect x="646.3" y="375.0" width="27.7" height="14.0" rx="3" fill="#ffffff" stroke="#333" stroke-width="0.8" />
+<text x="660.2" y="385.5" font-size="9" fill="#222" text-anchor="middle" font-weight="bold" >REC</text>
+<circle cx="638.3" cy="382.0" r="2.8" fill="#ffffff" stroke="#222" stroke-width="0.8"/>
+<circle cx="630.3" cy="382.0" r="2.8" fill="#222" stroke="#222" stroke-width="0.8"/>
+<circle cx="622.3" cy="382.0" r="2.8" fill="#222" stroke="#222" stroke-width="0.8"/>
+<text x="312.0" y="402.0" font-size="12" fill="#111" text-anchor="start" >Conteneuriser et exécuter des charges data (Docker,</text>
+<text x="312.0" y="417.6" font-size="12" fill="#111" text-anchor="start" >Kubernetes)</text>
+<text x="312.0" y="444.2" font-size="9.5" fill="#333" text-anchor="start" >Niveaux J/C/S/L : J1  C2  S3  L3</text>
+</g>
+<text x="300.0" y="464.2" font-size="10" fill="#444" text-anchor="start" font-style="italic" >↳ requiert aussi : FND-03, FND-04</text>
+<line x1="680.0" y1="386.0" x2="710.0" y2="386.0" stroke="#cbd5e1" stroke-width="1"/>
+<circle cx="723.0" cy="380.0" r="2.5" fill="#C2255C" stroke="none" stroke-width="1"/>
+<text x="732.0" y="384.0" font-size="10.5" fill="#222" text-anchor="start" >Images et conteneurs : Dockerfile, couches, registres</text>
+<circle cx="723.0" cy="398.0" r="2.5" fill="#C2255C" stroke="none" stroke-width="1"/>
+<text x="732.0" y="402.0" font-size="10.5" fill="#222" text-anchor="start" >Composition locale : services multiples</text>
+<circle cx="723.0" cy="416.0" r="2.5" fill="#C2255C" stroke="none" stroke-width="1"/>
+<text x="732.0" y="420.0" font-size="10.5" fill="#222" text-anchor="start" >Kubernetes : pods, déploiements, jobs, ressources</text>
+<circle cx="723.0" cy="434.0" r="2.5" fill="#C2255C" stroke="none" stroke-width="1"/>
+<text x="732.0" y="438.0" font-size="10.5" fill="#222" text-anchor="start" >Configuration : variables, volumes, secrets</text>
+<line x1="30.0" y1="487.2" x2="1470.0" y2="487.2" stroke="#eef2f7" stroke-width="1"/>
+<line x1="145.0" y1="509.2" x2="300.0" y2="528.0" stroke="#94a3b8" stroke-width="1.3"/>
+<g class="comp" data-id="OPS-03">
+<rect x="300.0" y="495.2" width="380.0" height="65.6" rx="6" fill="#f7e4eb" stroke="#871940" stroke-width="1.3" />
+<rect x="300.0" y="495.2" width="6.0" height="65.6" rx="2" fill="#C2255C" stroke="none" stroke-width="0" />
+<text x="312.0" y="511.2" font-size="10.5" fill="#6a1432" text-anchor="start" font-weight="bold" >OPS-03</text>
+<rect x="646.3" y="500.2" width="27.7" height="14.0" rx="3" fill="#ffffff" stroke="#333" stroke-width="0.8" />
+<text x="660.2" y="510.7" font-size="9" fill="#222" text-anchor="middle" font-weight="bold" >REC</text>
+<circle cx="638.3" cy="507.2" r="2.8" fill="#ffffff" stroke="#222" stroke-width="0.8"/>
+<circle cx="630.3" cy="507.2" r="2.8" fill="#222" stroke="#222" stroke-width="0.8"/>
+<circle cx="622.3" cy="507.2" r="2.8" fill="#222" stroke="#222" stroke-width="0.8"/>
+<text x="312.0" y="527.2" font-size="12" fill="#111" text-anchor="start" >Décrire l&#x27;infrastructure par le code (IaC)</text>
+<text x="312.0" y="553.8" font-size="9.5" fill="#333" text-anchor="start" >Niveaux J/C/S/L : J0  C1  S3  L4</text>
+</g>
+<text x="300.0" y="573.8" font-size="10" fill="#444" text-anchor="start" font-style="italic" >↳ requiert aussi : CLD-01, FND-05</text>
+<line x1="680.0" y1="511.2" x2="710.0" y2="511.2" stroke="#cbd5e1" stroke-width="1"/>
+<circle cx="723.0" cy="505.2" r="2.5" fill="#C2255C" stroke="none" stroke-width="1"/>
+<text x="732.0" y="509.2" font-size="10.5" fill="#222" text-anchor="start" >Déclaratif vs impératif</text>
+<circle cx="723.0" cy="523.2" r="2.5" fill="#C2255C" stroke="none" stroke-width="1"/>
+<text x="732.0" y="527.2" font-size="10.5" fill="#222" text-anchor="start" >État, plan, application</text>
+<circle cx="723.0" cy="541.2" r="2.5" fill="#C2255C" stroke="none" stroke-width="1"/>
+<text x="732.0" y="545.2" font-size="10.5" fill="#222" text-anchor="start" >Modules et réutilisation</text>
+<circle cx="723.0" cy="559.2" r="2.5" fill="#C2255C" stroke="none" stroke-width="1"/>
+<text x="732.0" y="563.2" font-size="10.5" fill="#222" text-anchor="start" >Gestion des environnements et des secrets</text>
+<line x1="30.0" y1="607.2" x2="1470.0" y2="607.2" stroke="#eef2f7" stroke-width="1"/>
+<rect x="60.0" y="617.2" width="170.0" height="24.0" rx="12" fill="#fff" stroke="#C2255C" stroke-width="1.6" />
+<text x="145.0" y="633.2" font-size="10.5" fill="#741637" text-anchor="middle" font-weight="bold" >Exploitation</text>
+<line x1="230.0" y1="629.2" x2="300.0" y2="648.0" stroke="#94a3b8" stroke-width="1.3"/>
+<g class="comp" data-id="OPS-04">
+<rect x="300.0" y="615.2" width="380.0" height="65.6" rx="6" fill="#f7e4eb" stroke="#871940" stroke-width="3.0" />
+<rect x="300.0" y="615.2" width="6.0" height="65.6" rx="2" fill="#C2255C" stroke="none" stroke-width="0" />
+<text x="312.0" y="631.2" font-size="10.5" fill="#6a1432" text-anchor="start" font-weight="bold" >OPS-04</text>
+<rect x="645.2" y="620.2" width="28.8" height="14.0" rx="3" fill="#ffffff" stroke="#333" stroke-width="0.8" />
+<text x="659.6" y="630.7" font-size="9" fill="#222" text-anchor="middle" font-weight="bold" >SOC</text>
+<circle cx="637.2" cy="627.2" r="2.8" fill="#222" stroke="#222" stroke-width="0.8"/>
+<circle cx="629.2" cy="627.2" r="2.8" fill="#222" stroke="#222" stroke-width="0.8"/>
+<circle cx="621.2" cy="627.2" r="2.8" fill="#222" stroke="#222" stroke-width="0.8"/>
+<text x="312.0" y="647.2" font-size="12" fill="#111" text-anchor="start" >Surveiller et observer les pipelines en production</text>
+<text x="312.0" y="673.8" font-size="9.5" fill="#333" text-anchor="start" >Niveaux J/C/S/L : J1  C2  S3  L4</text>
+</g>
+<text x="300.0" y="693.8" font-size="10" fill="#444" text-anchor="start" font-style="italic" >↳ requiert aussi : ORC-01, QGS-01</text>
+<line x1="680.0" y1="631.2" x2="710.0" y2="631.2" stroke="#cbd5e1" stroke-width="1"/>
+<circle cx="723.0" cy="625.2" r="2.5" fill="#C2255C" stroke="none" stroke-width="1"/>
+<text x="732.0" y="629.2" font-size="10.5" fill="#222" text-anchor="start" >Signaux : logs, métriques, traces</text>
+<circle cx="723.0" cy="643.2" r="2.5" fill="#C2255C" stroke="none" stroke-width="1"/>
+<text x="732.0" y="647.2" font-size="10.5" fill="#222" text-anchor="start" >Observabilité des données : fraîcheur, volumes, schéma, distribution</text>
+<circle cx="723.0" cy="661.2" r="2.5" fill="#C2255C" stroke="none" stroke-width="1"/>
+<text x="732.0" y="665.2" font-size="10.5" fill="#222" text-anchor="start" >Alertes : seuils, routage, fatigue d&#x27;alerte</text>
+<circle cx="723.0" cy="679.2" r="2.5" fill="#C2255C" stroke="none" stroke-width="1"/>
+<text x="732.0" y="683.2" font-size="10.5" fill="#222" text-anchor="start" >Tableaux de bord opérationnels</text>
+<line x1="30.0" y1="727.2" x2="1470.0" y2="727.2" stroke="#eef2f7" stroke-width="1"/>
+<line x1="145.0" y1="749.2" x2="300.0" y2="768.0" stroke="#94a3b8" stroke-width="1.3"/>
+<g class="comp" data-id="OPS-05">
+<rect x="300.0" y="735.2" width="380.0" height="65.6" rx="6" fill="#f7e4eb" stroke="#871940" stroke-width="1.3" />
+<rect x="300.0" y="735.2" width="6.0" height="65.6" rx="2" fill="#C2255C" stroke="none" stroke-width="0" />
+<text x="312.0" y="751.2" font-size="10.5" fill="#6a1432" text-anchor="start" font-weight="bold" >OPS-05</text>
+<rect x="646.3" y="740.2" width="27.7" height="14.0" rx="3" fill="#ffffff" stroke="#333" stroke-width="0.8" />
+<text x="660.2" y="750.7" font-size="9" fill="#222" text-anchor="middle" font-weight="bold" >REC</text>
+<circle cx="638.3" cy="747.2" r="2.8" fill="#222" stroke="#222" stroke-width="0.8"/>
+<circle cx="630.3" cy="747.2" r="2.8" fill="#222" stroke="#222" stroke-width="0.8"/>
+<circle cx="622.3" cy="747.2" r="2.8" fill="#222" stroke="#222" stroke-width="0.8"/>
+<text x="312.0" y="767.2" font-size="12" fill="#111" text-anchor="start" >Gérer les incidents et analyser les causes racines</text>
+<text x="312.0" y="793.8" font-size="9.5" fill="#333" text-anchor="start" >Niveaux J/C/S/L : J1  C2  S3  L4</text>
+</g>
+<text x="300.0" y="813.8" font-size="10" fill="#444" text-anchor="start" font-style="italic" >↳ requiert aussi : ORC-02</text>
+<line x1="680.0" y1="751.2" x2="710.0" y2="751.2" stroke="#cbd5e1" stroke-width="1"/>
+<circle cx="723.0" cy="745.2" r="2.5" fill="#C2255C" stroke="none" stroke-width="1"/>
+<text x="732.0" y="749.2" font-size="10.5" fill="#222" text-anchor="start" >Cycle de l&#x27;incident : détection, triage, rétablissement, clôture</text>
+<circle cx="723.0" cy="763.2" r="2.5" fill="#C2255C" stroke="none" stroke-width="1"/>
+<text x="732.0" y="767.2" font-size="10.5" fill="#222" text-anchor="start" >Communication : parties prenantes, statut, indisponibilités</text>
+<circle cx="723.0" cy="781.2" r="2.5" fill="#C2255C" stroke="none" stroke-width="1"/>
+<text x="732.0" y="785.2" font-size="10.5" fill="#222" text-anchor="start" >Analyse : 5 pourquoi, chronologie, facteurs contributifs</text>
+<circle cx="723.0" cy="799.2" r="2.5" fill="#C2255C" stroke="none" stroke-width="1"/>
+<text x="732.0" y="803.2" font-size="10.5" fill="#222" text-anchor="start" >Postmortem sans blâme et actions de suivi</text>
+<circle cx="723.0" cy="817.2" r="2.5" fill="#C2255C" stroke="none" stroke-width="1"/>
+<text x="732.0" y="821.2" font-size="10.5" fill="#222" text-anchor="start" >Runbooks</text>
+<line x1="30.0" y1="865.2" x2="1470.0" y2="865.2" stroke="#eef2f7" stroke-width="1"/>
+<line x1="145.0" y1="887.2" x2="300.0" y2="906.0" stroke="#94a3b8" stroke-width="1.3"/>
+<g class="comp" data-id="OPS-06">
+<rect x="300.0" y="873.2" width="380.0" height="65.6" rx="6" fill="#f7e4eb" stroke="#871940" stroke-width="1.3" />
+<rect x="303.0" y="876.2" width="374.0" height="59.6" rx="4" fill="none" stroke="#871940" stroke-width="1" />
+<rect x="300.0" y="873.2" width="6.0" height="65.6" rx="2" fill="#C2255C" stroke="none" stroke-width="0" />
+<text x="312.0" y="889.2" font-size="10.5" fill="#6a1432" text-anchor="start" font-weight="bold" >OPS-06</text>
+<rect x="646.3" y="878.2" width="27.7" height="14.0" rx="3" fill="#ffffff" stroke="#333" stroke-width="0.8" />
+<text x="660.2" y="888.7" font-size="9" fill="#222" text-anchor="middle" font-weight="bold" >AVA</text>
+<circle cx="638.3" cy="885.2" r="2.8" fill="#ffffff" stroke="#222" stroke-width="0.8"/>
+<circle cx="630.3" cy="885.2" r="2.8" fill="#222" stroke="#222" stroke-width="0.8"/>
+<circle cx="622.3" cy="885.2" r="2.8" fill="#222" stroke="#222" stroke-width="0.8"/>
+<text x="312.0" y="905.2" font-size="12" fill="#111" text-anchor="start" >Définir niveaux de service, fiabilité et continuité</text>
+<text x="312.0" y="931.8" font-size="9.5" fill="#333" text-anchor="start" >Niveaux J/C/S/L : J0  C1  S3  L4</text>
+</g>
+<line x1="680.0" y1="889.2" x2="710.0" y2="889.2" stroke="#cbd5e1" stroke-width="1"/>
+<circle cx="723.0" cy="883.2" r="2.5" fill="#C2255C" stroke="none" stroke-width="1"/>
+<text x="732.0" y="887.2" font-size="10.5" fill="#222" text-anchor="start" >SLA, SLO, SLI : fraîcheur, complétude, disponibilité</text>
+<circle cx="723.0" cy="901.2" r="2.5" fill="#C2255C" stroke="none" stroke-width="1"/>
+<text x="732.0" y="905.2" font-size="10.5" fill="#222" text-anchor="start" >Budget d&#x27;erreur et priorisation</text>
+<circle cx="723.0" cy="919.2" r="2.5" fill="#C2255C" stroke="none" stroke-width="1"/>
+<text x="732.0" y="923.2" font-size="10.5" fill="#222" text-anchor="start" >Résilience : redondance, reprise, sauvegardes</text>
+<circle cx="723.0" cy="937.2" r="2.5" fill="#C2255C" stroke="none" stroke-width="1"/>
+<text x="732.0" y="941.2" font-size="10.5" fill="#222" text-anchor="start" >Plan de reprise après sinistre : RPO, RTO</text>
+<line x1="30.0" y1="985.2" x2="1470.0" y2="985.2" stroke="#eef2f7" stroke-width="1"/>
+<line x1="145.0" y1="1007.2" x2="300.0" y2="1026.0" stroke="#94a3b8" stroke-width="1.3"/>
+<g class="comp" data-id="OPS-07">
+<rect x="300.0" y="993.2" width="380.0" height="65.6" rx="6" fill="#f7e4eb" stroke="#871940" stroke-width="1.3" />
+<rect x="303.0" y="996.2" width="374.0" height="59.6" rx="4" fill="none" stroke="#871940" stroke-width="1" />
+<rect x="300.0" y="993.2" width="6.0" height="65.6" rx="2" fill="#C2255C" stroke="none" stroke-width="0" />
+<text x="312.0" y="1009.2" font-size="10.5" fill="#6a1432" text-anchor="start" font-weight="bold" >OPS-07</text>
+<rect x="646.3" y="998.2" width="27.7" height="14.0" rx="3" fill="#ffffff" stroke="#333" stroke-width="0.8" />
+<text x="660.2" y="1008.7" font-size="9" fill="#222" text-anchor="middle" font-weight="bold" >AVA</text>
+<circle cx="638.3" cy="1005.2" r="2.8" fill="#ffffff" stroke="#222" stroke-width="0.8"/>
+<circle cx="630.3" cy="1005.2" r="2.8" fill="#222" stroke="#222" stroke-width="0.8"/>
+<circle cx="622.3" cy="1005.2" r="2.8" fill="#222" stroke="#222" stroke-width="0.8"/>
+<text x="606.3" y="1009.7" font-size="12" fill="#b8860b" text-anchor="middle" >★</text>
+<text x="312.0" y="1025.2" font-size="12" fill="#111" text-anchor="start" >Maîtriser les coûts des plateformes data (FinOps)</text>
+<text x="312.0" y="1051.8" font-size="9.5" fill="#333" text-anchor="start" >Niveaux J/C/S/L : J0  C1  S3  L4</text>
+</g>
+<text x="300.0" y="1071.8" font-size="10" fill="#444" text-anchor="start" font-style="italic" >↳ requiert aussi : CLD-01, SQL-04, TRT-03</text>
+<line x1="680.0" y1="1009.2" x2="710.0" y2="1009.2" stroke="#cbd5e1" stroke-width="1"/>
+<circle cx="723.0" cy="1003.2" r="2.5" fill="#C2255C" stroke="none" stroke-width="1"/>
+<text x="732.0" y="1007.2" font-size="10.5" fill="#222" text-anchor="start" >Modèles de facturation : à la requête, à la capacité, au temps de calcul</text>
+<circle cx="723.0" cy="1021.2" r="2.5" fill="#C2255C" stroke="none" stroke-width="1"/>
+<text x="732.0" y="1025.2" font-size="10.5" fill="#222" text-anchor="start" >Attribution : étiquettes, centres de coûts</text>
+<circle cx="723.0" cy="1039.2" r="2.5" fill="#C2255C" stroke="none" stroke-width="1"/>
+<text x="732.0" y="1043.2" font-size="10.5" fill="#222" text-anchor="start" >Leviers : partitionnement, auto-suspension, cycles de vie, réservations</text>
+<circle cx="723.0" cy="1057.2" r="2.5" fill="#C2255C" stroke="none" stroke-width="1"/>
+<text x="732.0" y="1061.2" font-size="10.5" fill="#222" text-anchor="start" >Suivi : budgets, alertes, revues</text>
+<line x1="30.0" y1="1105.2" x2="1470.0" y2="1105.2" stroke="#eef2f7" stroke-width="1"/>
+<text x="30.0" y="1163.2" font-size="11" fill="#333" text-anchor="start" >Niveaux J/C/S/L = niveau attendu (0 à 4) pour Junior, Confirmé, Senior, Lead. « Requiert aussi » = prérequis situés dans un autre domaine.</text>
+<text x="30.0" y="1195.2" font-size="10.5" fill="#555" text-anchor="start" >Source : Referentiel_Roadmap.json v1.0.0 (2026-12-13) — corpus de 65 offres et 18 sources de référence.</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpjNWM4NGE3My00N2YxLTQyODMtYTc2YS03NjU4NGNmNTNhYjgAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaMav8DD+eOPfQuIenLs3E+4AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpjN2Q1NGFkYS02MDI0LTQ1ODctYmIyZC0wNDg1Yzg4Y2I2MzVscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoKBmhSmJaKpywi8eIn1jpgwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggVsddyu7E29FnqDUud+h9tck63mrXnDUfCL9JcWSaLSWkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaAFfk2acGiPEQZj7HDaIj4AAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYINTx9c2qSqQoDlAkenZHpF1mLjMc1JLC3KILzHTXdSj3ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GVwlZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmM1Yzg0YTczLTQ3ZjEtNDI4My1hNzZhLTc2NTg0Y2Y1M2FiOC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjg5NDY0MGU1LTJlZmYtNDAxOS1iODZjLTdjNzg3Nzk4NTVjM3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBWx13K7sTb0WeoNS536H21yTreatecNR8Iv0lxZJotJaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg+S0RD2Ui8oHsUN9+DLbrhfnlXQEYbUlIvqU/kBgSbWGiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggZay7sd0ngqNWXSslPaueKyhz4nuzcXPHzBLR9yAPoMd0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQHGNZRBysnoDa8Wp8WyzyyUd2NiJJ4sfQq8CZZ/GfB+FMSPXlav0yfdEgr3Nb1d5U8a07n7Z9J7CS06J2MdTaQ0=</c2pa:manifest></metadata></svg>

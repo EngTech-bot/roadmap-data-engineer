@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Roadmap Data Engineer — application interactive</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="top">
+  <button id="menuBtn" class="menu-btn" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+  <a href="#accueil" class="brand">Roadmap <strong>Data Engineer</strong></a>
+  <div class="search">
+    <label for="q" class="sr">Rechercher une compétence</label>
+    <input id="q" type="search" placeholder="Rechercher une compétence, une notion, un outil…" autocomplete="off">
+    <div id="searchResults" class="search-results" role="listbox" hidden></div>
+  </div>
+</header>
+<nav id="nav" class="nav" aria-label="Navigation principale">
+  <a href="#accueil" data-route="accueil">Accueil</a>
+  <a href="#roadmap" data-route="roadmap">Roadmap globale</a>
+  <a href="#domaines" data-route="domaines">Roadmaps par domaine</a>
+  <a href="#graphe" data-route="graphe">Dépendances</a>
+  <a href="#parcours" data-route="parcours">Parcours et projets</a>
+  <a href="#specialisations" data-route="specialisations">Spécialisations</a>
+  <a href="#architectures" data-route="architectures">Architectures</a>
+  <a href="#technologies" data-route="technologies">Technologies</a>
+  <a href="#schemas" data-route="schemas">Schémas</a>
+  <a href="#autoevaluation" data-route="autoevaluation">Autoévaluation</a>
+  <a href="#sources" data-route="sources">Sources et méthodologie</a>
+</nav>
+<main id="main" tabindex="-1"><noscript><p class="warn">Cette application nécessite JavaScript (aucune connexion Internet n'est requise).</p></noscript></main>
+<footer class="foot" id="foot"></footer>
+<script src="data/referentiel.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

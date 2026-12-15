@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 600" width="1500" height="600" font-family="'DejaVu Sans', Verdana, 'Segoe UI', Arial, sans-serif" role="img" aria-labelledby="t d" xmlns:c2pa="http://c2pa.org/manifest">
+<title id="t">Roadmap du domaine ORC — Orchestration et automatisation</title>
+<desc id="d">Sous-domaines, compétences, notions et sous-notions du domaine Orchestration et automatisation.</desc>
+<defs>
+<marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker>
+<marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10" fill="none" stroke="#777" stroke-width="1.6"/></marker>
+<marker id="arrb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f3a93"/></marker>
+</defs>
+<rect x="0" y="0" width="1500" height="600" fill="#ffffff"/>
+<text x="30.0" y="42.0" font-size="26" fill="#111" text-anchor="start" font-weight="bold" >Roadmap détaillée — ORC Orchestration et automatisation</text>
+<text x="30.0" y="66.0" font-size="13" fill="#444" text-anchor="start" >Workflows, planification, dépendances, reprises et backfills.</text>
+<line x1="30.0" y1="78.0" x2="1470.0" y2="78.0" stroke="#ccc" stroke-width="1"/>
+<rect x="30.0" y="88.0" width="1440.0" height="0.0" rx="6" fill="none" stroke="none" stroke-width="1" />
+<text x="30.0" y="102.0" font-size="13" fill="#1a1a1a" text-anchor="start" font-weight="bold" >Légende</text>
+<rect x="30.0" y="114.0" width="34.0" height="18.0" rx="4" fill="#f4f4f4" stroke="#333" stroke-width="1.6" stroke-dasharray="2,3" />
+<text x="47.0" y="127.0" font-size="8.5" fill="#1a1a1a" text-anchor="middle" font-weight="bold" >PRÉ</text>
+<text x="70.0" y="127.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Prérequis</text>
+<rect x="147.3" y="114.0" width="34.0" height="18.0" rx="4" fill="#f4f4f4" stroke="#333" stroke-width="3.0" />
+<text x="164.3" y="127.0" font-size="8.5" fill="#1a1a1a" text-anchor="middle" font-weight="bold" >SOC</text>
+<text x="187.3" y="127.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Socle indispensable</text>
+<rect x="322.2" y="114.0" width="34.0" height="18.0" rx="4" fill="#f4f4f4" stroke="#333" stroke-width="1.3" />
+<text x="339.2" y="127.0" font-size="8.5" fill="#1a1a1a" text-anchor="middle" font-weight="bold" >REC</text>
+<text x="362.2" y="127.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Recommandée</text>
+<rect x="470.5" y="114.0" width="34.0" height="18.0" rx="4" fill="#f4f4f4" stroke="#333" stroke-width="1.6" stroke-dasharray="7,4" />
+<text x="487.5" y="127.0" font-size="8.5" fill="#1a1a1a" text-anchor="middle" font-weight="bold" >SPÉ</text>
+<text x="510.5" y="127.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Spécialisée</text>
+<rect x="598.5" y="114.0" width="34.0" height="18.0" rx="4" fill="#f4f4f4" stroke="#333" stroke-width="1.3" />
+<rect x="601.5" y="117.0" width="28.0" height="12.0" rx="3" fill="none" stroke="#333" stroke-width="0.8" />
+<text x="615.5" y="127.0" font-size="8.5" fill="#1a1a1a" text-anchor="middle" font-weight="bold" >AVA</text>
+<text x="638.5" y="127.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Avancée</text>
+<circle cx="721.2" cy="123.0" r="2.8" fill="#222" stroke="#222" stroke-width="0.8"/>
+<circle cx="729.2" cy="123.0" r="2.8" fill="#222" stroke="#222" stroke-width="0.8"/>
+<circle cx="737.2" cy="123.0" r="2.8" fill="#222" stroke="#222" stroke-width="0.8"/>
+<text x="747.2" y="127.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Preuve forte</text>
+<circle cx="836.7" cy="123.0" r="2.8" fill="#222" stroke="#222" stroke-width="0.8"/>
+<circle cx="844.7" cy="123.0" r="2.8" fill="#222" stroke="#222" stroke-width="0.8"/>
+<circle cx="852.7" cy="123.0" r="2.8" fill="#fff" stroke="#222" stroke-width="0.8"/>
+<text x="862.7" y="127.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Preuve modérée</text>
+<circle cx="974.9" cy="123.0" r="2.8" fill="#222" stroke="#222" stroke-width="0.8"/>
+<circle cx="982.9" cy="123.0" r="2.8" fill="#fff" stroke="#222" stroke-width="0.8"/>
+<circle cx="990.9" cy="123.0" r="2.8" fill="#fff" stroke="#222" stroke-width="0.8"/>
+<text x="1000.9" y="127.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Preuve limitée</text>
+<text x="1107.9" y="128.0" font-size="13" fill="#b8860b" text-anchor="middle" >★</text>
+<text x="1117.9" y="127.0" font-size="11" fill="#1a1a1a" text-anchor="start" >Émergent</text>
+<rect x="30.0" y="160.0" width="230.0" height="50.0" rx="10" fill="#F76707" stroke="#ac4804" stroke-width="2" />
+<text x="145.0" y="181.5" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold" >Orchestration et</text>
+<text x="145.0" y="196.5" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold" >automatisation</text>
+<text x="720.0" y="235.0" font-size="13" fill="#1a1a1a" text-anchor="start" font-weight="bold" >Notions et sous-notions</text>
+<text x="300.0" y="235.0" font-size="13" fill="#1a1a1a" text-anchor="start" font-weight="bold" >Compétences (ordre de progression conseillé)</text>
+<line x1="145.0" y1="210.0" x2="145.0" y2="400.0" stroke="#F76707" stroke-width="4"/>
+<rect x="60.0" y="252.0" width="170.0" height="24.0" rx="12" fill="#fff" stroke="#F76707" stroke-width="1.6" />
+<text x="145.0" y="268.0" font-size="10.5" fill="#943d04" text-anchor="middle" font-weight="bold" >Orchestration</text>
+<line x1="230.0" y1="264.0" x2="300.0" y2="282.8" stroke="#94a3b8" stroke-width="1.3"/>
+<g class="comp" data-id="ORC-01">
+<rect x="300.0" y="250.0" width="380.0" height="65.6" rx="6" fill="#feece1" stroke="#ac4804" stroke-width="3.0" />
+<rect x="300.0" y="250.0" width="6.0" height="65.6" rx="2" fill="#F76707" stroke="none" stroke-width="0" />
+<text x="312.0" y="266.0" font-size="10.5" fill="#873803" text-anchor="start" font-weight="bold" >ORC-01</text>
+<rect x="645.2" y="255.0" width="28.8" height="14.0" rx="3" fill="#ffffff" stroke="#333" stroke-width="0.8" />
+<text x="659.6" y="265.5" font-size="9" fill="#222" text-anchor="middle" font-weight="bold" >SOC</text>
+<circle cx="637.2" cy="262.0" r="2.8" fill="#222" stroke="#222" stroke-width="0.8"/>
+<circle cx="629.2" cy="262.0" r="2.8" fill="#222" stroke="#222" stroke-width="0.8"/>
+<circle cx="621.2" cy="262.0" r="2.8" fill="#222" stroke="#222" stroke-width="0.8"/>
+<text x="312.0" y="282.0" font-size="12" fill="#111" text-anchor="start" >Orchestrer des pipelines (DAG, planification, dépendances)</text>
+<text x="312.0" y="308.6" font-size="9.5" fill="#333" text-anchor="start" >Niveaux J/C/S/L : J2  C3  S3  L4</text>
+</g>
+<text x="300.0" y="328.6" font-size="10" fill="#444" text-anchor="start" font-style="italic" >↳ requiert aussi : FND-01, ING-02</text>
+<line x1="680.0" y1="266.0" x2="710.0" y2="266.0" stroke="#cbd5e1" stroke-width="1"/>
+<circle cx="723.0" cy="260.0" r="2.5" fill="#F76707" stroke="none" stroke-width="1"/>
+<text x="732.0" y="264.0" font-size="10.5" fill="#222" text-anchor="start" >DAG : tâches, dépendances, opérateurs</text>
+<circle cx="723.0" cy="278.0" r="2.5" fill="#F76707" stroke="none" stroke-width="1"/>
+<text x="732.0" y="282.0" font-size="10.5" fill="#222" text-anchor="start" >Planification : cron, déclencheurs événementiels, capteurs</text>
+<circle cx="723.0" cy="296.0" r="2.5" fill="#F76707" stroke="none" stroke-width="1"/>
+<text x="732.0" y="300.0" font-size="10.5" fill="#222" text-anchor="start" >Paramétrage : dates logiques, variables, connexions</text>
+<circle cx="723.0" cy="314.0" r="2.5" fill="#F76707" stroke="none" stroke-width="1"/>
+<text x="732.0" y="318.0" font-size="10.5" fill="#222" text-anchor="start" >Bonnes pratiques : tâches atomiques, idempotentes, sans logique lourde dans l&#x27;orchestrateur</text>
+<line x1="30.0" y1="362.0" x2="1470.0" y2="362.0" stroke="#eef2f7" stroke-width="1"/>
+<line x1="145.0" y1="384.0" x2="300.0" y2="402.8" stroke="#94a3b8" stroke-width="1.3"/>
+<g class="comp" data-id="ORC-02">
+<rect x="300.0" y="370.0" width="380.0" height="65.6" rx="6" fill="#feece1" stroke="#ac4804" stroke-width="1.3" />
+<rect x="300.0" y="370.0" width="6.0" height="65.6" rx="2" fill="#F76707" stroke="none" stroke-width="0" />
+<text x="312.0" y="386.0" font-size="10.5" fill="#873803" text-anchor="start" font-weight="bold" >ORC-02</text>
+<rect x="646.3" y="375.0" width="27.7" height="14.0" rx="3" fill="#ffffff" stroke="#333" stroke-width="0.8" />
+<text x="660.2" y="385.5" font-size="9" fill="#222" text-anchor="middle" font-weight="bold" >REC</text>
+<circle cx="638.3" cy="382.0" r="2.8" fill="#ffffff" stroke="#222" stroke-width="0.8"/>
+<circle cx="630.3" cy="382.0" r="2.8" fill="#222" stroke="#222" stroke-width="0.8"/>
+<circle cx="622.3" cy="382.0" r="2.8" fill="#222" stroke="#222" stroke-width="0.8"/>
+<text x="312.0" y="402.0" font-size="12" fill="#111" text-anchor="start" >Gérer reprises, backfills et défaillances</text>
+<text x="312.0" y="428.6" font-size="9.5" fill="#333" text-anchor="start" >Niveaux J/C/S/L : J1  C2  S3  L4</text>
+</g>
+<text x="300.0" y="448.6" font-size="10" fill="#444" text-anchor="start" font-style="italic" >↳ requiert aussi : ING-02</text>
+<line x1="680.0" y1="386.0" x2="710.0" y2="386.0" stroke="#cbd5e1" stroke-width="1"/>
+<circle cx="723.0" cy="380.0" r="2.5" fill="#F76707" stroke="none" stroke-width="1"/>
+<text x="732.0" y="384.0" font-size="10.5" fill="#222" text-anchor="start" >Reprises : nombre, délai, reprise exponentielle</text>
+<circle cx="723.0" cy="398.0" r="2.5" fill="#F76707" stroke="none" stroke-width="1"/>
+<text x="732.0" y="402.0" font-size="10.5" fill="#222" text-anchor="start" >Backfill : rejeu par période, parallélisme maîtrisé</text>
+<circle cx="723.0" cy="416.0" r="2.5" fill="#F76707" stroke="none" stroke-width="1"/>
+<text x="732.0" y="420.0" font-size="10.5" fill="#222" text-anchor="start" >Échecs partiels : points de reprise, nettoyage</text>
+<circle cx="723.0" cy="434.0" r="2.5" fill="#F76707" stroke="none" stroke-width="1"/>
+<text x="732.0" y="438.0" font-size="10.5" fill="#222" text-anchor="start" >Alertes et escalade</text>
+<line x1="30.0" y1="482.0" x2="1470.0" y2="482.0" stroke="#eef2f7" stroke-width="1"/>
+<text x="30.0" y="540.0" font-size="11" fill="#333" text-anchor="start" >Niveaux J/C/S/L = niveau attendu (0 à 4) pour Junior, Confirmé, Senior, Lead. « Requiert aussi » = prérequis situés dans un autre domaine.</text>
+<text x="30.0" y="572.0" font-size="10.5" fill="#555" text-anchor="start" >Source : Referentiel_Roadmap.json v1.0.0 (2026-12-13) — corpus de 65 offres et 18 sources de référence.</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTowOWFmNjYxOC1jZWQzLTQ2NTctYWJmYy00MWE2MmJhMzQwODgAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaIjjNpSy+q5PpFcpMK81S1cAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpkYjQwNTIyNC05ZWU0LTQzZjMtYTI1ZS1iMGNlODQ2Yjc2ZTVscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoviW6j9CZvum54f2l2CG60wAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggVCA4ePAUAiZ1LjPmGWhfcNOpyJg+7j49S6AUymLrpJmkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaCAcbIVYwZrZT8u20QF5Z/QAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIL0N3AKAL6x9C321xTYzqlKaRdcuayfaFP9p0VFgftX0ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSoLZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjA5YWY2NjE4LWNlZDMtNDY1Ny1hYmZjLTQxYTYyYmEzNDA4OC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjEzODQ1NjI1LTAwZTctNDVjMy1iOWQ5LTQ4NDJkYjViNTJjNXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBUIDh48BQCJnUuM+YZaF9w06nImD7uPj1LoBTKYuukmaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggc43zRurCnDYyFbYQpIW3AOwXkW0mVxUdSjcP65R5N2eiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggYvoTeWwxs87i17BoPZx+IyDbHHi5lvKkfroXllE0gkV0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQGETsVEBKm719lOBJXuwvYvh7QDnoD9d6yZOHk271ryn6b46BcgtXbhs5d8eE/gUYCKGmqCp6l1OtnIQQJpaNiU=</c2pa:manifest></metadata></svg>
