@@ -1,4 +1,4 @@
-/* Application Roadmap Data Engineer — fonctionne hors ligne (file://), sans dépendance externe. */
+/* Application Roadmap Data Engineer. */
 (function () {
   'use strict';
   var R = window.REF;
@@ -360,8 +360,7 @@
       '<h2>Méthode</h2><ol><li>Collecte de ' + cp.N_offres + ' offres réelles (≈125 pages ouvertes) par recherche web et lecture page par page, extraction structurée.</li><li>Détection de 42 concepts par offre (présence/absence) ; dénominateur des pourcentages : N = ' + cp.N_offres + '.</li><li>Lecture de 18 sources : référentiels (SFIA, Skills England, O*NET, Apec), certifications (AWS, Google Cloud, Databricks, Microsoft), enquêtes, ouvrages et retours d\'expérience.</li><li>Triangulation et niveau de preuve calculé : 2 points si ≥ 50 % des offres, 1 point entre 25 et 50 %, +1 par type de source qui confirme ; Fort ≥ 4, Modéré 2–3, Limité ≤ 1.</li><li>Contrôles automatiques : unicité, références, absence de cycles, cohérence du parcours.</li></ol>' +
       '<p class="warn">Limites principales : échantillon de ' + cp.N_offres + ' offres (objectif 100 non atteint, limite de lecture web), non représentatif statistiquement ; sur-représentation de certains sites carrière ; recherches surtout en anglais ; détection automatique imparfaite. Détails dans <code>07_Validation/Limites_Etude.md</code>.</p>' +
       '<h2>Échantillon</h2><div class="cols"><div>' + t(cp.niveaux, 'Niveau') + '</div><div>' + t(cp.regions, 'Région') + '</div></div><div class="cols" style="margin-top:12px"><div>' + t(cp.environnements, 'Environnement') + '</div><div>' + t(cp.types_sources, 'Type de diffusion') + '</div></div>' +
-      '<h2>Registre des sources</h2><table><tr><th>ID</th><th>Type</th><th>Titre</th><th>Date</th><th>Apport</th></tr>' + Object.keys(R.sources).map(function (k) { var s = R.sources[k]; return '<tr><td>' + k + '</td><td>' + esc(s.type) + '</td><td>' + (/^https?:/.test(s.url) ? '<a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.titre) + '</a>' : esc(s.titre)) + '</td><td>' + esc(s.date) + '</td><td>' + esc(s.apport) + '</td></tr>'; }).join('') + '</table>' +
-      '<p class="small">Les liens externes nécessitent une connexion Internet ; le reste de l\'application fonctionne hors ligne.</p>';
+      '<h2>Registre des sources</h2><table><tr><th>ID</th><th>Type</th><th>Titre</th><th>Date</th><th>Apport</th></tr>' + Object.keys(R.sources).map(function (k) { var s = R.sources[k]; return '<tr><td>' + k + '</td><td>' + esc(s.type) + '</td><td>' + (/^https?:/.test(s.url) ? '<a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.titre) + '</a>' : esc(s.titre)) + '</td><td>' + esc(s.date) + '</td><td>' + esc(s.apport) + '</td></tr>'; }).join('') + '</table>' ;
   };
 
   // ---------- routeur
@@ -396,6 +395,6 @@
   document.addEventListener('click', function (e) { if (!e.target.closest('.search')) sr.hidden = true; });
   var mb = document.getElementById('menuBtn');
   mb.addEventListener('click', function () { var n = document.getElementById('nav'); n.classList.toggle('open'); mb.setAttribute('aria-expanded', n.classList.contains('open')); });
-  document.getElementById('foot').textContent = R.meta.titre + ' — version ' + R.meta.version + ' (' + R.meta.date_mise_a_jour + '). Données : ' + R.corpus.N_offres + ' offres et 18 sources. Application hors ligne, sans dépendance externe.';
+  document.getElementById('foot').textContent = R.meta.titre + ' — version ' + R.meta.version + ' (' + R.meta.date_mise_a_jour + '). Données : ' + R.corpus.N_offres + ' offres et 18 sources.';
   route();
 })();

@@ -1,7 +1,7 @@
 # Guide d'utilisation de l'application interactive
 
 ## Ouvrir l'application
-Double-cliquez sur `index.html` (ou ouvrez-le avec Chrome, Edge ou Firefox). Aucune installation, aucun serveur ni connexion Internet n'est nécessaire. Gardez les dossiers `assets/` et `data/` à côté du fichier `index.html`.
+Ouvrez https://engtech-haqiq.github.io/roadmap-data-engineer/ dans un navigateur récent (Chrome, Edge ou Firefox).
 
 ## Espaces disponibles (menu de gauche ; bouton ☰ sur mobile)
 | Espace | Contenu |
